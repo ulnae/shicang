@@ -1,19 +1,14 @@
 # 依赖
 node_modules/
 
-# 根目录临时验证产物（注意：docs/.vitepress/ 是配置目录，不能忽略）
+# 构建产物（根目录验证产物 + VitePress 默认输出）
 /.vitepress/
+docs/.vitepress/dist*/
 
-# VitePress 构建产物与缓存
-docs/.vitepress/dist/
-docs/.vitepress/dist_*/
+# VitePress 运行缓存与临时文件
 docs/.vitepress/cache/
 docs/.vitepress/.temp*/
-docs/.vitepress/.cache*/
-docs/.vitepress/.vitepress/
-
-# 无用空目录
-raw-data/
+docs/.vitepress/config.mts.timestamp-*.mjs
 
 # 工具内部数据
 .workbuddy/
@@ -25,8 +20,5 @@ raw-data/
 .vscode/
 Thumbs.db
 
-# 抓取临时数据
-.tmp_fetch/
-.classics/
-.catalog_estimate.json
+# 临时脚本（预防误提交）
 *.tmp.mjs
