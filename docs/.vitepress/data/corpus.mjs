@@ -18,7 +18,7 @@ import yuan from './dynasties/yuan.mjs'
 import ming from './dynasties/ming.mjs'
 import qing from './dynasties/qing.mjs'
 import jindai from './dynasties/jindai.mjs'
-import jingji from './dynasties/classics.mjs'
+import jingji from './dynasties/classics/index.mjs'
 
 // 先秦数据已统一为单文件 xianqin.mjs，节选均已处理为全文。
 export const dynasties = [
