@@ -27,3 +27,6 @@ Thumbs.db
 
 # 抓取临时数据
 .tmp_fetch/
+.classics/
+.catalog_estimate.json
+*.tmp.mjs
