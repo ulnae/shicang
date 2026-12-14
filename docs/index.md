@@ -2,12 +2,12 @@
 layout: home
 
 hero:
-  name: 诗溯
-  text: 历代诗词曲
+  name: 诗藏
+  text: 历代诗文
   tagline: 从上古风骚到近代新声，沿着时间的河流，重访每一位诗人
   image:
     src: /logo.svg
-    alt: 诗溯
+    alt: 诗藏
   actions:
     - theme: brand
       text: 开始阅读

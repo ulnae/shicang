@@ -1,8 +1,8 @@
-# 诗溯 · 历代诗词曲
+# 诗藏 · 历代诗文
 
-> 溯诗之源，览千年文脉。按朝代与作者系统整理的历代诗词曲在线阅读站。
+> 溯诗之源，览千年文脉。按朝代与作者系统整理的历代诗文在线阅读站。
 
-**在线访问**：<https://ulnae.github.io/shisu/>
+**在线访问**：<https://ulnae.github.io/shicang/>
 
 目前收录 **9 个朝代 + 典籍**、**255 位诗人与 65 部典籍**（合计 320 位作者条目）、**3519 篇作品**，涵盖先秦风骚、汉魏古诗、唐宋诗词、金元曲、明清及近现代旧体诗，以及经史子集诸部典籍。每篇作品均附原文、注释与赏析，诗人和典籍设有专栏页与背景介绍。
 
@@ -10,16 +10,16 @@
 
 | 板块 | 年代 | 诗人 / 典籍 | 作品 |
 | --- | --- | ---: | ---: |
-| [先秦](https://ulnae.github.io/shisu/poetry/xianqin/) | 远古 — 前 221 年 | 20 位 | 388 篇 |
-| [汉魏六朝](https://ulnae.github.io/shisu/poetry/hanwei/) | 前 206 — 589 年 | 38 位 | 93 篇 |
-| [唐](https://ulnae.github.io/shisu/poetry/tang/) | 618 — 907 年 | 62 位 | 213 篇 |
-| [五代](https://ulnae.github.io/shisu/poetry/wudai/) | 907 — 979 年 | 5 位 | 10 篇 |
-| [宋](https://ulnae.github.io/shisu/poetry/song/) | 960 — 1279 年 | 49 位 | 153 篇 |
-| [元](https://ulnae.github.io/shisu/poetry/yuan/) | 1271 — 1368 年 | 16 位 | 22 篇 |
-| [明](https://ulnae.github.io/shisu/poetry/ming/) | 1368 — 1644 年 | 18 位 | 23 篇 |
-| [清](https://ulnae.github.io/shisu/poetry/qing/) | 1636 — 1912 年 | 19 位 | 32 篇 |
-| [近代](https://ulnae.github.io/shisu/poetry/jindai/) | 1840 — 1949 年 | 28 位 | 39 篇 |
-| [典籍](https://ulnae.github.io/shisu/poetry/jingji/) | 上古 — 明清 | 65 部 | 2546 篇 |
+| [先秦](https://ulnae.github.io/shicang/poetry/xianqin/) | 远古 — 前 221 年 | 20 位 | 388 篇 |
+| [汉魏六朝](https://ulnae.github.io/shicang/poetry/hanwei/) | 前 206 — 589 年 | 38 位 | 93 篇 |
+| [唐](https://ulnae.github.io/shicang/poetry/tang/) | 618 — 907 年 | 62 位 | 213 篇 |
+| [五代](https://ulnae.github.io/shicang/poetry/wudai/) | 907 — 979 年 | 5 位 | 10 篇 |
+| [宋](https://ulnae.github.io/shicang/poetry/song/) | 960 — 1279 年 | 49 位 | 153 篇 |
+| [元](https://ulnae.github.io/shicang/poetry/yuan/) | 1271 — 1368 年 | 16 位 | 22 篇 |
+| [明](https://ulnae.github.io/shicang/poetry/ming/) | 1368 — 1644 年 | 18 位 | 23 篇 |
+| [清](https://ulnae.github.io/shicang/poetry/qing/) | 1636 — 1912 年 | 19 位 | 32 篇 |
+| [近代](https://ulnae.github.io/shicang/poetry/jindai/) | 1840 — 1949 年 | 28 位 | 39 篇 |
+| [典籍](https://ulnae.github.io/shicang/poetry/jingji/) | 上古 — 明清 | 65 部 | 2546 篇 |
 | **合计** | — | **255 位 + 65 部**（320 条目） | **3519 篇** |
 
 > 数据由 `docs/.vitepress/data/corpus.mjs` 实时统计，新增语料后会自动同步到站点描述与总览页；本表为静态快照，改动数据时请一并更新。
@@ -39,7 +39,6 @@
 | --- | --- |
 | [VitePress](https://vitepress.dev) 1.6.4 | 静态站点框架，数据驱动页面生成；本地搜索基于 MiniSearch |
 | Vue 3 / TypeScript | 默认主题扩展与评论组件（`@giscus/vue`） |
-| opentype.js | 生成站点 logo（`scripts/generate-logo.mjs`，离线一次性工具） |
 | GitHub Pages + Actions | 静态托管与自动构建发布，base 路径由工作流注入 |
 
 ## 快速开始
@@ -62,7 +61,7 @@ npm run build -- --outDir .vitepress/dist_local
 ```
 
 > 注意：
-> - 部署到 GitHub Pages 项目站点时需设置 `BASE_PATH=/shisu/`，本地开发可不设置；完整步骤见 [DEPLOY.md](DEPLOY.md)。
+> - 部署到 GitHub Pages 项目站点时需设置 `BASE_PATH=/shicang/`，本地开发可不设置；完整步骤见 [DEPLOY.md](DEPLOY.md)。
 > - Windows 下建议在 PowerShell 中执行构建（盘符大小写问题会导致 VitePress 渲染报错）；若本机安全删除钩子拦截缓存清理，可通过 `VP_CACHE_DIR` 指向全新缓存目录。
 
 ### 数据维护
@@ -100,7 +99,7 @@ npm run build      # 重新构建
 
 ## 评论系统配置
 
-评论基于 [giscus](https://giscus.app/zh-CN)，评论数据存储于 [GitHub Discussions](https://github.com/ulnae/shisu/discussions)。站点侧配置在 `docs/.env`（`VITE_GISCUS_*` 前缀，构建时内联），仓库侧要求：
+评论基于 [giscus](https://giscus.app/zh-CN)，评论数据存储于 [GitHub Discussions](https://github.com/ulnae/shicang/discussions)。站点侧配置在 `docs/.env`（`VITE_GISCUS_*` 前缀，构建时内联），仓库侧要求：
 
 1. 仓库为公开并已开启 Discussions 功能
 2. 已安装 [giscus App](https://github.com/apps/giscus) 并授权本仓库

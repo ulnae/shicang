@@ -60,13 +60,13 @@ export default defineConfig({
   // 避免 VitePress 启动时批量清理旧缓存触发本机安全删除钩子拦截
   cacheDir: process.env.VP_CACHE_DIR || undefined,
   base,
-  title: '诗溯 · 历代诗词曲',
-  description: `收录${stats.dynastyCount}个朝代、${stats.poetCount}位诗人、${stats.workCount}篇诗词曲作品，按朝代与作者系统整理。`,
+  title: '诗藏 · 历代诗文',
+  description: `收录${stats.dynastyCount}个分类、${stats.poetCount}位作者、${stats.workCount}篇作品，按朝代与分类系统整理。`,
   lang: 'zh-CN',
   lastUpdated: false,
   cleanUrls: true,
   head: [
-    // 图标路径需带 base 前缀：部署到 GH Pages 项目站点（/shisu/）时，
+    // 图标路径需带 base 前缀：部署到 GH Pages 项目站点（/shicang/）时，
     // 若写成 /favicon.svg 会错误地请求站点根目录，导致 404。
     ['link', { rel: 'icon', href: `${base}favicon-32.png`, sizes: '32x32' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: `${base}favicon.svg` }],
@@ -83,7 +83,7 @@ export default defineConfig({
 
   themeConfig: {
     logo: '/logo.svg',
-    siteTitle: '诗溯',
+    siteTitle: '诗藏',
 
     nav: [
       { text: '首页', link: '/' },
@@ -109,8 +109,8 @@ export default defineConfig({
       options: { translations: { button: { buttonText: '搜索诗词', buttonAriaLabel: '搜索' } } }
     },
     footer: {
-      message: '诗溯 · 历代诗词曲',
-      copyright: 'Copyright © 2026 诗溯'
+      message: '诗藏 · 历代诗文',
+      copyright: 'Copyright © 2026 诗藏'
     }
   }
 })

@@ -1,7 +1,7 @@
-# 诗溯 · 部署到 GitHub Pages
+# 诗藏 · 部署到 GitHub Pages
 
-**仓库**：https://github.com/ulnae/shisu
-**站点地址**：https://ulnae.github.io/shisu/
+**仓库**：https://github.com/ulnae/shicang
+**站点地址**：https://ulnae.github.io/shicang/
 
 代码已推送至 `main` 分支，Actions 会自动构建部署。
 
@@ -13,7 +13,7 @@
 
 （首次部署时页面上会出现一个官方推荐的 workflow 模板，忽略它，用项目里已经写好的 `.github/workflows/deploy.yml`。）
 
-推送后打开仓库的 **Actions** 标签页，可以看到名为 **Deploy 诗溯 to GitHub Pages** 的工作流。约 1-2 分钟后完成，站点即可访问。
+推送后打开仓库的 **Actions** 标签页，可以看到名为 **Deploy 诗藏 to GitHub Pages** 的工作流。约 1-2 分钟后完成，站点即可访问。
 
 ## 本地开发与构建
 
@@ -33,7 +33,7 @@ npm run preview      # 预览构建结果
 
 `.github/workflows/deploy.yml` 会自动根据仓库名计算 base 路径：
 
-- 当前仓库 `shisu` → base 为 `/shisu/`，站点地址 `https://ulnae.github.io/shisu/`
+- 当前仓库 `shicang` → base 为 `/shicang/`，站点地址 `https://ulnae.github.io/shicang/`
 - 若改为 `<用户名>.github.io`（用户站点）→ base 为 `/`，站点地址 `https://<用户名>.github.io/`
 
 如果你想绑定自定义域名（如 `poetry.example.com`）：在仓库 Settings → Pages → Custom domain 里填写域名，然后在工作流"计算 base 路径"步骤里把 `BASE_PATH` 固定设为 `/`，并在 `docs/public/` 下创建 `CNAME` 文件写入你的域名。
