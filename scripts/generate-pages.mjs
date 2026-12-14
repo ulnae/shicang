@@ -62,6 +62,32 @@ function esc(s = '') {
   return String(s).replace(/\[/g, '\\[').replace(/\]/g, '\\]')
 }
 
+// 把以 \n 分隔的多行文本渲染成独立行：每行行尾加两空格形成 Markdown 硬换行（<br>）。
+// 用于注释——一条注释一行，行间紧凑。空内容返回空串，供上层跳过整段。
+// 注意 VitePress 默认 breaks=false，单个 \n 会被折叠为空格，故必须显式加行尾双空格。
+function escLines(text) {
+  if (text == null || !String(text).trim()) return ''
+  return String(text)
+    .split('\n')
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .map((line) => esc(line) + '  ')
+    .join('\n')
+    .trimEnd()
+}
+
+// 把以 \n 分隔的多段文本渲染成多个 Markdown 段落（段间空行 → 多个 <p>，段间留白）。
+// 用于赏析——每段是独立文章段落，比硬换行更透气。空内容同样返回空串。
+function escParagraphs(text) {
+  if (text == null || !String(text).trim()) return ''
+  return String(text)
+    .split('\n')
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .map((line) => esc(line))
+    .join('\n\n')
+}
+
 // ---------- 诗歌总览 ----------
 // 典籍（id=jingji）单列一档：作者条目总数 = 各朝代诗人 + 典籍部数。
 const classics = dynasties.find((d) => d.id === 'jingji')
@@ -183,6 +209,13 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
           return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
         })
         .join('\n')
+      // 注释、赏析各自独立判断：内容为空则连标题一起跳过，不留空标题。
+      const notes = escLines(w.notes)
+      const appreciation = escParagraphs(w.appreciation)
+      const notesSection = notes ? `\n## 注释\n\n${notes}\n` : ''
+      const appreciationSection = appreciation
+        ? `\n## 赏析\n\n${appreciation}\n`
+        : ''
       write(
         `docs/${base}/${w.id}.md`,
         `# ${w.title}
@@ -192,11 +225,7 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 ## 原文
 
 ${lines}
-
-## 注释
-
-${esc(w.notes)}
-${w.appreciation ? `\n## 赏析\n\n${esc(w.appreciation)}\n` : ''}
+${notesSection}${appreciationSection}
 ---
 
 [← 返回 ${p.name} 主页](./index.md) ｜ [诗人简介](./biography.md)
