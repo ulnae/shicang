@@ -19,4 +19,4 @@
 
 ---
 
-[← 返回 龚自珍 主页](./index.md) ｜ [诗人简介](./biography.md)
+[← 返回 龚自珍 主页](./index.md) ｜ [简介](./biography.md)

@@ -650,4 +650,4 @@
 
 ---
 
-[← 返回 《传习录》 主页](./index.md) ｜ [诗人简介](./biography.md)
+[← 返回 《传习录》 主页](./index.md) ｜ [简介](./biography.md)

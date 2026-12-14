@@ -70,4 +70,4 @@ A.字音：机杼〔zhù〕 鞍鞯〔ān jiān〕 辔〔pèi〕头 鸣溅溅〔j
 
 ---
 
-[← 返回 北朝民歌 主页](./index.md) ｜ [诗人简介](./biography.md)
+[← 返回 北朝民歌 主页](./index.md) ｜ [简介](./biography.md)

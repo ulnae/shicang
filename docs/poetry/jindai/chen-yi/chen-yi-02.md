@@ -23,4 +23,4 @@
 
 ---
 
-[← 返回 陈毅 主页](./index.md) ｜ [诗人简介](./biography.md)
+[← 返回 陈毅 主页](./index.md) ｜ [简介](./biography.md)

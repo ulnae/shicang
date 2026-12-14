@@ -25,4 +25,4 @@
 
 ---
 
-[← 返回 陶渊明 主页](./index.md) ｜ [诗人简介](./biography.md)
+[← 返回 陶渊明 主页](./index.md) ｜ [简介](./biography.md)

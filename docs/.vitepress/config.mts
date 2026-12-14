@@ -12,16 +12,16 @@ const dynastyNav = dynasties.map((d) => ({
   }))
 }))
 
-// 每位诗人独立侧边栏：第一项诗人简介，其后为全部作品
+// 每位诗人独立侧边栏：首项为「简介」，其后为全部作品；分组直接用诗人名
 const poetSidebar = {}
 for (const d of dynasties) {
   for (const p of d.poets) {
     poetSidebar[`/poetry/${d.id}/${p.id}/`] = [
       {
-        text: `${p.name} · 专辑`,
+        text: p.name,
         items: [
-          { text: `${p.name}主页`, link: poetPath(d.id, p.id) },
-          { text: '诗人简介', link: `/poetry/${d.id}/${p.id}/biography` }
+          { text: '主页', link: poetPath(d.id, p.id) },
+          { text: '简介', link: `/poetry/${d.id}/${p.id}/biography` }
         ]
       },
       {
@@ -36,7 +36,7 @@ for (const d of dynasties) {
   // 朝代总览页侧边栏
   poetSidebar[`/poetry/${d.id}/`] = [
     {
-      text: `${d.name} · 诗人`,
+      text: d.name,
       items: d.poets.map((p) => ({
         text: p.name,
         link: poetPath(d.id, p.id)
