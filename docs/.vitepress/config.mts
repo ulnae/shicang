@@ -100,6 +100,11 @@ export default defineConfig({
   // 构建缓存目录：可用 VP_CACHE_DIR 环境变量指向全新目录，
   // 避免 VitePress 启动时批量清理旧缓存触发本机安全删除钩子拦截
   cacheDir: process.env.VP_CACHE_DIR || undefined,
+  // 把全站页面 hash map（约 275KB）抽成独立 chunk 共享，
+  // 不再内联进每个 HTML（否则 4174 页 × 688KB → 产物 3.4GB，构建写盘极慢）
+  metaChunk: true,
+  // 本机 6 核 CPU，默认并发 64 过高（争抢 CPU/内存、上下文切换开销大）
+  buildConcurrency: 8,
   base,
   title: '诗藏',
   description: `收录${stats.dynastyCount}个分类、${stats.poetCount}位作者、${stats.workCount}篇作品，按朝代与分类系统整理。`,
