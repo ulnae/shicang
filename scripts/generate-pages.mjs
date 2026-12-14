@@ -20,7 +20,6 @@ const totalFiles =
     (sum, d) => sum + d.poets.reduce((n, p) => n + 2 + p.works.length, 0),
     0
   )
-const isTTY = Boolean(process.stdout.isTTY)
 const terminalWidth = process.stdout.columns || 80
 const BAR_WIDTH = 24
 let writtenCount = 0
@@ -38,13 +37,8 @@ function renderProgress(rel) {
   const display = rel.replace(/^docs\//, '')
   const line = `生成中 ${bar} ${String(percent).padStart(3)}% (${writtenCount}/${totalFiles}) ${display}`
 
-  if (isTTY) {
-    // 覆盖整行，防止上一次较长的路径残留
-    process.stdout.write('\r' + line.padEnd(terminalWidth).slice(0, terminalWidth))
-  } else {
-    // 非交互环境（日志重定向 / CI）按百分比换行输出
-    console.log(line)
-  }
+  // 始终用 \r 回到行首覆盖，全程只占一行；padEnd 到固定宽度防止旧路径残留
+  process.stdout.write('\r' + line.padEnd(terminalWidth).slice(0, terminalWidth))
 }
 
 function write(rel, content) {
@@ -203,7 +197,7 @@ ${w.appreciation ? `\n## 赏析\n\n${esc(w.appreciation)}\n` : ''}
   }
 }
 
-if (isTTY) process.stdout.write('\n')
+process.stdout.write('\n')
 console.log(
   `生成完成：共写入 ${writtenCount} 个文件（${stats.dynastyCount} 个朝代、${stats.poetCount} 位作者、${stats.workCount} 篇作品）。`
 )
