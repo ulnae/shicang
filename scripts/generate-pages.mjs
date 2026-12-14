@@ -20,32 +20,41 @@ const totalFiles =
     (sum, d) => sum + d.poets.reduce((n, p) => n + 2 + p.works.length, 0),
     0
   )
-const terminalWidth = process.stdout.columns || 80
-const BAR_WIDTH = 24
+const BAR_WIDTH = 20
 let writtenCount = 0
 let lastPercent = -1
+let progressShown = false
 
-function renderProgress(rel) {
+// 进度模式：默认单行覆盖；设 GEN_PROGRESS=off 可关闭中间进度（仅保留结束汇总）。
+//
+// 关键：进度行刻意只用 ASCII 且宽度固定（约 30 列）。
+// 之前的版本含中文「生成中」和 █░ 方块——这些在终端里占 2 列，加上长路径后
+// 实际显示宽度远超终端列宽，触发自动折行；而 \r 只能回到「折行后的物理行」行首，
+// 于是每刷新一次就多占一行，越堆越多（表现为刷屏）。纯 ASCII 短行不会折行，\r 即可稳定覆盖。
+function renderProgress() {
   writtenCount++
   const percent = Math.floor((writtenCount / totalFiles) * 100)
   // 仅在百分比变化时刷新，避免每个文件都写 stdout（约 4000 次无谓 I/O）
   if (percent === lastPercent && writtenCount !== totalFiles) return
   lastPercent = percent
 
-  const filled = Math.round((percent / 100) * BAR_WIDTH)
-  const bar = '█'.repeat(filled) + '░'.repeat(BAR_WIDTH - filled)
-  const display = rel.replace(/^docs\//, '')
-  const line = `生成中 ${bar} ${String(percent).padStart(3)}% (${writtenCount}/${totalFiles}) ${display}`
+  const mode = process.env.GEN_PROGRESS || 'on'
+  if (mode === 'off') return
 
-  // 始终用 \r 回到行首覆盖，全程只占一行；padEnd 到固定宽度防止旧路径残留
-  process.stdout.write('\r' + line.padEnd(terminalWidth).slice(0, terminalWidth))
+  const filled = Math.round((percent / 100) * BAR_WIDTH)
+  const bar = '='.repeat(filled) + '-'.repeat(BAR_WIDTH - filled)
+  const line = `[${bar}] ${String(percent).padStart(3)}% ${writtenCount}/${totalFiles}`
+
+  // \r 回到行首覆盖同一行；行宽固定且远小于终端宽度，不会折行
+  process.stdout.write('\r' + line)
+  progressShown = true
 }
 
 function write(rel, content) {
   const abs = path.join(root, rel)
   fs.mkdirSync(path.dirname(abs), { recursive: true })
   fs.writeFileSync(abs, content, 'utf8')
-  renderProgress(rel)
+  renderProgress()
 }
 
 function esc(s = '') {
@@ -197,7 +206,7 @@ ${w.appreciation ? `\n## 赏析\n\n${esc(w.appreciation)}\n` : ''}
   }
 }
 
-process.stdout.write('\n')
+if (progressShown) process.stdout.write('\n')
 console.log(
   `生成完成：共写入 ${writtenCount} 个文件（${stats.dynastyCount} 个朝代、${stats.poetCount} 位作者、${stats.workCount} 篇作品）。`
 )
