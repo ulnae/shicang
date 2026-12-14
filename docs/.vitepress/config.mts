@@ -101,7 +101,7 @@ export default defineConfig({
   // 避免 VitePress 启动时批量清理旧缓存触发本机安全删除钩子拦截
   cacheDir: process.env.VP_CACHE_DIR || undefined,
   base,
-  title: '诗藏 · 历代诗文',
+  title: '诗藏',
   description: `收录${stats.dynastyCount}个分类、${stats.poetCount}位作者、${stats.workCount}篇作品，按朝代与分类系统整理。`,
   lang: 'zh-CN',
   lastUpdated: false,
