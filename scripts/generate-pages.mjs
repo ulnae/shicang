@@ -98,7 +98,7 @@ function renderText(work) {
     .join('\n')
 }
 
-const section = (title, body) => (body ? `## ${title}\n\n${body}` : '')
+const section = (title, body, level = 2) => (body ? `${'#'.repeat(level)} ${title}\n\n${body}` : '')
 
 // ---------------------------------------------------------------- 页面模板
 
@@ -197,7 +197,11 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 }
 
 function workPage(d, p, w) {
-  const body = [renderText(w), section('注释', hardBreakLines(w.notes)), section('赏析', paragraphs(w.appreciation))]
+  const body = [
+    section('原文', renderText(w)),
+    section('注释', hardBreakLines(w.notes), 3),
+    section('赏析', paragraphs(w.appreciation), 3)
+  ]
     .filter(Boolean)
     .join('\n\n')
 
