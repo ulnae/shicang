@@ -1,19 +1,15 @@
 /**
- * 作品页视觉层级：突出原文，弱化注释与赏析。
- * 依赖 VitePress 生成的中文标题 id（原文 / 注释 / 赏析），
- * 这些 id 仅作品页存在，故不会误伤其他页面。
+ * 作品页视觉层级：突出原文诗句，弱化注释与赏析。
+ *
+ * 锚点说明：作品页结构为 h1(标题) → blockquote(作者信息) → blockquote(诗句)
+ * → h2(注释) → h2(赏析)。注释/赏析 h2 带中文 id，仅作品页存在，故用属性选择器
+ * 精确定位、零误伤其他页面。原文诗句块用「作者信息块 + 相邻 blockquote」定位。
  */
 
-/* 原文标题：去掉和其他章节一样的顶部横线，收拢上间距 */
-.vp-doc h2[id='原文'] {
-  margin: 32px 0 16px;
-  border-top: none;
-  padding-top: 0;
-}
-
-/* 原文诗句块：从默认「灰色引用」翻正为主角——主色、浅底、品牌色左边框 */
-.vp-doc h2[id='原文'] + blockquote {
-  margin: 20px 0 28px;
+/* 原文诗句块：从默认「灰色引用」翻正为主角——主色、浅底、品牌色左边框。
+   生成脚本已移除「原文」标题，故诗句块是作者信息 blockquote 的相邻下一个兄弟。 */
+.vp-doc > blockquote:first-of-type + blockquote {
+  margin: 24px 0 32px;
   padding: 18px 24px;
   border-left: 3px solid var(--vp-c-brand-1);
   border-radius: 0 8px 8px 0;
@@ -21,23 +17,37 @@
   color: var(--vp-c-text-1);
 }
 
-.vp-doc h2[id='原文'] + blockquote > p {
+.vp-doc > blockquote:first-of-type + blockquote > p {
   margin: 0;
   font-size: 19px;
   line-height: 1.9;
   color: var(--vp-c-text-1);
 }
 
-/* 注释 / 赏析标题：降级为小标题，去横线，次色 */
+/* 注释 / 赏析标题：中等强化——17px、主色、600 字重、浅底 + 品牌色左边框，
+   在正文里一眼可辨，但仍保持辅助层定位（比原文诗句 19px 略小）。 */
 .vp-doc h2[id='注释'],
 .vp-doc h2[id='赏析'] {
-  margin: 28px 0 8px;
+  margin: 28px 0 12px;
   border-top: none;
-  padding-top: 0;
-  font-size: 15px;
-  font-weight: 500;
+  border-left: 3px solid var(--vp-c-brand-1);
+  border-radius: 0 6px 6px 0;
+  padding: 6px 12px;
+  font-size: 17px;
+  font-weight: 600;
   line-height: 24px;
-  color: var(--vp-c-text-2);
+  color: var(--vp-c-text-1);
+  background-color: var(--vp-c-bg-soft);
+}
+
+/* 锚点 # 错位修复：VitePress 默认 .vp-doc h2 .header-anchor 为 top:24px，
+   那是配合默认 h2 的 padding-top:24px 设计的。这里 padding 已改为 6px，
+   若沿用 24px 锚点会下沉错位。重设为 6px 与新 padding 对齐；
+   同时 margin-left 由 -0.87em 拉近到 -0.6em，避免紧贴左边框。 */
+.vp-doc h2[id='注释'] .header-anchor,
+.vp-doc h2[id='赏析'] .header-anchor {
+  top: 6px;
+  margin-left: -0.6em;
 }
 
 /* 注释 / 赏析正文：缩小字号、收紧行高、次色，退居辅助层 */

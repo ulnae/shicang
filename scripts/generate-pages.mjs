@@ -222,8 +222,6 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 
 > **作者**：[${p.name}](./index.md) ｜ **朝代**：[${d.name}](/poetry/${d.id}/) ｜ **体裁**：${w.genre}
 
-## 原文
-
 ${lines}
 ${notesSection}${appreciationSection}
 ---
