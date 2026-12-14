@@ -1,0 +1,50 @@
+/**
+ * 作品页视觉层级：突出原文，弱化注释与赏析。
+ * 依赖 VitePress 生成的中文标题 id（原文 / 注释 / 赏析），
+ * 这些 id 仅作品页存在，故不会误伤其他页面。
+ */
+
+/* 原文标题：去掉和其他章节一样的顶部横线，收拢上间距 */
+.vp-doc h2[id='原文'] {
+  margin: 32px 0 16px;
+  border-top: none;
+  padding-top: 0;
+}
+
+/* 原文诗句块：从默认「灰色引用」翻正为主角——主色、浅底、品牌色左边框 */
+.vp-doc h2[id='原文'] + blockquote {
+  margin: 20px 0 28px;
+  padding: 18px 24px;
+  border-left: 3px solid var(--vp-c-brand-1);
+  border-radius: 0 8px 8px 0;
+  background-color: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+}
+
+.vp-doc h2[id='原文'] + blockquote > p {
+  margin: 0;
+  font-size: 19px;
+  line-height: 1.9;
+  color: var(--vp-c-text-1);
+}
+
+/* 注释 / 赏析标题：降级为小标题，去横线，次色 */
+.vp-doc h2[id='注释'],
+.vp-doc h2[id='赏析'] {
+  margin: 28px 0 8px;
+  border-top: none;
+  padding-top: 0;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 24px;
+  color: var(--vp-c-text-2);
+}
+
+/* 注释 / 赏析正文：缩小字号、收紧行高、次色，退居辅助层 */
+.vp-doc h2[id='注释'] ~ p,
+.vp-doc h2[id='赏析'] ~ p {
+  margin: 8px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}

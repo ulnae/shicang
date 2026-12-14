@@ -1,6 +1,7 @@
 import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import Giscus from './components/Giscus.vue'
+import './custom.css'
 
 // 扩展默认主题：在文档页挂载 giscus 评论组件。
 // 注意：VitePress 1.6.4 无 doc-content-after 插槽（渲染会被静默丢弃），
