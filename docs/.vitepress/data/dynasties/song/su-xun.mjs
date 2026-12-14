@@ -8,7 +8,6 @@ export default {
   "title": "唐宋八大家 · 纵横家",
   "tags": [
     "论说散文",
-    "高中",
     "史论"
   ],
   "bio": [

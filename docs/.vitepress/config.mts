@@ -134,7 +134,6 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       ...dynastyNav,
-      { text: '收录分析', link: '/散文收录缺口分析' },
       { text: '关于', link: '/about' }
     ],
 

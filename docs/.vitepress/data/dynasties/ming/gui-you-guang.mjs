@@ -8,7 +8,6 @@ export default {
   "title": "唐宋派代表 · 明文大家",
   "tags": [
     "抒情散文",
-    "高中",
     "归有光"
   ],
   "bio": [

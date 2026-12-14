@@ -8,7 +8,6 @@ export default {
   "title": "南朝道士 · 山中宰相",
   "tags": [
     "山水小品",
-    "初中",
     "骈文"
   ],
   "bio": [

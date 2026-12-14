@@ -8,7 +8,6 @@ export default {
   "title": "桐城派集大成者",
   "tags": [
     "山水游记",
-    "高中",
     "桐城派"
   ],
   "bio": [

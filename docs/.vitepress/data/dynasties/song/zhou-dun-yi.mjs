@@ -8,7 +8,6 @@ export default {
   "title": "理学开山 · 濂溪先生",
   "tags": [
     "说理小品",
-    "初中",
     "理学"
   ],
   "bio": [

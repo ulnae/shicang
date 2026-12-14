@@ -8,7 +8,6 @@ export default {
   "title": "明初诗文三大家 · 太史公",
   "tags": [
     "赠序",
-    "初中",
     "勤学"
   ],
   "bio": [

@@ -8,7 +8,6 @@ export default {
   "title": "明末清初散文大家",
   "tags": [
     "山水小品",
-    "初中",
     "湖心亭"
   ],
   "bio": [
