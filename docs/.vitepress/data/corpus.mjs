@@ -1,75 +1,103 @@
 /**
- * 历代诗词曲语料总入口
- * 数据字段说明：
- *   dynasty: { id, name, years, slogan, intro, poets[] }
- *   poet:    { id, name, zi, hao, years, title, tags[], bio[], works[] }
- *   work:    { id, title, genre, text[], notes, appreciation }
+ * 历代诗文语料总入口：扫描 data/ 下的目录结构，装配成页面生成与导航所需的数据。
+ *
+ * 目录约定（新增内容只需按此放文件，无需改代码）：
+ *   data/dynasties/<朝代>/_meta.mjs    朝代元信息 { order, id, name, years, slogan, intro }
+ *   data/dynasties/<朝代>/<作者>.mjs    一位作者 { order, id, name, zi, hao, years, title, tags, bio, works }
+ *   data/classics/_meta.mjs            典籍板块元信息（结构同朝代）
+ *   data/classics/<分类>/_meta.mjs      典籍分类 { order, id, name }
+ *   data/classics/<分类>/<书名>.mjs     一部典籍 { order, ...同作者结构 }
+ *
+ * 字段约定：
+ *   order   同一文件夹内的展示顺序，缺省排在最后
+ *   works:  { id, title, genre, text[], notes, appreciation, layout? }
+ *           layout: 'prose' → text 一个元素一段（散文）
+ *           缺省            → text 一个元素一行（诗词）
  *
  * 原文主要依据公开中文古诗文数据库（github.com/chinese-poetry/chinese-poetry）
  * 及通行整理本核对；生平和赏析为本站编写。
  */
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 
-import xianqin from './dynasties/xianqin.mjs'
-import hanwei from './dynasties/hanwei.mjs'
-import tang from './dynasties/tang.mjs'
-import wudai from './dynasties/wudai.mjs'
-import song from './dynasties/song.mjs'
-import yuan from './dynasties/yuan.mjs'
-import ming from './dynasties/ming.mjs'
-import qing from './dynasties/qing.mjs'
-import jindai from './dynasties/jindai.mjs'
-import jingji from './dynasties/classics/index.mjs'
-import proseBlocks from './prose/index.mjs'
+const META_FILE = '_meta.mjs'
+const LAST = Number.MAX_SAFE_INTEGER
 
-// 教材散文补充：按作者融入对应朝代。
-// 已有作者（按 id 或 name 匹配）追加其散文作品；新作者则新建条目。
-// 这样导航、侧边栏、搜索、作品页全部沿用「朝代 → 作者 → 作品」体系，无需改动生成脚本。
-//
-// 排版约定：散文的 text 数组「一个元素 = 一个段落」，不留空字符串分隔；
-// 合并时统一打上 layout: 'prose'，由生成脚本按段渲染（段间空行）。
-// 诗词仍旧「一个元素 = 一行」，行间硬换行，两者互不影响。
-function mergeProse(base, blocks) {
-  const asProse = (works) => works.map((w) => ({ ...w, layout: 'prose' }))
-  // 同一朝代可能拆成多个数据文件（如近代散文分两批），需累积而非覆盖。
-  const byDynasty = new Map()
-  for (const b of blocks) {
-    const list = byDynasty.get(b.dynastyId) || []
-    list.push(...b.poets)
-    byDynasty.set(b.dynastyId, list)
+// 数据目录在两种运行环境下位置不同：
+// - 直接运行脚本（node scripts/*.mjs）时，import.meta.url 指向本文件所在的 data/；
+// - VitePress 加载 config.mts 时会把配置打包到 docs/.vitepress/ 下的临时文件，
+//   import.meta.url 指向那里，数据目录在其下的 data/。
+function resolveDataDir() {
+  const here = path.dirname(fileURLToPath(import.meta.url))
+  const candidates = [here, path.join(here, 'data')]
+  for (let dir = process.cwd(), parent; dir !== parent; parent = dir, dir = path.dirname(dir)) {
+    candidates.push(path.join(dir, 'docs', '.vitepress', 'data'))
   }
-  return base.map((d) => {
-    const extra = byDynasty.get(d.id)
-    if (!extra || !extra.length) return d
-    const poets = d.poets.map((p) => ({ ...p, works: [...p.works] }))
-    for (const ep of extra) {
-      const existing = poets.find((p) => p.id === ep.id || p.name === ep.name)
-      if (existing) {
-        const ids = new Set(existing.works.map((w) => w.id))
-        for (const w of asProse(ep.works)) if (!ids.has(w.id)) existing.works.push(w)
-      } else {
-        poets.push({ ...ep, works: asProse(ep.works) })
-      }
-    }
-    return { ...d, poets }
-  })
+  const found = candidates.find((dir) => fs.existsSync(path.join(dir, 'dynasties')))
+  if (!found) throw new Error(`找不到数据目录，已尝试：\n${candidates.join('\n')}`)
+  return found
 }
 
-// 先秦数据已统一为单文件 xianqin.mjs，节选均已处理为全文。
-export const dynasties = mergeProse(
-  [
-    xianqin,
-    hanwei,
-    tang,
-    wudai,
-    song,
-    yuan,
-    ming,
-    qing,
-    jindai,
-    jingji
-  ],
-  proseBlocks
-)
+const DATA_DIR = resolveDataDir()
+
+const loadModule = async (file) => (await import(pathToFileURL(file).href)).default
+
+function subDirs(dir) {
+  return fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((e) => e.isDirectory())
+    .map((e) => e.name)
+}
+
+function entryFiles(dir) {
+  return fs
+    .readdirSync(dir, { withFileTypes: true })
+    .filter((e) => e.isFile() && e.name.endsWith('.mjs') && e.name !== META_FILE)
+    .map((e) => e.name)
+}
+
+const withoutOrder = ({ order, ...rest }) => rest
+
+// 读取目录下全部条目（不含 _meta.mjs），按 order 升序、同序按 id 排。
+async function loadEntries(dir) {
+  const entries = []
+  for (const name of entryFiles(dir)) entries.push(await loadModule(path.join(dir, name)))
+  entries.sort((a, b) => (a.order ?? LAST) - (b.order ?? LAST) || String(a.id).localeCompare(String(b.id)))
+  return entries.map(withoutOrder)
+}
+
+// 读取一个「朝代」文件夹：_meta.mjs + 作者文件。
+async function loadDynasty(dir) {
+  const meta = await loadModule(path.join(dir, META_FILE))
+  return { order: meta.order, value: { ...withoutOrder(meta), poets: await loadEntries(dir) } }
+}
+
+// 读取典籍：板块 _meta.mjs + 各分类文件夹（分类 _meta.mjs + 典籍文件），按分类顺序拼接。
+async function loadClassics(root) {
+  const meta = await loadModule(path.join(root, META_FILE))
+  const categories = []
+  for (const name of subDirs(root)) {
+    const dir = path.join(root, name)
+    const cat = await loadModule(path.join(dir, META_FILE))
+    categories.push({ order: cat.order, value: await loadEntries(dir) })
+  }
+  categories.sort((a, b) => (a.order ?? LAST) - (b.order ?? LAST))
+  return { order: meta.order, value: { ...withoutOrder(meta), poets: categories.flatMap((c) => c.value) } }
+}
+
+const sections = []
+for (const name of subDirs(path.join(DATA_DIR, 'dynasties'))) {
+  sections.push(await loadDynasty(path.join(DATA_DIR, 'dynasties', name)))
+}
+sections.push(await loadClassics(path.join(DATA_DIR, 'classics')))
+sections.sort((a, b) => (a.order ?? LAST) - (b.order ?? LAST))
+
+/** 典籍板块的 id（用于区分诗人与典籍的统计口径、页面渲染）。 */
+export const CLASSICS_ID = 'jingji'
+
+/** 全部板块（9 个朝代 + 典籍），每项 { id, name, years, slogan, intro, poets[] }。 */
+export const dynasties = sections.map((s) => s.value)
 
 export const allPoets = dynasties.flatMap((d) =>
   d.poets.map((p) => ({ ...p, dynastyId: d.id, dynastyName: d.name }))

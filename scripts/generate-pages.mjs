@@ -1,71 +1,68 @@
 /**
- * 根据 docs/.vitepress/data 中的结构化语料生成 Markdown 页面。
+ * 根据 docs/.vitepress/data 中的结构化语料生成全站 Markdown 页面。
+ *
+ * 页面布局：
+ *   docs/poetry/index.md                     总览
+ *   docs/poetry/<板块>/index.md              朝代（或典籍）首页
+ *   docs/poetry/<板块>/<作者>/index.md        作者主页
+ *   docs/poetry/<板块>/<作者>/biography.md    作者简介
+ *   docs/poetry/<板块>/<作者>/<作品>.md       作品详情
+ *
  * 运行：node scripts/generate-pages.mjs
+ * 进度条：默认开启单行刷新（纯 ASCII、定宽，避免终端折行刷屏）；GEN_PROGRESS=off 可关闭。
  */
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { dynasties, stats } from '../docs/.vitepress/data/corpus.mjs'
+import { dynasties, stats, CLASSICS_ID } from '../docs/.vitepress/data/corpus.mjs'
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const root = path.resolve(__dirname, '..')
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
-// ---------- 进度显示 ----------
-// 预先统计本次要写入的文件总数：
-//   总览页 1 + 各朝代首页 N + 每位作者（主页 + 生平）2 页 + 每篇作品 1 页
-const totalFiles =
-  1 +
-  dynasties.length +
-  dynasties.reduce(
-    (sum, d) => sum + d.poets.reduce((n, p) => n + 2 + p.works.length, 0),
-    0
-  )
-const BAR_WIDTH = 20
-let writtenCount = 0
-let lastPercent = -1
-let progressShown = false
+// ---------------------------------------------------------------- 写入器
 
-// 进度模式：默认单行覆盖；设 GEN_PROGRESS=off 可关闭中间进度（仅保留结束汇总）。
-//
-// 关键：进度行刻意只用 ASCII 且宽度固定（约 30 列）。
-// 之前的版本含中文「生成中」和 █░ 方块——这些在终端里占 2 列，加上长路径后
-// 实际显示宽度远超终端列宽，触发自动折行；而 \r 只能回到「折行后的物理行」行首，
-// 于是每刷新一次就多占一行，越堆越多（表现为刷屏）。纯 ASCII 短行不会折行，\r 即可稳定覆盖。
-function renderProgress() {
-  writtenCount++
-  const percent = Math.floor((writtenCount / totalFiles) * 100)
-  // 仅在百分比变化时刷新，避免每个文件都写 stdout（约 4000 次无谓 I/O）
-  if (percent === lastPercent && writtenCount !== totalFiles) return
-  lastPercent = percent
+const PAGE_COUNT =
+  1 + dynasties.length + dynasties.reduce((n, d) => n + d.poets.reduce((m, p) => m + 2 + p.works.length, 0), 0)
 
-  const mode = process.env.GEN_PROGRESS || 'on'
-  if (mode === 'off') return
+function createWriter(total) {
+  const BAR_WIDTH = 20
+  const enabled = (process.env.GEN_PROGRESS || 'on') !== 'off'
+  let written = 0
+  let lastPercent = -1
+  let shown = false
 
-  const filled = Math.round((percent / 100) * BAR_WIDTH)
-  const bar = '='.repeat(filled) + '-'.repeat(BAR_WIDTH - filled)
-  const line = `[${bar}] ${String(percent).padStart(3)}% ${writtenCount}/${totalFiles}`
+  const render = () => {
+    written++
+    if (!enabled) return
+    const percent = Math.floor((written / total) * 100)
+    if (percent === lastPercent && written !== total) return
+    lastPercent = percent
+    const filled = Math.round((percent / 100) * BAR_WIDTH)
+    const bar = '='.repeat(filled) + '-'.repeat(BAR_WIDTH - filled)
+    process.stdout.write(`\r[${bar}] ${String(percent).padStart(3)}% ${written}/${total}`)
+    shown = true
+  }
 
-  // \r 回到行首覆盖同一行；行宽固定且远小于终端宽度，不会折行
-  process.stdout.write('\r' + line)
-  progressShown = true
+  return {
+    write(rel, content) {
+      const abs = path.join(ROOT, rel)
+      fs.mkdirSync(path.dirname(abs), { recursive: true })
+      fs.writeFileSync(abs, content, 'utf8')
+      render()
+    },
+    done() {
+      if (shown) process.stdout.write('\n')
+      return written
+    }
+  }
 }
 
-function write(rel, content) {
-  const abs = path.join(root, rel)
-  fs.mkdirSync(path.dirname(abs), { recursive: true })
-  fs.writeFileSync(abs, content, 'utf8')
-  renderProgress()
-}
+// ---------------------------------------------------------------- Markdown 工具
 
-function esc(s = '') {
-  // 避免正文中的方括号被误解析为 Markdown 链接
-  return String(s).replace(/\[/g, '\\[').replace(/\]/g, '\\]')
-}
+/** 转义正文中的方括号，避免被解析为 Markdown 链接。 */
+const esc = (s = '') => String(s).replace(/\[/g, '\\[').replace(/\]/g, '\\]')
 
-// 把以 \n 分隔的多行文本渲染成独立行：每行行尾加两空格形成 Markdown 硬换行（<br>）。
-// 用于注释——一条注释一行，行间紧凑。空内容返回空串，供上层跳过整段。
-// 注意 VitePress 默认 breaks=false，单个 \n 会被折叠为空格，故必须显式加行尾双空格。
-function escLines(text) {
+/** 多行文本 → 硬换行行（行尾两空格）。用于注释：一条一行，紧凑排列。 */
+function hardBreakLines(text) {
   if (text == null || !String(text).trim()) return ''
   return String(text)
     .split('\n')
@@ -76,9 +73,8 @@ function escLines(text) {
     .trimEnd()
 }
 
-// 把以 \n 分隔的多段文本渲染成多个 Markdown 段落（段间空行 → 多个 <p>，段间留白）。
-// 用于赏析——每段是独立文章段落，比硬换行更透气。空内容同样返回空串。
-function escParagraphs(text) {
+/** 多行文本 → 多个 Markdown 段落（段间空行）。用于赏析：每段独立 <p>，阅读更透气。 */
+function paragraphs(text) {
   if (text == null || !String(text).trim()) return ''
   return String(text)
     .split('\n')
@@ -88,16 +84,35 @@ function escParagraphs(text) {
     .join('\n\n')
 }
 
-// ---------- 诗歌总览 ----------
-// 典籍（id=jingji）单列一档：作者条目总数 = 各朝代诗人 + 典籍部数。
-const classics = dynasties.find((d) => d.id === 'jingji')
-const classicCount = classics?.poets.length ?? 0
-const poetCount = stats.poetCount - classicCount
-const dynastyCount = stats.dynastyCount - 1
+/** 作品原文 → 引用块。两种版式由作品上的 layout 字段决定：
+ *  - prose：一个元素 = 一个段落，元素之间插入独立 '>' 形成空行；
+ *  - 诗词（缺省）：一个元素 = 一行，行尾两空格硬换行；空字符串元素保留为独立 '>' 作分阕。 */
+function renderText(work) {
+  if (work.layout === 'prose') return work.text.map((para) => `> ${esc(para)}`).join('\n>\n')
+  return work.text
+    .map((line, i, arr) => {
+      if (!line) return '>'
+      const nextIsLine = Boolean(arr[i + 1])
+      return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
+    })
+    .join('\n')
+}
 
-write(
-  'docs/poetry/index.md',
-  `# 历代诗文总览
+const section = (title, body) => (body ? `## ${title}\n\n${body}` : '')
+
+// ---------------------------------------------------------------- 页面模板
+
+function overviewPage() {
+  const classics = dynasties.find((d) => d.id === CLASSICS_ID)
+  const classicCount = classics?.poets.length ?? 0
+  const poetCount = stats.poetCount - classicCount
+  const dynastyCount = stats.dynastyCount - 1
+
+  const rows = dynasties
+    .map((d) => `| [${d.name}](/poetry/${d.id}/) | ${d.years} | ${d.slogan} | ${d.poets.length} ${d.id === CLASSICS_ID ? '部' : '位'} |`)
+    .join('\n')
+
+  return `# 历代诗文总览
 
 ::: tip 阅读指引
 顶部导航按**朝代与典籍**划分，将鼠标悬浮在分类上即可展开其下的全部作者。点击作者进入其内容页，左侧侧边栏第一项为「简介」，其后依次列出全部作品。
@@ -107,31 +122,31 @@ write(
 
 | 分类 | 年代 | 主题 | 收录条目 |
 | --- | --- | --- | --- |
-${dynasties
-  .map(
-    (d) =>
-      `| [${d.name}](/poetry/${d.id}/) | ${d.years} | ${d.slogan} | ${d.poets.length} ${d.id === 'jingji' ? '部' : '位'} |`
-  )
-  .join('\n')}
+${rows}
 
 ## 数据规模
 
 本站当前收录 **${dynastyCount} 个朝代 + 典籍**，共 **${poetCount} 位诗人与 ${classicCount} 部典籍**（合计 ${stats.poetCount} 位作者条目）、**${stats.workCount} 篇作品**。
 `
-)
+}
 
-// ---------- 朝代首页 ----------
-for (const d of dynasties) {
+function dynastyPage(d) {
   const poetRows = d.poets
-    .map(
-      (p) =>
-        `| [${p.name}](/poetry/${d.id}/${p.id}/) | ${p.title} | ${p.years} | ${p.works.length} 篇 |`
-    )
+    .map((p) => `| [${p.name}](/poetry/${d.id}/${p.id}/) | ${p.title} | ${p.years} | ${p.works.length} 篇 |`)
     .join('\n')
 
-  write(
-    `docs/poetry/${d.id}/index.md`,
-    `# ${d.name}
+  // 选读：前 3 位作者的首篇作品，摘录首段作为引子
+  const picks = d.poets
+    .slice(0, 3)
+    .map((p) => {
+      const w = p.works[0]
+      if (!w) return ''
+      return `- **[${w.title}](/poetry/${d.id}/${p.id}/${w.id})** —— ${p.name}：${esc(w.text[0] || '')}`
+    })
+    .filter(Boolean)
+    .join('\n')
+
+  return `# ${d.name}
 
 > ${d.slogan}
 
@@ -145,32 +160,18 @@ ${poetRows}
 
 ## 选读
 
-${d.poets
-  .slice(0, 3)
-  .map((p) => {
-    const w = p.works[0]
-    if (!w) return ''
-    return `- **[${w.title}](/poetry/${d.id}/${p.id}/${w.id})** —— ${p.name}：${esc(w.text[0] || '')}`
-  })
-  .filter(Boolean)
-  .join('\n')}
+${picks}
 `
-  )
 }
 
-// ---------- 诗人内容页 / 生平页 / 作品页 ----------
-for (const d of dynasties) {
-  for (const p of d.poets) {
-    const base = `poetry/${d.id}/${p.id}`
+function poetPage(d, p) {
+  const alias = `${p.zi || '—'}${p.hao && p.hao !== p.zi ? ' · ' + p.hao : ''}`
 
-    // 诗人内容页（入口）
-    write(
-      `docs/${base}/index.md`,
-      `# ${p.name}
+  return `# ${p.name}
 
 | 字号 | 生卒 | 称号 |
 | --- | --- | --- |
-| ${p.zi || '—'}${p.hao && p.hao !== p.zi ? ' · ' + p.hao : ''} | ${p.years} | ${p.title} |
+| ${alias} | ${p.years} | ${p.title} |
 
 > **标签**：${p.tags.join(' · ')}
 
@@ -180,12 +181,10 @@ ${p.bio[0]}
 左侧侧边栏第一项 **「简介」** 为详细生平介绍，其后为本站收录的全部作品。
 :::
 `
-    )
+}
 
-    // 诗人生平页
-    write(
-      `docs/${base}/biography.md`,
-      `# 简介
+function biographyPage(d, p) {
+  return `# 简介
 
 > ${p.title} ｜ ${p.years} ｜ ${p.tags.join(' · ')}
 
@@ -195,49 +194,47 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 
 [← 返回 ${p.name} 主页](./index.md)
 `
-    )
+}
 
-    // 作品详情页
-    for (const w of p.works) {
-      // 两种版式，按作品上的 layout 字段区分：
-      // - 散文（layout: 'prose'）：一个元素 = 一个段落，段间插入独立 '>' 形成空行，
-      //   渲染为多个 <p>，段落之间有正常留白。数据里不再需要空字符串占位。
-      // - 诗词：一个元素 = 一行，行尾两空格硬换行（<br>）；text 中的 '' 作段间隔。
-      const lines =
-        w.layout === 'prose'
-          ? w.text.map((para) => `> ${esc(para)}`).join('\n>\n')
-          : w.text
-              .map((line, i, arr) => {
-                if (!line) return '>'
-                const nextIsLine = Boolean(arr[i + 1])
-                return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
-              })
-              .join('\n')
-      // 注释、赏析各自独立判断：内容为空则连标题一起跳过，不留空标题。
-      const notes = escLines(w.notes)
-      const appreciation = escParagraphs(w.appreciation)
-      const notesSection = notes ? `\n## 注释\n\n${notes}\n` : ''
-      const appreciationSection = appreciation
-        ? `\n## 赏析\n\n${appreciation}\n`
-        : ''
-      write(
-        `docs/${base}/${w.id}.md`,
-        `# ${w.title}
+function workPage(d, p, w) {
+  const body = [renderText(w), section('注释', hardBreakLines(w.notes)), section('赏析', paragraphs(w.appreciation))]
+    .filter(Boolean)
+    .join('\n\n')
+
+  return `# ${w.title}
 
 > **作者**：[${p.name}](./index.md) ｜ **朝代**：[${d.name}](/poetry/${d.id}/) ｜ **体裁**：${w.genre}
 
-${lines}
-${notesSection}${appreciationSection}
+${body}
+
 ---
 
 [← 返回 ${p.name} 主页](./index.md) ｜ [简介](./biography.md)
 `
-      )
+}
+
+// ---------------------------------------------------------------- 主流程
+
+const out = createWriter(PAGE_COUNT)
+
+out.write('docs/poetry/index.md', overviewPage())
+
+for (const d of dynasties) {
+  out.write(`docs/poetry/${d.id}/index.md`, dynastyPage(d))
+
+  for (const p of d.poets) {
+    const base = `docs/poetry/${d.id}/${p.id}`
+
+    out.write(`${base}/index.md`, poetPage(d, p))
+    out.write(`${base}/biography.md`, biographyPage(d, p))
+
+    for (const w of p.works) {
+      out.write(`${base}/${w.id}.md`, workPage(d, p, w))
     }
   }
 }
 
-if (progressShown) process.stdout.write('\n')
+const written = out.done()
 console.log(
-  `生成完成：共写入 ${writtenCount} 个文件（${stats.dynastyCount} 个朝代、${stats.poetCount} 位作者、${stats.workCount} 篇作品）。`
+  `生成完成：共写入 ${written} 个文件（${stats.dynastyCount} 个朝代、${stats.poetCount} 位作者、${stats.workCount} 篇作品）。`
 )

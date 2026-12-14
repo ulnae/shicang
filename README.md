@@ -4,23 +4,23 @@
 
 **在线访问**：<https://ulnae.github.io/shicang/>
 
-目前收录 **9 个朝代 + 典籍**、**255 位诗人与 65 部典籍**（合计 320 位作者条目）、**3519 篇作品**，涵盖先秦风骚、汉魏古诗、唐宋诗词、金元曲、明清及近现代旧体诗，以及经史子集诸部典籍。每篇作品均附原文、注释与赏析，诗人和典籍设有专栏页与背景介绍。
+目前收录 **9 个朝代 + 典籍**、**281 位诗人与 65 部典籍**（合计 346 位作者条目）、**3580 篇作品**，涵盖先秦风骚、汉魏古诗、唐宋诗词、金元曲、明清及近现代旧体诗、历代散文，以及经史子集诸部典籍。每篇作品均附原文、注释与赏析，诗人和典籍设有专栏页与背景介绍。
 
 ## 收录概览
 
 | 板块 | 年代 | 诗人 / 典籍 | 作品 |
 | --- | --- | ---: | ---: |
-| [先秦](https://ulnae.github.io/shicang/poetry/xianqin/) | 远古 — 前 221 年 | 20 位 | 388 篇 |
-| [汉魏六朝](https://ulnae.github.io/shicang/poetry/hanwei/) | 前 206 — 589 年 | 38 位 | 93 篇 |
-| [唐](https://ulnae.github.io/shicang/poetry/tang/) | 618 — 907 年 | 62 位 | 213 篇 |
+| [先秦](https://ulnae.github.io/shicang/poetry/xianqin/) | 远古 — 前 221 年 | 24 位 | 401 篇 |
+| [汉魏六朝](https://ulnae.github.io/shicang/poetry/hanwei/) | 前 206 — 589 年 | 43 位 | 99 篇 |
+| [唐](https://ulnae.github.io/shicang/poetry/tang/) | 618 — 907 年 | 62 位 | 219 篇 |
 | [五代](https://ulnae.github.io/shicang/poetry/wudai/) | 907 — 979 年 | 5 位 | 10 篇 |
-| [宋](https://ulnae.github.io/shicang/poetry/song/) | 960 — 1279 年 | 49 位 | 153 篇 |
+| [宋](https://ulnae.github.io/shicang/poetry/song/) | 960 — 1279 年 | 51 位 | 161 篇 |
 | [元](https://ulnae.github.io/shicang/poetry/yuan/) | 1271 — 1368 年 | 16 位 | 22 篇 |
-| [明](https://ulnae.github.io/shicang/poetry/ming/) | 1368 — 1644 年 | 18 位 | 23 篇 |
-| [清](https://ulnae.github.io/shicang/poetry/qing/) | 1636 — 1912 年 | 19 位 | 32 篇 |
-| [近代](https://ulnae.github.io/shicang/poetry/jindai/) | 1840 — 1949 年 | 28 位 | 39 篇 |
+| [明](https://ulnae.github.io/shicang/poetry/ming/) | 1368 — 1644 年 | 21 位 | 27 篇 |
+| [清](https://ulnae.github.io/shicang/poetry/qing/) | 1636 — 1912 年 | 20 位 | 34 篇 |
+| [近代](https://ulnae.github.io/shicang/poetry/jindai/) | 1840 — 1949 年 | 39 位 | 61 篇 |
 | [典籍](https://ulnae.github.io/shicang/poetry/jingji/) | 上古 — 明清 | 65 部 | 2546 篇 |
-| **合计** | — | **255 位 + 65 部**（320 条目） | **3519 篇** |
+| **合计** | — | **281 位 + 65 部**（346 条目） | **3580 篇** |
 
 > 数据由 `docs/.vitepress/data/corpus.mjs` 实时统计，新增语料后会自动同步到站点描述与总览页；本表为静态快照，改动数据时请一并更新。
 
@@ -66,14 +66,35 @@ npm run build -- --outDir .vitepress/dist_local
 
 ### 数据维护
 
-诗词数据以「每朝代一个 `.mjs` 文件」的形式存放在 `docs/.vitepress/data/dynasties/`，由 `corpus.mjs` 聚合；典籍数据单独放在 `dynasties/classics/` 下，按儒家、诸子、史传、文论、思想、蒙学等分类组织。修改数据后需重新生成页面：
+语料按「一类一个目录，一条一个文件」组织在 `docs/.vitepress/data/` 下，由 `corpus.mjs` 扫描装配，新增作者/典籍只需按约定放文件，无需改代码：
+
+```
+docs/.vitepress/data/
+├── corpus.mjs                  # 加载入口、索引与统计（不含内容）
+├── dynasties/                  # 朝代板块
+│   ├── tang/
+│   │   ├── _meta.mjs           # 朝代元信息：order / id / name / years / slogan / intro
+│   │   ├── li-bai.mjs          # 作者：order + 生平 + works；文件名即 URL 中的作者 id
+│   │   └── ...
+│   └── ...（xianqin / hanwei / wudai / song / yuan / ming / qing / jindai）
+└── classics/                   # 典籍板块（独立于朝代，按分类组织）
+    ├── _meta.mjs               # 板块元信息（id = jingji）
+    ├── rujia/                  # 儒家经典：_meta.mjs + 每部典籍一个文件（文件名即书的 id）
+    ├── zhuzi/  sixiang/  mengxue/  shizhuan/  wenlun/
+```
+
+- **排序**：同目录内按各条目的 `order` 字段升序，缺省排在最后；板块顺序同样由 `_meta.mjs` 的 `order` 决定（朝代 1–9，典籍 10）。
+- **典籍为何不按朝代归类**：65 部书成书年代横跨先秦至清，其中《素书》《三十六计》《名贤集》《黄帝四经》等约十部年代存疑或跨代；且现有「儒家经典 / 先秦诸子 / 历代思想 / 蒙学 / 史传 / 文论」分类与朝代强交叉（蒙学跨南朝到清、历代思想跨汉到清），按朝代拆分会打散这些集合，也会让「本朝诗人」列表混入典籍。故保留典籍独立板块，仅把目录结构对齐为「分类目录 / 典籍文件」。
+- **排版约定**：作品带 `layout: 'prose'` 表示 `text` 一个元素一个段落（散文，段间留白）；缺省表示一个元素一行（诗词，行间硬换行）；诗词中 `text` 的空字符串表示分阕。
+
+修改数据后需重新生成页面：
 
 ```bash
 npm run gen:data   # 根据数据文件生成诗人专辑、作品等 Markdown 页面
 npm run build      # 重新构建
 ```
 
-日常只需维护结构化语料数据（`dynasties/` 下的 `.mjs`），页面由 `generate-pages.mjs` 全量生成。注意它只生成 `docs/poetry/` 下的页面，`index.md`、`about.md` 与本文件需手工维护。
+日常只需维护 `data/` 下的 `.mjs` 数据文件，页面由 `generate-pages.mjs` 全量生成。注意它只生成 `docs/poetry/` 下的页面，`index.md`、`about.md` 与本文件需手工维护。
 
 ## 项目结构
 
@@ -83,8 +104,9 @@ npm run build      # 重新构建
 │   ├── .vitepress/
 │   │   ├── config.mts        # 站点配置（导航、侧边栏、主题扩展）
 │   │   ├── data/             # 语料数据
-│   │   │   ├── corpus.mjs    #   聚合入口与统计
-│   │   │   └── dynasties/    #   各朝代 .mjs + classics/ 典籍数据
+│   │   │   ├── corpus.mjs    #   加载入口与统计
+│   │   │   ├── dynasties/    #   各朝代目录（每作者一个文件）
+│   │   │   └── classics/     #   典籍目录（每分类一个目录，每书一个文件）
 │   │   ├── cache/            # VitePress 构建缓存（可由 VP_CACHE_DIR 改址）
 │   │   └── theme/            # 默认主题扩展 + giscus 评论组件
 │   ├── public/               # 静态资源（logo、favicon）
