@@ -9,12 +9,49 @@ import { dynasties, stats } from '../docs/.vitepress/data/corpus.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const root = path.resolve(__dirname, '..')
-const poetryRoot = path.join(root, 'docs', 'poetry')
+
+// ---------- 进度显示 ----------
+// 预先统计本次要写入的文件总数：
+//   总览页 1 + 各朝代首页 N + 每位作者（主页 + 生平）2 页 + 每篇作品 1 页
+const totalFiles =
+  1 +
+  dynasties.length +
+  dynasties.reduce(
+    (sum, d) => sum + d.poets.reduce((n, p) => n + 2 + p.works.length, 0),
+    0
+  )
+const isTTY = Boolean(process.stdout.isTTY)
+const terminalWidth = process.stdout.columns || 80
+const BAR_WIDTH = 24
+let writtenCount = 0
+let lastPercent = -1
+
+function renderProgress(rel) {
+  writtenCount++
+  const percent = Math.floor((writtenCount / totalFiles) * 100)
+  // 仅在百分比变化时刷新，避免每个文件都写 stdout（约 4000 次无谓 I/O）
+  if (percent === lastPercent && writtenCount !== totalFiles) return
+  lastPercent = percent
+
+  const filled = Math.round((percent / 100) * BAR_WIDTH)
+  const bar = '█'.repeat(filled) + '░'.repeat(BAR_WIDTH - filled)
+  const display = rel.replace(/^docs\//, '')
+  const line = `生成中 ${bar} ${String(percent).padStart(3)}% (${writtenCount}/${totalFiles}) ${display}`
+
+  if (isTTY) {
+    // 覆盖整行，防止上一次较长的路径残留
+    process.stdout.write('\r' + line.padEnd(terminalWidth).slice(0, terminalWidth))
+  } else {
+    // 非交互环境（日志重定向 / CI）按百分比换行输出
+    console.log(line)
+  }
+}
 
 function write(rel, content) {
   const abs = path.join(root, rel)
   fs.mkdirSync(path.dirname(abs), { recursive: true })
   fs.writeFileSync(abs, content, 'utf8')
+  renderProgress(rel)
 }
 
 function esc(s = '') {
@@ -166,6 +203,7 @@ ${w.appreciation ? `\n## 赏析\n\n${esc(w.appreciation)}\n` : ''}
   }
 }
 
+if (isTTY) process.stdout.write('\n')
 console.log(
-  `生成完成：${stats.dynastyCount} 个朝代、${stats.poetCount} 位诗人、${stats.workCount} 篇作品页面。`
+  `生成完成：共写入 ${writtenCount} 个文件（${stats.dynastyCount} 个朝代、${stats.poetCount} 位作者、${stats.workCount} 篇作品）。`
 )
