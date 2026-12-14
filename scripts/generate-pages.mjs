@@ -23,28 +23,34 @@ function esc(s = '') {
 }
 
 // ---------- 诗歌总览 ----------
+// 典籍（id=jingji）单列一档：作者条目总数 = 各朝代诗人 + 典籍部数。
+const classics = dynasties.find((d) => d.id === 'jingji')
+const classicCount = classics?.poets.length ?? 0
+const poetCount = stats.poetCount - classicCount
+const dynastyCount = stats.dynastyCount - 1
+
 write(
   'docs/poetry/index.md',
   `# 历代诗词曲总览
 
 ::: tip 阅读指引
-顶部导航按**朝代**划分，将鼠标悬浮在朝代上即可展开该朝代的全部诗人。点击诗人进入其内容页，左侧侧边栏第一项为「诗人简介」，其后依次列出该诗人的全部作品。
+顶部导航按**朝代与典籍**划分，将鼠标悬浮在分类上即可展开其下的全部作者。点击作者进入其内容页，左侧侧边栏第一项为「诗人简介」，其后依次列出全部作品。
 :::
 
-## 朝代索引
+## 分类索引
 
-| 朝代 | 年代 | 主题 | 诗人数量 |
+| 分类 | 年代 | 主题 | 收录条目 |
 | --- | --- | --- | --- |
 ${dynasties
   .map(
     (d) =>
-      `| [${d.name}](/poetry/${d.id}/) | ${d.years} | ${d.slogan} | ${d.poets.length} 位 |`
+      `| [${d.name}](/poetry/${d.id}/) | ${d.years} | ${d.slogan} | ${d.poets.length} ${d.id === 'jingji' ? '部' : '位'} |`
   )
   .join('\n')}
 
 ## 数据规模
 
-本站当前收录 **${stats.dynastyCount}** 个朝代、**${stats.poetCount}** 位诗人、**${stats.workCount}** 篇作品。
+本站当前收录 **${dynastyCount} 个朝代 + 典籍**，共 **${poetCount} 位诗人与 ${classicCount} 部典籍**（合计 ${stats.poetCount} 位作者条目）、**${stats.workCount} 篇作品**。
 `
 )
 

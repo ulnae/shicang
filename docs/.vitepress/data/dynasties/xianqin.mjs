@@ -1,6 +1,6 @@
 /**
  * 先秦数据（统一单文件）
- * 由 scripts/consolidate-xianqin.mjs 生成：数据集全篇 + 其他渠道全文，节选已处理。
+ * 来源：数据集全篇 + 其他渠道全文，节选已处理为全文。
  * 字段：dynasty { id, name, years, slogan, intro, poets[] }
  *       poet { id, name, zi, hao, years, title, tags[], bio[], works[] }
  *       work { id, title, genre, text[], notes, appreciation, source? }

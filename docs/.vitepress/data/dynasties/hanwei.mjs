@@ -1,6 +1,6 @@
 /**
  * 汉魏六朝数据（单文件，手工精写条目 + 曹操数据集迁移条目）
- * 迁移脚本：scripts/import-hanwei.mjs
+ * 来源：chinese-poetry《曹操诗集》数据集迁移 + 手工精写
  */
 export default {
   "id": "hanwei",

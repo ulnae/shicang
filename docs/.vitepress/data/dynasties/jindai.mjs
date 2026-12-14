@@ -1,6 +1,6 @@
 /**
  * 近代朝数据（单文件，手工精写条目 + chinese-poetry 数据集迁移条目）
- * 扩充脚本：scripts/import-late-dynasties.mjs
+ * 来源：chinese-poetry 数据集迁移 + 手工精写
  */
 export default {
   "id": "jindai",

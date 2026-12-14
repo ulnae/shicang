@@ -1,6 +1,6 @@
 /**
  * 五代数据（词体初兴，南唐李煜）
- * 补充脚本：scripts/writeback-enrich.mjs
+ * 来源：古诗文网抓取 + 手工精写
  */
 export default {
   "id": "wudai",
