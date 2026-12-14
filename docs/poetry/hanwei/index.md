@@ -35,7 +35,7 @@
 | [刘桢](/poetry/hanwei/liu-zhen/) | 建安七子 · 有逸气 | ？ — 217 年 | 1 篇 |
 | [北朝民歌](/poetry/hanwei/bei-chao-min-ge/) | 马上胡音 · 铿锵质朴 | 南北朝时期 | 2 篇 |
 | [南朝民歌](/poetry/hanwei/nan-chao-min-ge/) | 吴声西曲 · 清丽缠绵 | 南北朝时期 | 1 篇 |
-| [班固](/poetry/hanwei/ban-gu/) | 史家巨擘 · 现存最早文人五言诗 | 32 — 92 年 | 1 篇 |
+| [班固](/poetry/hanwei/ban-gu/) | 史家巨擘 · 现存最早文人五言诗 | 32 — 92 年 | 2 篇 |
 | [张衡](/poetry/hanwei/zhang-heng/) | 科圣 · 文理兼宗的全才 | 78 — 139 年 | 1 篇 |
 | [沈约](/poetry/hanwei/shen-yue/) | 永明体宗师 · 四声八病 | 441 — 513 年 | 1 篇 |
 | [江淹](/poetry/hanwei/jiang-yan/) | 江郎才尽的主人公 | 444 — 505 年 | 1 篇 |
@@ -46,6 +46,11 @@
 | [蔡邕](/poetry/hanwei/cai-yong/) | 旷世奇才 · 焦尾琴主人 | 133 — 192 年 | 1 篇 |
 | [鲍令晖](/poetry/hanwei/bao-ling-hui/) | 南朝女诗人 · 鲍照之妹 | 生卒年不详 | 1 篇 |
 | [卢思道](/poetry/hanwei/lu-si-dao/) | 北朝隋初才士 · 长安斗酒 | 约 531 — 586 年 | 1 篇 |
+| [诸葛亮](/poetry/hanwei/zhu-ge-liang/) | 蜀汉丞相 · 政治家军事家 | 181 — 234 年 | 1 篇 |
+| [李密](/poetry/hanwei/li-mi/) | 西晋文学家 · 孝子 | 224 — 287 年 | 1 篇 |
+| [郦道元](/poetry/hanwei/li-dao-yuan/) | 北魏地理学家 · 散文家 | 约 470 — 527 年 | 1 篇 |
+| [陶弘景](/poetry/hanwei/tao-hong-jing/) | 南朝道士 · 山中宰相 | 456 — 536 年 | 1 篇 |
+| [司马迁](/poetry/hanwei/si-ma-qian/) | 史家之绝唱 · 无韵之离骚 | 约前 145 — 约前 86 年 | 1 篇 |
 
 ## 选读
 

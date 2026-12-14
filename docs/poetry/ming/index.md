@@ -17,7 +17,7 @@
 | [袁宏道](/poetry/ming/yuan-hong-dao/) | 公安派 · 性灵说 | 1568 — 1610 年 | 1 篇 |
 | [夏完淳](/poetry/ming/xia-wan-chun/) | 少年抗清英雄 · 诗人 | 1631 — 1647 年 | 1 篇 |
 | [王磐](/poetry/ming/wang-pan/) | 西楼散曲 · 讽刺妙手 | 约 1470 — 1530 年 | 1 篇 |
-| [刘基](/poetry/ming/liu-ji/) | 明初文臣之首 · 诚意伯 | 1311 — 1375 年 | 1 篇 |
+| [刘基](/poetry/ming/liu-ji/) | 明初文臣之首 · 诚意伯 | 1311 — 1375 年 | 2 篇 |
 | [徐渭](/poetry/ming/xu-wei/) | 青藤画派 · 齐白石愿为其磨墨 | 1521 — 1593 年 | 1 篇 |
 | [文徵明](/poetry/ming/wen-zheng-ming/) | 吴门四家 · 江南第一才子 | 1470 — 1559 年 | 1 篇 |
 | [祝允明](/poetry/ming/zhu-yun-ming/) | 吴中四才子 · 草书第一 | 1461 — 1527 年 | 1 篇 |
@@ -26,6 +26,9 @@
 | [李梦阳](/poetry/ming/li-meng-yang/) | 前七子领袖 · 文必秦汉 | 1473 — 1529 年 | 1 篇 |
 | [王世贞](/poetry/ming/wang-shi-zhen/) | 后七子领袖 · 主盟文坛二十年 | 1526 — 1590 年 | 1 篇 |
 | [杨基](/poetry/ming/yang-ji/) | 吴中四杰 · 细雨茸茸 | 1326 — 约 1378 年 | 1 篇 |
+| [归有光](/poetry/ming/gui-you-guang/) | 唐宋派代表 · 明文大家 | 1507 — 1571 年 | 1 篇 |
+| [张岱](/poetry/ming/zhang-dai/) | 明末清初散文大家 | 1597 — 1689 年 | 1 篇 |
+| [宋濂](/poetry/ming/song-lian/) | 明初诗文三大家 · 太史公 | 1310 — 1381 年 | 1 篇 |
 
 ## 选读
 

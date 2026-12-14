@@ -8,13 +8,13 @@
 
 | 诗人 | 称号 | 生卒 | 收录作品 |
 | --- | --- | --- | --- |
-| [苏轼](/poetry/song/su-shi/) | 苏东坡 · 文坛领袖 | 1037 — 1101 年 | 18 篇 |
+| [苏轼](/poetry/song/su-shi/) | 苏东坡 · 文坛领袖 | 1037 — 1101 年 | 20 篇 |
 | [李清照](/poetry/song/li-qing-zhao/) | 词中之帝 · 婉约宗主 | 1084 — 约 1155 年 | 9 篇 |
 | [辛弃疾](/poetry/song/xin-qi-ji/) | 词中之龙 · 爱国词人 | 1140 — 1207 年 | 12 篇 |
 | [陆游](/poetry/song/lu-you/) | 放翁 · 高产诗人 | 1125 — 1210 年 | 16 篇 |
 | [柳永](/poetry/song/liu-yong/) | 词坛革新者 · 慢词大家 | 约 984 — 1053 年 | 4 篇 |
-| [王安石](/poetry/song/wang-an-shi/) | 唐宋八大家 · 变法宰相 | 1021 — 1086 年 | 7 篇 |
-| [欧阳修](/poetry/song/ou-yang-xiu/) | 北宋文坛领袖 | 1007 — 1072 年 | 8 篇 |
+| [王安石](/poetry/song/wang-an-shi/) | 唐宋八大家 · 变法宰相 | 1021 — 1086 年 | 8 篇 |
+| [欧阳修](/poetry/song/ou-yang-xiu/) | 北宋文坛领袖 | 1007 — 1072 年 | 10 篇 |
 | [晏殊](/poetry/song/yan-shu/) | 太平宰相 · 婉约开山 | 991 — 1055 年 | 4 篇 |
 | [秦观](/poetry/song/qin-guan/) | 婉约之宗 · 古之伤心人 | 1049 — 1100 年 | 5 篇 |
 | [周邦彦](/poetry/song/zhou-bang-yan/) | 北宋词的集大成者 | 1056 — 1121 年 | 4 篇 |
@@ -37,7 +37,7 @@
 | [张孝祥](/poetry/song/zhang-xiao-xiang/) | 状元词人 · 上承东坡 | 1132 — 1170 年 | 1 篇 |
 | [刘克庄](/poetry/song/liu-ke-zhuang/) | 江湖诗派大宗师 | 1187 — 1269 年 | 1 篇 |
 | [陈与义](/poetry/song/chen-yu-yi/) | 简斋体 · 江西而自成一家 | 1090 — 1139 年 | 1 篇 |
-| [范仲淹](/poetry/song/fan-zhong-yan/) | 先忧后乐 · 政文双绝 | 989 — 1052 年 | 2 篇 |
+| [范仲淹](/poetry/song/fan-zhong-yan/) | 先忧后乐 · 政文双绝 | 989 — 1052 年 | 3 篇 |
 | [晏几道](/poetry/song/yan-ji-dao/) | 小山词 · 临淄公幼子 | 1038 — 1110 年 | 2 篇 |
 | [贺铸](/poetry/song/he-zhu/) | 贺梅子 · 一川烟草 | 1052 — 1125 年 | 3 篇 |
 | [岳飞](/poetry/song/yue-fei/) | 精忠报国 · 武将词人 | 1103 — 1142 年 | 2 篇 |
@@ -57,6 +57,8 @@
 | [周密](/poetry/song/zhou-mi/) | 草窗词 · 江湖诗史 | 1232 — 1298 年 | 1 篇 |
 | [严蕊](/poetry/song/yan-rui/) | 台州营妓 · 不是爱风尘 | 生卒年不详 | 1 篇 |
 | [王禹偁](/poetry/song/wang-yu-cheng/) | 小畜集 · 北宋诗文革新先驱 | 954 — 1001 年 | 1 篇 |
+| [苏洵](/poetry/song/su-xun/) | 唐宋八大家 · 纵横家 | 1009 — 1066 年 | 1 篇 |
+| [周敦颐](/poetry/song/zhou-dun-yi/) | 理学开山 · 濂溪先生 | 1017 — 1073 年 | 1 篇 |
 
 ## 选读
 

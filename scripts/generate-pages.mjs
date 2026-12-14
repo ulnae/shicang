@@ -199,16 +199,20 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 
     // 作品详情页
     for (const w of p.works) {
-      // 原文逐行渲染：非空行加行尾两空格形成 Markdown 硬换行（<br>），
-      // 空行（text 中的 ''）保留为独立 '>' 以产生段落分隔。
-      // 仅在紧邻下一行非空时追加硬换行，避免段尾多出空行。
-      const lines = w.text
-        .map((line, i, arr) => {
-          if (!line) return '>'
-          const nextIsLine = Boolean(arr[i + 1])
-          return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
-        })
-        .join('\n')
+      // 两种版式，按作品上的 layout 字段区分：
+      // - 散文（layout: 'prose'）：一个元素 = 一个段落，段间插入独立 '>' 形成空行，
+      //   渲染为多个 <p>，段落之间有正常留白。数据里不再需要空字符串占位。
+      // - 诗词：一个元素 = 一行，行尾两空格硬换行（<br>）；text 中的 '' 作段间隔。
+      const lines =
+        w.layout === 'prose'
+          ? w.text.map((para) => `> ${esc(para)}`).join('\n>\n')
+          : w.text
+              .map((line, i, arr) => {
+                if (!line) return '>'
+                const nextIsLine = Boolean(arr[i + 1])
+                return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
+              })
+              .join('\n')
       // 注释、赏析各自独立判断：内容为空则连标题一起跳过，不留空标题。
       const notes = escLines(w.notes)
       const appreciation = escParagraphs(w.appreciation)

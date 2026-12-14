@@ -9,7 +9,7 @@
 | 诗人 | 称号 | 生卒 | 收录作品 |
 | --- | --- | --- | --- |
 | [王国维](/poetry/jindai/wang-guo-wei/) | 人间词话作者 · 学术巨匠 | 1877 — 1927 年 | 2 篇 |
-| [鲁迅](/poetry/jindai/lu-xun/) | 民族魂 · 现代文学奠基人 | 1881 — 1936 年 | 2 篇 |
+| [鲁迅](/poetry/jindai/lu-xun/) | 民族魂 · 现代文学奠基人 | 1881 — 1936 年 | 4 篇 |
 | [徐志摩](/poetry/jindai/xu-zhi-mo/) | 新月派代表 · 浪漫诗人 | 1897 — 1931 年 | 2 篇 |
 | [戴望舒](/poetry/jindai/dai-wang-shu/) | 雨巷诗人 · 现代派代表 | 1905 — 1950 年 | 2 篇 |
 | [梁启超](/poetry/jindai/liang-qi-chao/) | 维新领袖 · 思想家 | 1873 — 1929 年 | 1 篇 |
@@ -36,6 +36,17 @@
 | [陈毅](/poetry/jindai/chen-yi/) | 元帅诗人 · 大雪压青松 | 1901 — 1972 年 | 2 篇 |
 | [叶挺](/poetry/jindai/ye-ting/) | 军神名将 · 囚歌言志 | 1896 — 1946 年 | 1 篇 |
 | [苏曼殊](/poetry/jindai/su-man-shu/) | 诗僧 · 唐人看月 | 1884 — 1918 年 | 1 篇 |
+| [朱自清](/poetry/jindai/zhu-zi-qing/) | 现代散文家 · 诗人 | 1898 — 1948 年 | 4 篇 |
+| [老舍](/poetry/jindai/lao-she/) | 人民艺术家 · 语言大师 | 1899 — 1966 年 | 3 篇 |
+| [巴金](/poetry/jindai/ba-jin/) | 现代文学巨匠 · 人民作家 | 1904 — 2005 年 | 3 篇 |
+| [叶圣陶](/poetry/jindai/ye-sheng-tao/) | 现代作家 · 教育家 | 1894 — 1988 年 | 2 篇 |
+| [茅盾](/poetry/jindai/mao-dun/) | 现代文学巨匠 · 社会活动家 | 1896 — 1981 年 | 1 篇 |
+| [史铁生](/poetry/jindai/shi-tie-sheng/) | 当代作家 · 生命智者 | 1951 — 2010 年 | 2 篇 |
+| [汪曾祺](/poetry/jindai/wang-zeng-qi/) | 当代散文家 · 美食家 | 1920 — 1997 年 | 1 篇 |
+| [杨绛](/poetry/jindai/yang-jiang/) | 当代作家 · 翻译家 | 1911 — 2016 年 | 1 篇 |
+| [沈从文](/poetry/jindai/shen-cong-wen/) | 乡土文学大师 | 1902 — 1988 年 | 1 篇 |
+| [丰子恺](/poetry/jindai/feng-zi-kai/) | 漫画家 · 散文家 | 1898 — 1975 年 | 1 篇 |
+| [许地山](/poetry/jindai/xu-di-shan/) | 现代作家 · 学者 | 1893 — 1941 年 | 1 篇 |
 
 ## 选读
 
