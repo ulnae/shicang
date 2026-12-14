@@ -7,8 +7,10 @@
  */
 
 /* 原文诗句块：从默认「灰色引用」翻正为主角——主色、浅底、品牌色左边框。
-   生成脚本已移除「原文」标题，故诗句块是作者信息 blockquote 的相邻下一个兄弟。 */
-.vp-doc > blockquote:first-of-type + blockquote {
+   生成脚本已移除「原文」标题，诗句块是作者信息 blockquote 的相邻下一个兄弟。
+   注意：VitePress 的 vp-doc 内还嵌有一层 div，blockquote 不是 vp-doc 的直接子元素，
+   故此处必须用后代选择器（不能写 > 直接子选择器，否则整条规则落空）。 */
+.vp-doc blockquote:first-of-type + blockquote {
   margin: 24px 0 32px;
   padding: 18px 24px;
   border-left: 3px solid var(--vp-c-brand-1);
@@ -17,7 +19,7 @@
   color: var(--vp-c-text-1);
 }
 
-.vp-doc > blockquote:first-of-type + blockquote > p {
+.vp-doc blockquote:first-of-type + blockquote > p {
   margin: 0;
   font-size: 19px;
   line-height: 1.9;
