@@ -55,6 +55,47 @@ const base =
     ? `/${rawBase.replace(/^\/+|\/+$/g, '')}/`
     : '/'
 
+// 本地搜索索引分段：VitePress 默认会把每页全文（含典籍正文、注释、赏析）
+// 编入索引，本站点产物约 22MB / 309 万字，点击搜索时主线程反序列化造成卡顿。
+// 这里按页面类型裁剪，保留真正需要全文检索的内容：
+//   · 诗词作品页：保留「原文」正文，注释 / 赏析不索引
+//   · 典籍作品页：仅索引标题（正文数百万字不做全文检索）
+// 其余页面沿用默认分段逻辑。
+function splitSearchSections(path: string, html: string) {
+  const isClassic = path.replace(/\\/g, '/').includes('/jingji/')
+  const headingRegex = /<h(\d*).*?>(.*?<a.*? href="#.*?".*?>.*?<\/a>)<\/h\1>/gi
+  const headingContentRegex = /(.*?)<a.*? href="#(.*?)".*?>.*?<\/a>/i
+  const stripTags = (s: string) => s.replace(/<[^>]*>/g, '')
+
+  const result = html.split(headingRegex)
+  result.shift()
+  const sections: { anchor: string; titles: string[]; text: string }[] = []
+  let parentTitles: string[] = []
+
+  for (let i = 0; i < result.length; i += 3) {
+    const level = parseInt(result[i]) - 1
+    const m = headingContentRegex.exec(result[i + 1])
+    const title = stripTags(m?.[1] ?? '').trim()
+    const anchor = m?.[2] ?? ''
+    const content = result[i + 2]
+    if (!title || !content) continue
+
+    // 典籍页仅保留 h1 标题段（作品名 + 作者信息），正文/注释/赏析全部跳过
+    if (isClassic && level > 0) continue
+    // 诗词页的注释、赏析不进索引
+    if (title === '注释' || title === '赏析') continue
+
+    let titles = parentTitles.slice(0, level)
+    titles[level] = title
+    titles = titles.filter(Boolean)
+    sections.push({ anchor, titles, text: stripTags(content) })
+
+    if (level === 0) parentTitles = [title]
+    else parentTitles[level] = title
+  }
+  return sections
+}
+
 export default defineConfig({
   // 构建缓存目录：可用 VP_CACHE_DIR 环境变量指向全新目录，
   // 避免 VitePress 启动时批量清理旧缓存触发本机安全删除钩子拦截
@@ -106,7 +147,12 @@ export default defineConfig({
     docFooter: { prev: '上一篇', next: '下一篇' },
     search: {
       provider: 'local',
-      options: { translations: { button: { buttonText: '搜索诗词', buttonAriaLabel: '搜索' } } }
+      options: {
+        translations: { button: { buttonText: '搜索诗词', buttonAriaLabel: '搜索' } },
+        // 官方分段钩子：控制哪些内容进入索引。fields 保持默认三字段不动，
+        // 避免重演「只留标题、正文检索失效」的问题。
+        miniSearch: { _splitIntoSections: splitSearchSections }
+      }
     },
     footer: {
       message: '诗藏 · 历代诗文',
