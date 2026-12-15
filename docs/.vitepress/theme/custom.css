@@ -12,17 +12,18 @@
   line-height: 24px;
 }
 
-/* 赏析正文：默认 16px → 14px，行高略收，紧跟在小标题之后 */
+/* 注释列表项 与 赏析正文：统一字号/行高，保证两者永远一致。
+   注释由段落改为无序列表后曾因选择器未命中而回落到默认 16px，
+   故把两种正文合并为同一组规则，改一处即两处同步。 */
+.vp-doc h3[id='注释'] ~ ul,
 .vp-doc h3[id='赏析'] ~ p {
   font-size: 14px;
   line-height: 1.7;
 }
 
-/* 注释列表：14px，收紧 VitePress 默认的列表外边距与项间距，一条一项紧凑排列 */
+/* 注释列表：收紧 VitePress 默认的列表外边距，一条一项紧凑排列 */
 .vp-doc h3[id='注释'] ~ ul {
   margin: 8px 0 0;
-  font-size: 14px;
-  line-height: 1.7;
 }
 
 .vp-doc h3[id='注释'] ~ ul > li + li {
