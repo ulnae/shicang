@@ -70,8 +70,10 @@ export default {
         "子孙虽愚，诗书宜读。",
         "刻薄成家，理无久享。"
       ],
-      "notes": "《名贤集》四言集。",
-      "appreciation": ""
+      "notes": [
+        "《名贤集》四言集。"
+      ],
+      "appreciation": []
     },
     {
       "id": "863bfb5744b3-298dbe7192cf",
@@ -146,8 +148,10 @@ export default {
         "乖汉瞒痴汉，痴汉总不知。",
         "乖汉做驴子，却被痴汉骑。"
       ],
-      "notes": "《名贤集》五言集。",
-      "appreciation": ""
+      "notes": [
+        "《名贤集》五言集。"
+      ],
+      "appreciation": []
     },
     {
       "id": "863bfb5744b3-a804468dad78",
@@ -170,8 +174,10 @@ export default {
         "泰山不却微尘，积少垒成高大。",
         "人道谁无烦恼，风来浪也白头。"
       ],
-      "notes": "《名贤集》六言集。",
-      "appreciation": ""
+      "notes": [
+        "《名贤集》六言集。"
+      ],
+      "appreciation": []
     },
     {
       "id": "863bfb5744b3-e3dd6fb1bab4",
@@ -228,8 +234,10 @@ export default {
         "一字千金价不多，会文会算有谁过？",
         "身小会文国家用，大汉空长作什么？"
       ],
-      "notes": "《名贤集》七言集。",
-      "appreciation": ""
+      "notes": [
+        "《名贤集》七言集。"
+      ],
+      "appreciation": []
     }
   ]
 }

@@ -253,8 +253,10 @@ export default {
         "勤有功，戏无益。",
         "戒之哉，宜勉力。"
       ],
-      "notes": "《三字经》全文。",
-      "appreciation": ""
+      "notes": [
+        "《三字经》全文。"
+      ],
+      "appreciation": []
     }
   ]
 }

@@ -216,8 +216,10 @@ export default {
         "死而谥，今也。",
         "古者生无爵，死无谥。"
       ],
-      "notes": "《仪礼》士冠礼第一。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》士冠礼第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-20fd07ccf053",
@@ -490,8 +492,10 @@ export default {
         "主妇荐，奠酬，无币。",
         "婿出，主人送，再拜。"
       ],
-      "notes": "《仪礼》士昏礼第二。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》士昏礼第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-e23ebf621b0d",
@@ -587,8 +591,10 @@ export default {
         "宅者在邦，则曰市井之臣；在野，则曰草茅之臣，庶人则曰刺草之臣。",
         "他国之人则曰外臣。"
       ],
-      "notes": "《仪礼》士相见礼第三。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》士相见礼第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-64d022bd1372",
@@ -844,8 +850,10 @@ export default {
         "若有诸公，则大夫于主人之北，西面。",
         "主人之赞者，西面北上，不与，无算爵，然后与。"
       ],
-      "notes": "《仪礼》乡饮酒礼第四。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》乡饮酒礼第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-9b579673517c",
@@ -1430,8 +1438,10 @@ export default {
         "唯君有射于国中，其馀否。",
         "君在，大夫射，则肉袒。"
       ],
-      "notes": "《仪礼》乡射礼第五。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》乡射礼第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-ae5c727aa311",
@@ -1752,8 +1762,10 @@ export default {
         "”相者对曰：“吾子无自辱焉。",
         "”有房中之乐。"
       ],
-      "notes": "《仪礼》燕礼第六。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》燕礼第六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-e75272eca7bc",
@@ -2357,8 +2369,10 @@ export default {
         "卿、大夫皆出，公不送。",
         "公入，《骜》。"
       ],
-      "notes": "《仪礼》大射仪第七。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》大射仪第七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-dfc1f258c8d6",
@@ -2962,8 +2976,10 @@ export default {
         "唯大聘有几筵。",
         "十斗曰斛，十六斗曰籔，十薮曰秉，二百四十斗，四秉曰筥，十筥曰稯，十稯曰秅，四百秉为一秅。"
       ],
-      "notes": "《仪礼》聘礼第八。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》聘礼第八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-19bc2ae247e0",
@@ -3155,8 +3171,10 @@ export default {
         "酒饮，浆饮，庶羞可也。",
         "拜食与侑币，皆再拜稽首。"
       ],
-      "notes": "《仪礼》公食大夫礼第九。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》公食大夫礼第九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-27e74933fee2",
@@ -3245,8 +3263,10 @@ export default {
         "偏驾不入王门。",
         "奠圭于缫上。"
       ],
-      "notes": "《仪礼》觐礼第十。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》觐礼第十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-59fb4408c883",
@@ -3333,8 +3353,10 @@ export default {
         "大功八升，若九升。",
         "小功十升，若十一升。"
       ],
-      "notes": "《仪礼》丧服第十一。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》丧服第十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-713ceaba350b",
@@ -3716,8 +3738,10 @@ export default {
         "主人絰，入，哭，如筮宅。",
         "宾出，拜送，若不从，卜择如初仪。"
       ],
-      "notes": "《仪礼》士丧礼第十二。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》士丧礼第十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-7f0ebd931a9d",
@@ -4050,8 +4074,10 @@ export default {
         "翭矢一乘，骨镞，短卫。",
         "志矢一乘，轩輖中，亦短卫。"
       ],
-      "notes": "《仪礼》既夕礼第十三。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》既夕礼第十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-9a93e08bdedc",
@@ -4282,8 +4308,10 @@ export default {
         "是月也。",
         "吉祭，犹未配。"
       ],
-      "notes": "《仪礼》士虞礼第十四。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》士虞礼第十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-53874e7d70fa",
@@ -4629,8 +4657,10 @@ export default {
         "私臣门东，北面西上，献次兄弟。",
         "升受，降饮。"
       ],
-      "notes": "《仪礼》特牲馈食礼第十五。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》特牲馈食礼第十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-1aaddd6c0b63",
@@ -4906,8 +4936,10 @@ export default {
         "上餕兴，出。",
         "主人送,乃退。"
       ],
-      "notes": "《仪礼》少牢馈食礼第十六。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》少牢馈食礼第十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f726eab9800a-ce9b8a9e736d",
@@ -5364,8 +5396,10 @@ export default {
         "主人拜送于庙门外，乃反。",
         "妇人乃彻，彻室中之馔。"
       ],
-      "notes": "《仪礼》有司第十七。",
-      "appreciation": ""
+      "notes": [
+        "《仪礼》有司第十七。"
+      ],
+      "appreciation": []
     }
   ]
 }

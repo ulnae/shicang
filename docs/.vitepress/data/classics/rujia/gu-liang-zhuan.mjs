@@ -95,8 +95,10 @@ export default {
         "大夫日卒，正也。",
         "不日卒，恶也。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-cd95432ccdcf",
@@ -136,8 +138,10 @@ export default {
         "夫人之义，从君者也。",
         "九、郑人伐卫。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6eb709d0dc0d",
@@ -184,8 +188,10 @@ export default {
         "七、癸未，葬宋缪公。",
         "日葬，故也，危不得葬也。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-89f016369baa",
@@ -223,8 +229,10 @@ export default {
         "贤则其曰不宜立何也？",
         "春秋之义，诸侯与正不与贤也。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-fa330807932d",
@@ -267,8 +275,10 @@ export default {
         "苞人民、殴牛马曰侵。",
         "斩树木、坏宫室曰伐。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-70bd051bfcca",
@@ -285,8 +295,10 @@ export default {
         "外取邑不志，此其志何也？",
         "久之也。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-29d5742d2c37",
@@ -317,8 +329,10 @@ export default {
         "楚丘，卫之邑也。",
         "以归，犹愈乎执也。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-71f6719efb32",
@@ -352,8 +366,10 @@ export default {
         "或曰，隐不爵大夫也。",
         "或说曰，故贬之也。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-11fd87ef36b7",
@@ -383,8 +399,10 @@ export default {
         "六、冬，公会齐侯于防。",
         "会者，外为主焉尔。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-51714dd7a1c9",
@@ -406,8 +424,10 @@ export default {
         "日入，恶入者也。",
         "郕，国也。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-d83d8e899e8a",
@@ -430,8 +450,10 @@ export default {
         "隐十年无正，隐不自正也。",
         "元年有正，所以正隐也。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9946e4fd021c",
@@ -471,8 +493,10 @@ export default {
         "不遗时也。",
         "春秋编年，四时具而后为年。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-480da9a00922",
@@ -515,8 +539,10 @@ export default {
         "桓无会，而其致何也？",
         "远之也。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-caa65e234b03",
@@ -555,8 +581,10 @@ export default {
         "十、有年。",
         "五谷皆熟为有年。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-06255ec36e7e",
@@ -570,8 +598,10 @@ export default {
         "一为干豆，二为宾客，三为充君之庖。",
         "二、夏，天王使宰渠伯纠来聘。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-1ad2142c2cf1",
@@ -601,8 +631,10 @@ export default {
         "外相如不书，此其书何也？",
         "过我也。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-7bb27461f357",
@@ -638,8 +670,10 @@ export default {
         "时曰同乎人也。",
         "六、冬，纪侯来朝。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c182261b7d0b",
@@ -656,8 +690,10 @@ export default {
         "失国则其以朝言之何也？",
         "尝以诸侯与之接矣，虽失国，弗损吾异日也。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-7d849918afec",
@@ -680,8 +716,10 @@ export default {
         "其曰遂逆王后，故略之也。",
         "或曰天子无外，王命之则成矣。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-0d6645f35caa",
@@ -700,8 +738,10 @@ export default {
         "内失正，曹伯失正，世子可以已矣，则是放命也。",
         "《尸子》曰：“夫已，多乎道。”"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b0ba04d7e9d4",
@@ -721,8 +761,10 @@ export default {
         "不言其人，以吾败也。",
         "不言及者，为内讳也。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ff66b0c70518",
@@ -751,8 +793,10 @@ export default {
         "六、公会宋公于夫锺。",
         "七、冬，十有二月，公会宋公于阚。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-25c7ec42909d",
@@ -774,8 +818,10 @@ export default {
         "于伐与战，败也。",
         "内讳败，举其可道者也。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f961503c7826",
@@ -794,8 +840,10 @@ export default {
         "四、秋，七月。",
         "五、冬，十月。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-61cab760c924",
@@ -830,8 +878,10 @@ export default {
         "民者，君之本也。",
         "使人以其死，非正也。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-5561f71e97ff",
@@ -857,8 +907,10 @@ export default {
         "九、冬，十有一月，公会宋公、卫侯、陈侯于袳，伐郑。",
         "地而后伐，疑也，非其疑也。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a2fdfde16bd6",
@@ -875,8 +927,10 @@ export default {
         "朔之名，恶也。",
         "天子召而不往也。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-449806dabeb0",
@@ -898,8 +952,10 @@ export default {
         "八、冬，十月，朔，日有食之。",
         "言朔不言日，食既朔也。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-5a0454355729",
@@ -922,8 +978,10 @@ export default {
         "桓公葬而后举谥，谥，所以成德也，于卒事乎加之矣。",
         "知者虑，义者行，仁者守，有此三者备，然后可以会矣。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4fbcb5320fce",
@@ -975,8 +1033,10 @@ export default {
         "郱、鄑、郚，国也。",
         "或曰：迁纪于郱、鄑、郚。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-d80dd2a3d5b0",
@@ -999,8 +1059,10 @@ export default {
         "妇人不言会，言会，非正也。",
         "五、乙酉，宋公冯卒。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-90b598d1878a",
@@ -1034,8 +1096,10 @@ export default {
         "五、冬，公次于郎。",
         "次，止也，有畏也，欲救纪而不能也。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-db1186770ced",
@@ -1064,8 +1128,10 @@ export default {
         "何为卑公也？",
         "不复仇而怨不释，刺释怨也。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-61d400ae0444",
@@ -1085,8 +1151,10 @@ export default {
         "其人公何也？",
         "逆天王之命也。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b854c55c0783",
@@ -1114,8 +1182,10 @@ export default {
         "以齐首之，分恶于齐也。",
         "使之如下齐而来我然，恶战则杀矣。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ab43bceb4c7a",
@@ -1145,8 +1215,10 @@ export default {
         "五、夫人姜氏会齐侯于谷。",
         "妇人不会，会非正也。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c1031f281a95",
@@ -1170,8 +1242,10 @@ export default {
         "五、冬，十有一月，癸未，齐无知弒其君诸儿。",
         "大夫弒其君，以国氏者，嫌也，弒而代之也。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c71aed87f297",
@@ -1207,8 +1281,10 @@ export default {
         "七、冬，浚洙。",
         "浚洙者，深洙也，着力不足也。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4ec78fa3d8dc",
@@ -1248,8 +1324,10 @@ export default {
         "以归，犹愈乎执也。",
         "六、冬，十月，齐师灭谭，谭子奔莒。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-821a7e994828",
@@ -1267,8 +1345,10 @@ export default {
         "四、冬，王姬归于齐。",
         "其志，过我也。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c5a2fb8950a1",
@@ -1286,8 +1366,10 @@ export default {
         "仇牧，闲也。",
         "四、冬，十月，宋万出奔陈。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-5e1e5016f9cc",
@@ -1310,8 +1392,10 @@ export default {
         "曹刿之盟也，信齐侯也。",
         "桓盟虽内与，不日，信也。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-3dbfa47e3785",
@@ -1329,8 +1413,10 @@ export default {
         "四、冬，单伯会齐侯、宋公、卫侯、郑伯于鄄。",
         "复同会也。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bf5b46374700",
@@ -1345,8 +1431,10 @@ export default {
         "四、郑人侵宋。",
         "五、冬，十月。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-376133398047",
@@ -1362,8 +1450,10 @@ export default {
         "五、邾子克卒。",
         "其曰子，进之也。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bfe5122b6f29",
@@ -1393,8 +1483,10 @@ export default {
         "逃义曰逃。",
         "四、冬，多麋。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-edd6baac9a54",
@@ -1418,8 +1510,10 @@ export default {
         "蜮，射人者也。",
         "四、冬，十月。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6a42cf78672e",
@@ -1444,8 +1538,10 @@ export default {
         "其远之何也？",
         "不以难迩我国也。"
       ],
-      "notes": "《穀梁传》十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-884799d98d52",
@@ -1459,8 +1555,10 @@ export default {
         "三、秋，七月。",
         "四、冬，齐人伐我。"
       ],
-      "notes": "《穀梁传》二十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bed3a002fb7c",
@@ -1473,8 +1571,10 @@ export default {
         "妇人弗目也。",
         "四、冬，十有二月，葬郑厉公。"
       ],
-      "notes": "《穀梁传》二十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-28c556947e32",
@@ -1503,8 +1603,10 @@ export default {
         "四者备，而后娶，礼也。",
         "公之亲纳币，非礼也，故讥之。"
       ],
-      "notes": "《穀梁传》二十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-06c650e8b5f6",
@@ -1541,8 +1643,10 @@ export default {
         "九、冬，十有一月，曹伯射姑卒。",
         "十、十有二月，甲寅，公会齐侯于扈。"
       ],
-      "notes": "《穀梁传》二十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-005223a7288d",
@@ -1589,8 +1693,10 @@ export default {
         "赤盖郭公也，何为名也？",
         "礼，诸侯无外归之义，外归，非正也。"
       ],
-      "notes": "《穀梁传》二十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ccf52a95cf39",
@@ -1619,8 +1725,10 @@ export default {
         "救日以鼓兵，救水以鼓众。",
         "六、冬，公子友如陈。"
       ],
-      "notes": "《穀梁传》二十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-db48ef9cd89b",
@@ -1635,8 +1743,10 @@ export default {
         "四、秋，公会宋人、齐人伐徐。",
         "五、冬，十有二月，癸亥，朔，日有食之。"
       ],
-      "notes": "《穀梁传》二十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-32bd5aed87a4",
@@ -1665,8 +1775,10 @@ export default {
         "六、杞伯来朝。",
         "七、公会齐侯于城濮。"
       ],
-      "notes": "《穀梁传》二十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-e67c6e249bcc",
@@ -1714,8 +1826,10 @@ export default {
         "一年不艾而百姓饥，君子非之。",
         "不言如，为内讳也。"
       ],
-      "notes": "《穀梁传》二十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-46e016a0ec4b",
@@ -1737,8 +1851,10 @@ export default {
         "五、城诸及防。",
         "可城也，以大及小也。"
       ],
-      "notes": "《穀梁传》二十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6396311f925f",
@@ -1771,8 +1887,10 @@ export default {
         "燕，周之分子也。",
         "贡职不至，山戎为之伐矣。"
       ],
-      "notes": "《穀梁传》三十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-fa9bc37b2487",
@@ -1796,8 +1914,10 @@ export default {
         "恶内也。",
         "六、冬，不雨。"
       ],
-      "notes": "《穀梁传》三十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bddd8b449ef2",
@@ -1824,8 +1944,10 @@ export default {
         "苟有所见，莫如深也。",
         "七、狄伐邢。"
       ],
-      "notes": "《穀梁传》三十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-37eb35f124d3",
@@ -1850,8 +1972,10 @@ export default {
         "其不目而曰仲孙，疏之也。",
         "其言齐，以累桓也。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-46b1b75158e8",
@@ -1878,8 +2002,10 @@ export default {
         "八、郑弃其师。",
         "恶其长也，兼不反其众，则是弃其师也。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-5e5078abf53c",
@@ -1933,8 +2059,10 @@ export default {
         "其不言姜，以其杀二子，贬之也。",
         "或曰“为齐桓讳杀同姓也”。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f03c6e1760fc",
@@ -1990,8 +2118,10 @@ export default {
         "不雨者，勤雨也。",
         "六、楚人侵郑。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-2e3a5b9c82b6",
@@ -2017,8 +2147,10 @@ export default {
         "不言其人，亦以国与之也。",
         "七、楚人伐郑。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-aa919d83389a",
@@ -2069,8 +2201,10 @@ export default {
         "七、葬许穆公。",
         "八、冬，十有二月，公孙兹帅师会齐人、宋人、卫人、郑人、许人、曹人侵陈。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-8be0bca7f567",
@@ -2125,8 +2259,10 @@ export default {
         "虞虢之相救，非相为赐也。",
         "今日亡虢而明日亡虞矣。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-eba497956429",
@@ -2143,8 +2279,10 @@ export default {
         "其不以救许致何也？",
         "大伐郑也。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f73d6a0ef680",
@@ -2161,8 +2299,10 @@ export default {
         "六、公子友如齐。",
         "七、冬，葬曹昭公。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-39397f455b63",
@@ -2192,8 +2332,10 @@ export default {
         "一则以宗庙临之而后贬焉，一则以外之弗夫人而见正焉。",
         "四、冬，十有二月，丁未，天王崩。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a85ab1ca6674",
@@ -2222,8 +2364,10 @@ export default {
         "国人不子何也？",
         "不正其杀世子申生而立之也。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-3c58e239dd2a",
@@ -2281,8 +2425,10 @@ export default {
         "六、秋，七月。",
         "七、冬，大雨雪。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f5f8a514347a",
@@ -2297,8 +2443,10 @@ export default {
         "雩得雨曰雩，不得雨曰旱。",
         "四、冬，楚人伐黄。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-da224a4ef350",
@@ -2315,8 +2463,10 @@ export default {
         "三、秋，七月。",
         "四、冬，十有二月，丁丑，陈侯杵臼卒。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-3013960b08a6",
@@ -2330,8 +2480,10 @@ export default {
         "四、秋，九月，大雩。",
         "五、冬，公子友如齐。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-486f6146349d",
@@ -2355,8 +2507,10 @@ export default {
         "五、冬，蔡侯肸卒。",
         "诸侯时卒，恶之也。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ab313484c833",
@@ -2394,8 +2548,10 @@ export default {
         "十二、十有一月，壬戌，晋侯及秦伯战于韩，获晋侯。",
         "韩之战，晋侯失民矣，以其民未败而君获也。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b628b5a0e38b",
@@ -2427,8 +2583,10 @@ export default {
         "五、冬，十有二月，公会齐侯、宋公、陈侯、卫侯、郑伯、许男、邢侯、曹伯于淮。",
         "兵车之会也。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-cb1790f8443e",
@@ -2454,8 +2612,10 @@ export default {
         "其不正之前见何也？",
         "以不正入虚国，故称嫌焉尔。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-5a073bbba76a",
@@ -2477,8 +2637,10 @@ export default {
         "伐卫所以救齐也。",
         "功近而德远矣。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-519ca5cc3907",
@@ -2506,8 +2668,10 @@ export default {
         "梁亡，出恶正也。",
         "郑弃其师，恶其长也。"
       ],
-      "notes": "《穀梁传》十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9056ec019ad9",
@@ -2529,8 +2693,10 @@ export default {
         "其为主乎救齐。",
         "六、冬，楚人伐随。"
       ],
-      "notes": "《穀梁传》二十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bd85bbb479b6",
@@ -2554,8 +2720,10 @@ export default {
         "以公之与之盟目之也。",
         "不言楚，不与楚专释也。"
       ],
-      "notes": "《穀梁传》二十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-3facb2fd68f9",
@@ -2600,8 +2768,10 @@ export default {
         "信而不道，何以为道？",
         "道之贵者时，其行势也。"
       ],
-      "notes": "《穀梁传》二十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-923a7a741efc",
@@ -2620,8 +2790,10 @@ export default {
         "三、秋，楚人伐陈。",
         "四、冬，十有一月，杞子卒。"
       ],
-      "notes": "《穀梁传》二十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-85647d4911ec",
@@ -2637,8 +2809,10 @@ export default {
         "虽失天下，莫敢有也。",
         "五、晋侯夷吾卒。"
       ],
-      "notes": "《穀梁传》二十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b2c96ec83903",
@@ -2664,8 +2838,10 @@ export default {
         "莒无大夫，其曰莒庆何也？",
         "以公之会目之也。"
       ],
-      "notes": "《穀梁传》二十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-50a247dee7e4",
@@ -2704,8 +2880,10 @@ export default {
         "恶事不致，此其致之何也？",
         "危之也。"
       ],
-      "notes": "《穀梁传》二十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-1475cb3ecd0e",
@@ -2724,8 +2902,10 @@ export default {
         "不正其信夷狄而伐中国也。",
         "六、十有二月，甲戌，公会诸侯，盟于宋。"
       ],
-      "notes": "《穀梁传》二十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-0f89e499496a",
@@ -2798,8 +2978,10 @@ export default {
         "二十、曹伯襄复归于曹，遂会诸侯围许。",
         "遂，继事也。"
       ],
-      "notes": "《穀梁传》二十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-aca9a8931ce3",
@@ -2815,8 +2997,10 @@ export default {
         "四、秋，大雨雹。",
         "五、冬，介葛卢来。"
       ],
-      "notes": "《穀梁传》二十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6965990170f4",
@@ -2838,8 +3022,10 @@ export default {
         "七、公子遂如京师，遂如晋。",
         "以尊遂乎卑，此言不敢叛京师也。"
       ],
-      "notes": "《穀梁传》三十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b132dcadbccc",
@@ -2861,8 +3047,10 @@ export default {
         "六、狄围卫。",
         "十有二月，卫迁于帝丘。"
       ],
-      "notes": "《穀梁传》三十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-73372318cc82",
@@ -2875,8 +3063,10 @@ export default {
         "秋，卫人及狄盟。",
         "四、冬，十有二月，己卯，晋侯重耳卒。"
       ],
-      "notes": "《穀梁传》三十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-319e0b13f6eb",
@@ -2922,8 +3112,10 @@ export default {
         "实之为言犹实也。",
         "十三、晋人、陈人、郑人伐许。"
       ],
-      "notes": "《穀梁传》三十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-5bac863d86de",
@@ -2951,8 +3143,10 @@ export default {
         "夷狄不言正不正。",
         "十一、公孙敖如齐。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-40659725dcd0",
@@ -2992,8 +3186,10 @@ export default {
         "七、冬，晋人、宋人、陈人、郑人伐秦。",
         "八、公子遂如齐纳币。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b4b4148cd501",
@@ -3019,8 +3215,10 @@ export default {
         "此伐楚，其言救江何也？",
         "江远楚近，伐楚所以救江也。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-2cf09f35ddd7",
@@ -3046,8 +3244,10 @@ export default {
         "五、卫侯使宁俞来聘。",
         "六、冬，十有一月，壬寅，夫人风氏薨。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ea174a90357f",
@@ -3069,8 +3269,10 @@ export default {
         "六、秋，楚人灭六。",
         "七、冬，十月，甲申，许男业卒。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-846b7af3f8ef",
@@ -3110,8 +3312,10 @@ export default {
         "天子不以告朔，而丧事不数也。",
         "犹之为言可以已也。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-db1bbc2f720b",
@@ -3140,8 +3344,10 @@ export default {
         "前定也。",
         "其不日，前定之盟不日也。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b837472e870e",
@@ -3168,8 +3374,10 @@ export default {
         "其以官称，无君之辞也。",
         "来奔者不言出，举其接我也。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-dde066327534",
@@ -3207,8 +3415,10 @@ export default {
         "秦人弗夫人也，即外之弗夫人而见正焉。",
         "十四、葬曹共公。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b13d92197d5e",
@@ -3225,8 +3435,10 @@ export default {
         "六、冬，狄侵宋。",
         "七、楚子、蔡侯次于厥貉。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6216f24d53e1",
@@ -3252,8 +3464,10 @@ export default {
         "其之齐者，王子成父杀之。",
         "则未知其之晋者也。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-1cfbf038459f",
@@ -3276,8 +3490,10 @@ export default {
         "八、季孙行父帅师城诸及郓。",
         "称帅师，言有难也。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-232e708c2a45",
@@ -3301,8 +3517,10 @@ export default {
         "九、公还自晋，郑伯会公于棐。",
         "还者，事未毕也，自晋事毕也。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ab6d41ccc67b",
@@ -3351,8 +3569,10 @@ export default {
         "十二、齊人執子叔姬。",
         "叔姬同罪也。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-eef2c977dbb2",
@@ -3388,8 +3608,10 @@ export default {
         "父母之于子，虽有罪，犹欲其免也。",
         "十二、齐侯侵我西鄙，遂伐曹，入其郛。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-aebefdc9e784",
@@ -3413,8 +3635,10 @@ export default {
         "六、楚人、秦人、巴人灭庸。",
         "七、冬，十有一月，宋人弒其君杵臼。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-479eba37da85",
@@ -3429,8 +3653,10 @@ export default {
         "五、秋，公至自谷。",
         "六、冬，公子遂如齐。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-01768cf401c1",
@@ -3455,8 +3681,10 @@ export default {
         "八、季孙行父如齐。",
         "九、莒弒其君庶其。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-2158c386ddc9",
@@ -3493,8 +3721,10 @@ export default {
         "十一、冬，晋赵穿帅师侵崇。",
         "十二、晋人、宋人伐郑。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4ca4da7062f4",
@@ -3526,8 +3756,10 @@ export default {
         "曰，于盾也，见忠臣之至，于许世子止，见孝子之至。",
         "五、冬，十月，乙亥，天王崩。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-eeacd654962f",
@@ -3547,8 +3779,10 @@ export default {
         "七、冬，十月，丙戌，郑伯兰卒。",
         "八、葬郑穆公。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bc5ab6c72b26",
@@ -3571,8 +3805,10 @@ export default {
         "六、公至自齐。",
         "七、冬，楚子伐郑。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b8822940cc9f",
@@ -3591,8 +3827,10 @@ export default {
         "为使来者，不使得归之意也。",
         "六、楚人伐郑。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9001c562d20b",
@@ -3606,8 +3844,10 @@ export default {
         "三、秋，八月，螽。",
         "四、冬，十月。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-dd381d02f7b8",
@@ -3623,8 +3863,10 @@ export default {
         "三、秋，公至自伐莱。",
         "四、冬，公会晋侯、宋公、卫侯、郑伯、曹伯于黑壤。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-1f49febca7a8",
@@ -3666,8 +3908,10 @@ export default {
         "九、城平阳。",
         "十、楚师伐陈。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-fc51675be84a",
@@ -3698,8 +3942,10 @@ export default {
         "泄冶闻之，入谏曰：“使国人闻之则犹可，使仁人闻之则不可。",
         "”君愧于泄冶，不能用其言而杀之。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-14184f7e3439",
@@ -3733,8 +3979,10 @@ export default {
         "十九、饥。",
         "二十、楚子伐郑。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-de1797033ca5",
@@ -3760,8 +4008,10 @@ export default {
         "纳者，内弗受也。",
         "辅人之不能民而讨，犹可；入人之国，制人之上下，使不得其君臣之道，不可。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-228c006140a7",
@@ -3779,8 +4029,10 @@ export default {
         "六、晋人、宋人、卫人、曹人同盟于清丘。",
         "七、宋师伐陈，卫人救陈。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-dea8d4b3c0ec",
@@ -3792,8 +4044,10 @@ export default {
         "三、秋，螽。",
         "四、冬，晋杀其大夫先縠。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a68679e98eb7",
@@ -3807,8 +4061,10 @@ export default {
         "五、葬曹文公。",
         "六、冬，公孙归父会齐侯于谷。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-be1d5473911a",
@@ -3856,8 +4112,10 @@ export default {
         "其曰蝝，非税亩之灾也。",
         "十、饥。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f085aec06be1",
@@ -3872,8 +4130,10 @@ export default {
         "四、冬，大有年。",
         "五谷大熟为大有年。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-5bbb5f9b114d",
@@ -3898,8 +4158,10 @@ export default {
         "”织屦而食，终身不食宣公之食。",
         "君子以是为通恩也，以取贵乎春秋。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-47c28a6c9dcb",
@@ -3924,8 +4186,10 @@ export default {
         "损殡而奔其父之使者，是以奔父也。",
         "遂，继事也。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-745b357d6750",
@@ -3960,8 +4224,10 @@ export default {
         "闻于客，客不说而去，相与立胥闾而语，移日不解。",
         "齐人有知之者曰：“齐之患，必自此始矣。”"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4737f16efcbd",
@@ -4007,8 +4273,10 @@ export default {
         "以公得其所，申其事也。",
         "今之屈，向之骄也。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a3f4a30f54b4",
@@ -4041,8 +4309,10 @@ export default {
         "不言求，两欲之也。",
         "十六、郑伐许。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-7568423ccf55",
@@ -4059,8 +4329,10 @@ export default {
         "八、冬，城郓。",
         "九、郑伯伐许。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-76d74758fb58",
@@ -4092,8 +4364,10 @@ export default {
         "六、冬，十一月，己酉，天王崩。",
         "七、十有二月，己丑，公会晋侯、齐侯、宋公、卫侯、郑伯、曹伯、邾子、杞伯同盟于虫牢。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-92e80800f63f",
@@ -4114,8 +4388,10 @@ export default {
         "十、冬，季孙行父如晋。",
         "十一、晋栾书帅师救郑。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-95ca0e1446f5",
@@ -4146,8 +4422,10 @@ export default {
         "冬无为雩也。",
         "十、卫孙林父出奔晋。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-06716004406e",
@@ -4173,8 +4451,10 @@ export default {
         "此其志何也？",
         "以伯姬之不得其所，故尽其事也。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-0ce19b64c701",
@@ -4213,8 +4493,10 @@ export default {
         "十四、城中城。",
         "城中城者，非外民也。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a679922df65a",
@@ -4232,8 +4514,10 @@ export default {
         "六、秋，七月，公如晋。",
         "七、冬，十月。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-2f06cce5e321",
@@ -4246,8 +4530,10 @@ export default {
         "四、秋，叔孙侨如如齐。",
         "五、冬，十月。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-8715d69070a0",
@@ -4266,8 +4552,10 @@ export default {
         "皆曰败之，夷狄不日。",
         "四、冬，十月。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-1e14c03149a6",
@@ -4289,8 +4577,10 @@ export default {
         "六、冬，葬曹宣公。",
         "葬时，正也。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-53fa26ca056c",
@@ -4307,8 +4597,10 @@ export default {
         "六、冬，十月，庚寅，卫侯臧卒。",
         "七、秦伯卒。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f07ab5b7d6fa",
@@ -4343,8 +4635,10 @@ export default {
         "迁者，犹得其国家以往者也。",
         "其地，许复见也。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-8f30fa458dbf",
@@ -4384,8 +4678,10 @@ export default {
         "大夫日卒，正也。",
         "先刺后名，杀无罪也。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-337bfb8525db",
@@ -4424,8 +4720,10 @@ export default {
         "自祸于是起矣。",
         "十四、楚人灭舒庸。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-3af4b32a7d6f",
@@ -4455,8 +4753,10 @@ export default {
         "十四、十有二月，仲孙蔑会晋侯、宋公、卫侯、邾子、齐崔杼，同盟于虚朾。",
         "十五、丁未，葬我君成公。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ba9e86ed6907",
@@ -4475,8 +4775,10 @@ export default {
         "七、冬，卫侯使公孙剽来聘。",
         "晋侯使荀罃来聘。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-e96def483471",
@@ -4496,8 +4798,10 @@ export default {
         "若言中国焉，内郑也。",
         "十、楚杀其大夫公子申。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-055391b9f99a",
@@ -4521,8 +4825,10 @@ export default {
         "七、秋，公至自会。",
         "八、冬，晋荀罃帅师伐许。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-358a6a61540a",
@@ -4537,8 +4843,10 @@ export default {
         "六、冬，公如晋。",
         "七、陈人围顿。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-82c123fbb18b",
@@ -4564,8 +4872,10 @@ export default {
         "善救陈也。",
         "十三、辛未，季孙行父卒。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-fc3611062d13",
@@ -4586,8 +4896,10 @@ export default {
         "七、季孙宿如晋。",
         "八、十有二月，齐侯灭莱。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-24b60be3048e",
@@ -4625,8 +4937,10 @@ export default {
         "十、陈侯逃归。",
         "以其去诸侯，故逃之也。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a609e267d9b0",
@@ -4647,8 +4961,10 @@ export default {
         "八、冬，楚公子贞帅师伐郑。",
         "九、晋侯使士匄来聘。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c5ca81da594d",
@@ -4667,8 +4983,10 @@ export default {
         "不致，耻不能据郑也。",
         "六、楚子伐郑。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9d1de6152abd",
@@ -4698,8 +5016,10 @@ export default {
         "十、楚公子贞帅师救郑。",
         "十一、公至自伐郑。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c70745b5552a",
@@ -4726,8 +5046,10 @@ export default {
         "行人者，挈国之辞也。",
         "十一、冬，秦人伐晋。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f79e7e903b3c",
@@ -4745,8 +5067,10 @@ export default {
         "五、冬，楚公子贞帅师侵宋。",
         "六、公如晋。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-171bc663d727",
@@ -4758,8 +5082,10 @@ export default {
         "三、秋，九月，庚辰，楚子审卒。",
         "四、冬，城防。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-618060d728da",
@@ -4774,8 +5100,10 @@ export default {
         "六、秋，楚公子贞帅师伐吴。",
         "七、冬，季孙宿会晋士匄、宋华阅、卫孙林父、郑公孙虿、莒人、邾人于戚。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-00d95ff1046d",
@@ -4793,8 +5121,10 @@ export default {
         "六、邾人伐我南鄙。",
         "七、冬，十有一月癸亥，晋侯周卒。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-7a7aa19de6d2",
@@ -4816,8 +5146,10 @@ export default {
         "九、大雩。",
         "十、冬，叔孙豹如晋。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4b2f345cc4cb",
@@ -4833,8 +5165,10 @@ export default {
         "六、宋华臣出奔陈。",
         "七、冬，邾人伐我南鄙。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-7c32dab6be96",
@@ -4853,8 +5187,10 @@ export default {
         "于师，闵之也。",
         "六、楚公子午帅师伐郑。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6004ceaef0c9",
@@ -4893,8 +5229,10 @@ export default {
         "十四、叔孙豹会晋士匄于柯。",
         "十五、城武城。"
       ],
-      "notes": "《穀梁传》十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4869ad91105e",
@@ -4914,8 +5252,10 @@ export default {
         "八、冬，十月，丙辰，朔，日有食之。",
         "九、季孙宿如宋。"
       ],
-      "notes": "《穀梁传》二十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-e66f78f8d063",
@@ -4935,8 +5275,10 @@ export default {
         "八、公会晋侯、齐侯、宋公、卫侯、郑伯、曹伯、莒子、邾子于商任。",
         "九、庚子，孔子生。"
       ],
-      "notes": "《穀梁传》二十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-700cc6a3619a",
@@ -4950,8 +5292,10 @@ export default {
         "五、公至自会。",
         "六、楚杀其大夫公子追舒。"
       ],
-      "notes": "《穀梁传》二十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-230ffb1c97d2",
@@ -4978,8 +5322,10 @@ export default {
         "恶之，弗有也。",
         "十三、齐侯袭莒。"
       ],
-      "notes": "《穀梁传》二十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-aae1f0b90740",
@@ -5002,8 +5348,10 @@ export default {
         "五谷不升为大饥，一谷不升谓之嗛，二谷不升谓之饥，三谷不升谓之馑，四谷不升谓之康，五谷不升谓之大侵。",
         "大侵之礼，君食不兼味，台榭不涂，弛侯，廷道不除，百官布而不制，鬼神祷而不祀，此大侵之礼也。"
       ],
-      "notes": "《穀梁传》二十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9ef97a331556",
@@ -5031,8 +5379,10 @@ export default {
         "古者虽有文事，必有武备。",
         "非巢之不饰城而请罪，非吴子之自轻也。"
       ],
-      "notes": "《穀梁传》二十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c050d3df7b8d",
@@ -5053,8 +5403,10 @@ export default {
         "九、冬，楚子、蔡侯、陈侯伐郑。",
         "十、葬许灵公"
       ],
-      "notes": "《穀梁传》二十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4bb5fecbbc4d",
@@ -5083,8 +5435,10 @@ export default {
         "晋赵武为之会也。",
         "六、冬，十有二月，乙亥，朔，日有食之。"
       ],
-      "notes": "《穀梁传》二十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-e71ec018da25",
@@ -5101,8 +5455,10 @@ export default {
         "八、十有二月，甲寅，天王崩。",
         "九、乙未，楚子昭卒。"
       ],
-      "notes": "《穀梁传》二十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-06b27ecac7b7",
@@ -5140,8 +5496,10 @@ export default {
         "其曰北燕，从史文也。",
         "十一、冬，仲孙羯如晋。"
       ],
-      "notes": "《穀梁传》二十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-60d8abdd8bc8",
@@ -5185,8 +5543,10 @@ export default {
         "澶渊之会，中国不侵伐夷狄，夷狄不入中国，无侵伐八年，善之也。",
         "晋赵武、楚屈建之功也。"
       ],
-      "notes": "《穀梁传》三十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4a63347e1372",
@@ -5203,8 +5563,10 @@ export default {
         "六、癸酉，葬我君襄公。",
         "七、十有一月，莒人弒其君密州。"
       ],
-      "notes": "《穀梁传》三十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-feaded76211f",
@@ -5229,8 +5591,10 @@ export default {
         "十、冬，十有一月，己酉，楚子卷卒。",
         "十一、楚公子比出奔晋。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-eff5c3a4c91d",
@@ -5245,8 +5609,10 @@ export default {
         "五、季孙宿如晋。",
         "公如晋而不得入，季孙宿如晋而得入，恶季孙宿也。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-0a26ef74f355",
@@ -5262,8 +5628,10 @@ export default {
         "七、北燕伯款出奔齐。",
         "其曰北燕，从史文也。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b0a5dec7fe38",
@@ -5293,8 +5661,10 @@ export default {
         "五、九月，取缯。",
         "六、冬，十有二月，乙卯，叔孙豹卒。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-cb1d810dff3e",
@@ -5319,8 +5689,10 @@ export default {
         "七、秦伯卒。",
         "八、冬，楚子、蔡侯、陈侯、许男、顿子、沈子、徐人、越人伐吴。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-27278adbecbb",
@@ -5337,8 +5709,10 @@ export default {
         "八、叔弓如楚。",
         "九、齐侯伐北燕。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6f264b9c04ec",
@@ -5362,8 +5736,10 @@ export default {
         "七、冬，十有一月，癸未，季孙宿卒。",
         "八、十有二月，葬卫襄公。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f71fbfffc347",
@@ -5404,8 +5780,10 @@ export default {
         "十、葬陈哀公。",
         "不与楚灭，闵之也。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c8a2c0fa0606",
@@ -5421,8 +5799,10 @@ export default {
         "四、秋，仲孙貜如齐。",
         "五、冬，筑郎囿。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-dfb6545319d4",
@@ -5436,8 +5816,10 @@ export default {
         "五、九月，叔孙婼如晋，葬晋平公。",
         "六、十有二月，甲子，宋公成卒。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9e8f272564d5",
@@ -5460,8 +5842,10 @@ export default {
         "不与楚杀也。",
         "一事注乎志，所以恶楚子也。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-d8ae0c296a2e",
@@ -5486,8 +5870,10 @@ export default {
         "其狄之何也？",
         "不正其与夷狄交伐中国，故狄称之也。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-edce8c8bc2da",
@@ -5527,8 +5913,10 @@ export default {
         "十、公如晋，至河乃复。",
         "十一、吴灭州来。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9b45aed2a838",
@@ -5547,8 +5935,10 @@ export default {
         "莒无大夫而曰公子意恢，意恢贤也。",
         "曹、莒皆无大夫，其所以无大夫者，其义异也。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-47a2e67d3a6f",
@@ -5566,8 +5956,10 @@ export default {
         "五、秋，晋荀吴帅师伐鲜虞。",
         "六、冬，公如晋。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-11471b2f3a20",
@@ -5582,8 +5974,10 @@ export default {
         "六、季孙意如如晋。",
         "七、冬，十月，葬晋昭公。"
       ],
-      "notes": "《穀梁传》十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-2ff50d42de16",
@@ -5601,8 +5995,10 @@ export default {
         "两夷狄曰败，中国与夷狄亦曰败。",
         "楚人及吴战于长岸，进楚子，故曰战。"
       ],
-      "notes": "《穀梁传》十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bd8a84956e70",
@@ -5619,8 +6015,10 @@ export default {
         "四、秋，葬曹平公。",
         "五、冬，许迁于白羽。"
       ],
-      "notes": "《穀梁传》十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9e982333d27d",
@@ -5647,8 +6045,10 @@ export default {
         "有司举之，王者不用，王者之过也。",
         "许世子不知尝药，累及许君也。"
       ],
-      "notes": "《穀梁传》十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-abb5858ce462",
@@ -5671,8 +6071,10 @@ export default {
         "四、冬，十月，宋华亥、向宁、华定出奔陈。",
         "五、十有一月，辛卯，蔡侯庐卒。"
       ],
-      "notes": "《穀梁传》二十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-7dcb8982f444",
@@ -5696,8 +6098,10 @@ export default {
         "曰东，恶之而贬之也。",
         "七、公如晋，至河乃复。"
       ],
-      "notes": "《穀梁传》二十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a81a0561cb13",
@@ -5725,8 +6129,10 @@ export default {
         "其曰卒，失嫌也。",
         "十、十有二月，癸酉，朔，日有食之。"
       ],
-      "notes": "《穀梁传》二十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a3eaa343a17a",
@@ -5757,8 +6163,10 @@ export default {
         "疾不志，此其志何也？",
         "释不得入乎晋也。"
       ],
-      "notes": "《穀梁传》二十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f5723b328b87",
@@ -5774,8 +6182,10 @@ export default {
         "六、冬，吴灭巢。",
         "七、葬杞平公。"
       ],
-      "notes": "《穀梁传》二十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-10c5fd307fe5",
@@ -5804,8 +6214,10 @@ export default {
         "取，易辞也。",
         "内不言取，以其为公取之，故易言之也。"
       ],
-      "notes": "《穀梁传》二十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6948b3462ead",
@@ -5830,8 +6242,10 @@ export default {
         "远矣，非也。",
         "奔，直奔也。"
       ],
-      "notes": "《穀梁传》二十六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-706ee923a026",
@@ -5849,8 +6263,10 @@ export default {
         "八、公如齐。",
         "九、公至自齐，居于郓。"
       ],
-      "notes": "《穀梁传》二十七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c7dc3bcd1065",
@@ -5865,8 +6281,10 @@ export default {
         "五、秋，七月，癸巳，滕子宁卒。",
         "六、冬，葬滕悼公。"
       ],
-      "notes": "《穀梁传》二十八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-3b0a7c346e3d",
@@ -5885,8 +6303,10 @@ export default {
         "上下不相得则恶矣，亦讥公也。",
         "昭公出奔，民如释重负。"
       ],
-      "notes": "《穀梁传》二十九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二十九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-1eb9ce44854b",
@@ -5900,8 +6320,10 @@ export default {
         "三、秋，八月，葬晋顷公。",
         "四、冬，十有二月，吴灭徐，徐子章羽奔楚。"
       ],
-      "notes": "《穀梁传》三十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-048f702e04dc",
@@ -5922,8 +6344,10 @@ export default {
         "来奔，内不言叛也。",
         "七、十有二月，辛亥，朔，日有食之。"
       ],
-      "notes": "《穀梁传》三十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-8aa47e1c969a",
@@ -5940,8 +6364,10 @@ export default {
         "故诸侯之大夫相帅以城之，此变之正也。",
         "六、十有二月，己未，公薨于干侯。"
       ],
-      "notes": "《穀梁传》三十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-fc06499fdf3e",
@@ -6017,8 +6443,10 @@ export default {
         "可杀而不杀，举轻。",
         "其曰菽，举重也。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-9ddafdd620ac",
@@ -6037,8 +6465,10 @@ export default {
         "其以尊者亲之何也？",
         "虽不正也，于美犹可也。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-3f2209d1e9c9",
@@ -6051,8 +6481,10 @@ export default {
         "四、秋，葬邾庄公。",
         "五、冬，仲孙何忌及邾子盟于拔。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b11d2b532f66",
@@ -6118,8 +6550,10 @@ export default {
         "盖有欲妻楚王之母者，不正。",
         "乘败人之绩，而深为利，居人之国，故反其狄道也。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-085a8cd4a280",
@@ -6137,8 +6571,10 @@ export default {
         "五、秋，七月，壬子，叔孙不敢卒。",
         "六、冬，晋士鞅帅师围鲜虞。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ea721acb1a31",
@@ -6155,8 +6591,10 @@ export default {
         "或曰，非外民也。",
         "七、季孙斯、仲孙忌帅师围郓。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-ecc3eca88484",
@@ -6174,8 +6612,10 @@ export default {
         "八、九月，大雩。",
         "九、冬，十月。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-55a5a3bbe7a5",
@@ -6207,8 +6647,10 @@ export default {
         "周公受赐，藏之鲁。",
         "非其所以与人而与人，谓之亡；非其所取而取之，谓之盗。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-6526552046fa",
@@ -6228,8 +6670,10 @@ export default {
         "六、秦伯卒。",
         "七、冬，葬秦哀公。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-d128b79b0be1",
@@ -6266,8 +6710,10 @@ export default {
         "十、叔孙州仇如齐。",
         "十一、宋公之弟辰，暨宋仲佗、石彄出奔陈。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4f1d1eef8a9e",
@@ -6285,8 +6731,10 @@ export default {
         "三、秋，宋乐大心自曹入于萧。",
         "四、冬，及郑平，叔还如郑莅盟。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-c6ea41dd696c",
@@ -6312,8 +6760,10 @@ export default {
         "何危尔？",
         "边乎齐也。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-8f451ad48f4c",
@@ -6339,8 +6789,10 @@ export default {
         "其入无君命也。",
         "八、薛弒其君比。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-f6ae5895eff2",
@@ -6371,8 +6823,10 @@ export default {
         "十四、邾子来会公。",
         "十五、城莒父及霄。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-a3f19711e78e",
@@ -6402,8 +6856,10 @@ export default {
         "十三、辛巳，葬定弋。",
         "十四、冬，城漆。"
       ],
-      "notes": "《穀梁传》十五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-2884c060d1b6",
@@ -6450,8 +6906,10 @@ export default {
         "四、秋，齐侯、卫侯伐晋。",
         "五、冬，仲孙何忌帅师伐邾。"
       ],
-      "notes": "《穀梁传》元年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》元年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4b2bb4661e08",
@@ -6479,8 +6937,10 @@ export default {
         "七、十有一月，蔡迁于州来。",
         "蔡杀其大夫公子驷。"
       ],
-      "notes": "《穀梁传》二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-07091283db5e",
@@ -6501,8 +6961,10 @@ export default {
         "八、冬，十月，癸卯，秦伯卒。",
         "九、叔孙州仇、仲孙何忌帅师围邾。"
       ],
-      "notes": "《穀梁传》三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-4859312c8933",
@@ -6528,8 +6990,10 @@ export default {
         "十、冬，十有二月，葬蔡昭公。",
         "十一、葬滕顷公。"
       ],
-      "notes": "《穀梁传》四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》四年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bb8f3495af17",
@@ -6544,8 +7008,10 @@ export default {
         "六、闰月，葬齐景公。",
         "不正其闰也。"
       ],
-      "notes": "《穀梁传》五年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》五年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-bcec442561f3",
@@ -6563,8 +7029,10 @@ export default {
         "九、冬，仲孙何忌帅师伐邾。",
         "十、宋向巢帅师伐曹。"
       ],
-      "notes": "《穀梁传》六年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》六年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b5064afc5d17",
@@ -6583,8 +7051,10 @@ export default {
         "五、宋人围曹。",
         "六、冬，郑驷弘帅师救曹。"
       ],
-      "notes": "《穀梁传》七年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》七年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b9eeec60b5c7",
@@ -6601,8 +7071,10 @@ export default {
         "六、冬，十有二月，癸亥，杞伯过卒。",
         "七、齐人归讙及阐。"
       ],
-      "notes": "《穀梁传》八年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》八年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-0bdf4c29e73d",
@@ -6617,8 +7089,10 @@ export default {
         "四、秋，宋公伐郑。",
         "五、冬，十月。"
       ],
-      "notes": "《穀梁传》九年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》九年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-d7d5128663c7",
@@ -6638,8 +7112,10 @@ export default {
         "十一、冬，楚公子结帅师伐陈。",
         "十二、吴救陈。"
       ],
-      "notes": "《穀梁传》十年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-eea3f464ca83",
@@ -6655,8 +7131,10 @@ export default {
         "五、冬，十有一月，葬滕隐公。",
         "六、卫世叔齐出奔宋。"
       ],
-      "notes": "《穀梁传》十一年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十一年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-dabc0d4d47f5",
@@ -6675,8 +7153,10 @@ export default {
         "五、宋向巢帅师伐郑。",
         "六、冬，十有二月，螽。"
       ],
-      "notes": "《穀梁传》十二年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十二年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-b6fdf225f103",
@@ -6710,8 +7190,10 @@ export default {
         "十一、盗杀陈夏区夫。",
         "十二、十有二月，螽。"
       ],
-      "notes": "《穀梁传》十三年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十三年。"
+      ],
+      "appreciation": []
     },
     {
       "id": "d3075eb5ad2a-cb1ffe0f02a5",
@@ -6725,8 +7207,10 @@ export default {
         "其不言来，不外麟于中国也。",
         "其不言有，不使麟不恒于中国也。"
       ],
-      "notes": "《穀梁传》十四年。",
-      "appreciation": ""
+      "notes": [
+        "《穀梁传》十四年。"
+      ],
+      "appreciation": []
     }
   ]
 }

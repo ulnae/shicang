@@ -25,8 +25,10 @@ export default {
         "乾道变化，各正性命，保合太和，乃利贞。",
         "首出庶物，万国咸宁。"
       ],
-      "notes": "《易传》乾第一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》乾第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-4dafb366ae4b",
@@ -41,8 +43,10 @@ export default {
         "西南得朋，乃与类行；东北丧朋，乃终有庆。",
         "安贞之吉，应地无疆。"
       ],
-      "notes": "《易传》坤第二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》坤第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-f3e0217a213e",
@@ -52,8 +56,10 @@ export default {
         "屯，刚柔始交而难生，动乎险中，大亨贞。",
         "雷雨之动满盈，天造草昧，宜建侯而不宁。"
       ],
-      "notes": "《易传》屯第三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》屯第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-e18f6303d14d",
@@ -67,8 +73,10 @@ export default {
         "再三渎，渎则不告，渎蒙也。",
         "蒙以养正，圣功也。"
       ],
-      "notes": "《易传》蒙第四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》蒙第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-9bdab6b9d7e1",
@@ -79,8 +87,10 @@ export default {
         "需有孚，光亨贞吉，位乎天位，以正中也。",
         "利涉大川，往有功也。"
       ],
-      "notes": "《易传》需第五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》需第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-8dd1491506ef",
@@ -93,8 +103,10 @@ export default {
         "利见大人，尚中正也。",
         "不利涉大川，入于渊也。"
       ],
-      "notes": "《易传》讼第六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》讼第六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c93215f5528e",
@@ -105,8 +117,10 @@ export default {
         "能以众正，可以王矣。",
         "刚中而应，行险而顺，以此毒天下，而民从之，吉又何咎矣。"
       ],
-      "notes": "《易传》师第七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》师第七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-476a23ccebc8",
@@ -119,8 +133,10 @@ export default {
         "不宁方来，上下应也。",
         "後夫凶，其道穷也。"
       ],
-      "notes": "《易传》比第八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》比第八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-e5e791e97369",
@@ -132,8 +148,10 @@ export default {
         "密云不雨，尚往也。",
         "自我西郊，施未行也。"
       ],
-      "notes": "《易传》小畜第九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》小畜第九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-bac028a07779",
@@ -144,8 +162,10 @@ export default {
         "说而应乎乾，是以履虎尾，不咥人，亨。",
         "刚中正，履帝位而不疚，光明也。"
       ],
-      "notes": "《易传》履第十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》履第十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-fb4f1df4b64b",
@@ -156,8 +176,10 @@ export default {
         "则是天地交而万物通也，上下交而其志同也。",
         "内阳而外阴，内健而外顺，内君子而外小人，君子道长，小人道消也。"
       ],
-      "notes": "《易传》泰第十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》泰第十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0ea2c2b8d709",
@@ -169,8 +191,10 @@ export default {
         "内阴而外阳，内柔而外刚，内小人而外君子。",
         "小人道长，君子道消也。"
       ],
-      "notes": "《易传》否第十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》否第十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-8e39036d4982",
@@ -184,8 +208,10 @@ export default {
         "文明以健，中正而应，君子正也。",
         "唯君子为能通天下之志。"
       ],
-      "notes": "《易传》同人第十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》同人第十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-07df8e4f9377",
@@ -195,8 +221,10 @@ export default {
         "大有，柔得尊位，大中而上下应之，曰大有。",
         "其德刚健而文明，应乎天而时行，是以元亨。"
       ],
-      "notes": "《易传》大有第十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大有第十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3c34e814ea2e",
@@ -207,8 +235,10 @@ export default {
         "天道亏盈而益谦，地道变盈而流谦，鬼神害盈而福谦，人道恶盈而好谦。",
         "谦尊而光，卑而不可逾，君子之终也。"
       ],
-      "notes": "《易传》谦第十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》谦第十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-5464aef56fd0",
@@ -220,8 +250,10 @@ export default {
         "天地以顺动，故日月不过而四时不忒；圣人以顺动，则刑罚清而民服。",
         "豫之时义大矣哉。"
       ],
-      "notes": "《易传》豫第十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》豫第十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-d5d2a92596ee",
@@ -232,8 +264,10 @@ export default {
         "大亨贞无咎，而天下随时。",
         "随时之义大矣哉。"
       ],
-      "notes": "《易传》随第十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》随第十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-14a4760263f1",
@@ -245,8 +279,10 @@ export default {
         "利涉大川，往有事也。",
         "先甲三日，後甲三日，终则有始，天行也。"
       ],
-      "notes": "《易传》蛊第十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》蛊第十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-141d4b00e731",
@@ -256,8 +292,10 @@ export default {
         "临，刚浸而长，说而顺，刚中而应，大亨以正，天之道也。",
         "至于八月有凶，消不久也。"
       ],
-      "notes": "《易传》临第十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》临第十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-27284aff311c",
@@ -268,8 +306,10 @@ export default {
         "观，盥而不荐，有孚颙若，下观而化也。",
         "观天之神道，而四时不忒；圣人以神道设教，而天下服矣。"
       ],
-      "notes": "《易传》观第二十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》观第二十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-7217cfdf4e29",
@@ -280,8 +320,10 @@ export default {
         "噬嗑而亨，刚柔分，动而明，雷电合而章。",
         "柔得中而上行，虽不当位，利用狱也。"
       ],
-      "notes": "《易传》噬嗑第二十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》噬嗑第二十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-47a21079ff1f",
@@ -292,8 +334,10 @@ export default {
         "刚柔交错，天文也；文明以止，人文也。",
         "观乎天文，以察时变；观乎人文，以化成天下。"
       ],
-      "notes": "《易传》贲第二十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》贲第二十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c951bb9c0f75",
@@ -305,8 +349,10 @@ export default {
         "顺而止之，观象也。",
         "君子尚消息盈虚，天行也。"
       ],
-      "notes": "《易传》剥第二十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》剥第二十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-86c4e9155ed8",
@@ -318,8 +364,10 @@ export default {
         "利有攸往，刚长也。",
         "复，其见天地之心乎？"
       ],
-      "notes": "《易传》复第二十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》复第二十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-37b6eed182cc",
@@ -331,8 +379,10 @@ export default {
         "其匪正有眚，不利有攸往，无妄之往，何之矣？",
         "天命不佑，行矣哉？"
       ],
-      "notes": "《易传》无妄第二十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》无妄第二十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-02e4473eeb3d",
@@ -344,8 +394,10 @@ export default {
         "不家食吉，养贤也。",
         "利涉大川，应乎天也。"
       ],
-      "notes": "《易传》大畜第二十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大畜第二十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ba0790256dfd",
@@ -357,8 +409,10 @@ export default {
         "天地养万物，圣人养贤以及万民。",
         "颐之时大矣哉。"
       ],
-      "notes": "《易传》颐第二十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》颐第二十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-47e22c224e96",
@@ -370,8 +424,10 @@ export default {
         "刚过而中，巽而说行，利有攸往，乃亨。",
         "大过之时大矣哉。"
       ],
-      "notes": "《易传》大过第二十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大过第二十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-19bde5773772",
@@ -384,8 +440,10 @@ export default {
         "天险不可升也，地险山川丘陵也，王公设险以守其国。",
         "险之时用大矣哉。"
       ],
-      "notes": "《易传》坎第二十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》坎第二十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-2a43661a83dd",
@@ -395,8 +453,10 @@ export default {
         "离，丽也；日月丽乎天，百谷草木丽乎土，重明以丽乎正，乃化成天下。",
         "柔丽乎中正，故亨，是以畜牝牛吉也。"
       ],
-      "notes": "《易传》离第三十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》离第三十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-53d12a100fe1",
@@ -409,8 +469,10 @@ export default {
         "天地感而万物化生，圣人感人心而天下和平。",
         "观其所感，而天地万物之情可见矣。"
       ],
-      "notes": "《易传》咸第三十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》咸第三十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-25717a825930",
@@ -427,8 +489,10 @@ export default {
         "圣人久于其道，而天下化成。",
         "观其所恒，而天地万物之情可见矣。"
       ],
-      "notes": "《易传》恒第三十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》恒第三十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-98ea7c1242e0",
@@ -440,8 +504,10 @@ export default {
         "小利贞，浸而长也。",
         "遯之时义大矣哉。"
       ],
-      "notes": "《易传》遯第三十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》遯第三十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b9ecf83d95d5",
@@ -453,8 +519,10 @@ export default {
         "大壮利贞，大者正也。",
         "正大，而天地之情可见矣。"
       ],
-      "notes": "《易传》大壮第三十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大壮第三十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-d2ec150c6d5e",
@@ -463,8 +531,10 @@ export default {
       "text": [
         "晋，进也，明出地上，顺而丽乎大明，柔进而上行，是以康侯用锡马蕃庶，昼日三接也。"
       ],
-      "notes": "《易传》晋第三十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》晋第三十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-1ca694222e0e",
@@ -476,8 +546,10 @@ export default {
         "利艰贞，晦其明也。",
         "内难而能正其志，箕子以之。"
       ],
-      "notes": "《易传》明夷第三十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》明夷第三十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-40db6c7edbf7",
@@ -490,8 +562,10 @@ export default {
         "父父、子子、兄兄、弟弟、夫夫、妇妇，而家道正。",
         "正家，而天下定矣。"
       ],
-      "notes": "《易传》家人第三十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》家人第三十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-6ecf3912d4ed",
@@ -504,8 +578,10 @@ export default {
         "天地睽而其事同也，男女睽而其志通也，万物睽而其事类也。",
         "睽之时用大矣哉。"
       ],
-      "notes": "《易传》睽第三十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》睽第三十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b40919a45c42",
@@ -520,8 +596,10 @@ export default {
         "当位贞吉，以正邦也。",
         "蹇之时用大矣哉。"
       ],
-      "notes": "《易传》蹇第三十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》蹇第三十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-27b9a60c4d7c",
@@ -535,8 +613,10 @@ export default {
         "天地解而雷雨作，雷雨作而百果草木皆甲坼。",
         "解之时大矣哉。"
       ],
-      "notes": "《易传》解第四十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》解第四十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-784b739ab52d",
@@ -549,8 +629,10 @@ export default {
         "二簋应有时，损刚益柔有时。",
         "损益盈虚，与时偕行。"
       ],
-      "notes": "《易传》损第四十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》损第四十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0c560288b9f7",
@@ -565,8 +647,10 @@ export default {
         "天施地生，其益无方。",
         "凡益之道，与时偕行。"
       ],
-      "notes": "《易传》益第四十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》益第四十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-92a00b39f6e3",
@@ -580,8 +664,10 @@ export default {
         "告自邑不利即戎，所尚乃穷也。",
         "利有攸往，刚长乃终也。"
       ],
-      "notes": "《易传》夬第四十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》夬第四十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-9b487a987862",
@@ -594,8 +680,10 @@ export default {
         "刚遇中正，天下大行也。",
         "姤之时义大矣哉。"
       ],
-      "notes": "《易传》姤第四十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》姤第四十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-25d1f974679a",
@@ -609,8 +697,10 @@ export default {
         "用大牲吉，利有攸往，顺天命也。",
         "观其所聚，而天地万物之情可见矣。"
       ],
-      "notes": "《易传》萃第四十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》萃第四十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-f49ef6ca5f4c",
@@ -621,8 +711,10 @@ export default {
         "用见大人勿恤，有庆也。",
         "南征吉，志行也。"
       ],
-      "notes": "《易传》升第四十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》升第四十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b970c3af86f7",
@@ -634,8 +726,10 @@ export default {
         "贞大人吉，以刚中也。",
         "有言不信，尚口乃穷也。"
       ],
-      "notes": "《易传》困第四十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》困第四十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-a0a32f044e1b",
@@ -648,8 +742,10 @@ export default {
         "汔至亦未繘井，未有功也。",
         "羸其瓶，是以凶也。"
       ],
-      "notes": "《易传》井第四十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》井第四十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3808c7a46ab1",
@@ -664,8 +760,10 @@ export default {
         "汤武革命，顺乎天而应乎人。",
         "革之时大矣哉。"
       ],
-      "notes": "《易传》革第四十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》革第四十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-9dce24c077d5",
@@ -677,8 +775,10 @@ export default {
         "圣人亨以享上帝，而大亨以养圣贤。",
         "巽而耳目聪明，柔进而上行，得中而应乎刚，是以元亨。"
       ],
-      "notes": "《易传》鼎第五十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》鼎第五十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-618281df810f",
@@ -690,8 +790,10 @@ export default {
         "震惊百里，惊远而惧迩也。",
         "[不丧匕鬯]，出可以守宗庙社稷，以为祭主也。"
       ],
-      "notes": "《易传》震第五十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》震第五十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ac0b361955a2",
@@ -704,8 +806,10 @@ export default {
         "上下敌应，不相与也。",
         "是以不获其身，行其庭不见其人，无咎也。"
       ],
-      "notes": "《易传》艮第五十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》艮第五十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c8d7bd2b9158",
@@ -718,8 +822,10 @@ export default {
         "其位，刚得中也。",
         "止而巽，动不穷也。"
       ],
-      "notes": "《易传》渐第五十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》渐第五十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-69e33a90bd75",
@@ -733,8 +839,10 @@ export default {
         "征凶，位不当也。",
         "无攸利，柔乘刚也。"
       ],
-      "notes": "《易传》归妹第五十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》归妹第五十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-7f6fb8ee6527",
@@ -747,8 +855,10 @@ export default {
         "勿忧宜日中，宜照天下也。",
         "日中则昃，月盈则食，天地盈虚，与时消息，而况于人乎，况于鬼神乎？"
       ],
-      "notes": "《易传》丰第五十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》丰第五十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-366512e6074d",
@@ -758,8 +868,10 @@ export default {
         "旅，小亨，柔得中乎外，而顺乎刚，止而丽乎明，是以小亨旅贞吉也。",
         "旅之时义大矣哉。"
       ],
-      "notes": "《易传》旅第五十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》旅第五十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c2d3f5548776",
@@ -769,8 +881,10 @@ export default {
         "重巽以申命，刚巽乎中正而志行。",
         "柔皆顺乎刚，是以小亨，利有攸往，利见大人。"
       ],
-      "notes": "《易传》巽第五十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》巽第五十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-156b55aedcf2",
@@ -783,8 +897,10 @@ export default {
         "说以犯难，民忘其死。",
         "兑之大，民劝矣哉。"
       ],
-      "notes": "《易传》兑第五十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》兑第五十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-5b858106654f",
@@ -795,8 +911,10 @@ export default {
         "王假有庙，王乃在中也。",
         "利涉大川，乘木有功也。"
       ],
-      "notes": "《易传》涣第五十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》涣第五十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0a8ff823fd4a",
@@ -809,8 +927,10 @@ export default {
         "天地节，而四时成。",
         "节以制度，不伤财，不害民。"
       ],
-      "notes": "《易传》节第六十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》节第六十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3f2841826113",
@@ -822,8 +942,10 @@ export default {
         "利涉大川，乘木舟虚也。",
         "中孚以利贞，乃应乎天也。"
       ],
-      "notes": "《易传》中孚第六十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》中孚第六十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-f075bd586a3e",
@@ -836,8 +958,10 @@ export default {
         "刚失位而不中，是以不可大事也。",
         "有飞鸟之象焉，飞鸟遗之音，不宜上宜下大吉，上逆而下顺也。"
       ],
-      "notes": "《易传》小过第六十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》小过第六十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-a1db98007e2f",
@@ -849,8 +973,10 @@ export default {
         "初吉，柔得中也。",
         "终止则乱，其道穷也。"
       ],
-      "notes": "《易传》既济第六十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》既济第六十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-a6294a2cceed",
@@ -862,8 +988,10 @@ export default {
         "濡其尾，无攸利，不续终也。",
         "虽不当位，刚柔应也。"
       ],
-      "notes": "《易传》未济第六十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》未济第六十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-8c2d6cf852bb",
@@ -879,8 +1007,10 @@ export default {
         "亢龙有悔，盈不可久也。",
         "用九，天德不可为首也。"
       ],
-      "notes": "《易传》乾第六十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》乾第六十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ec9c1576e342",
@@ -899,8 +1029,10 @@ export default {
         "龙战于野，其道穷也。",
         "用六永贞，以大终也。"
       ],
-      "notes": "《易传》坤第六十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》坤第六十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-935c7368e950",
@@ -918,8 +1050,10 @@ export default {
         "屯其膏，施未光也。",
         "泣血涟如，何可长也。"
       ],
-      "notes": "《易传》屯第六十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》屯第六十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-9df98b2b71d7",
@@ -934,8 +1068,10 @@ export default {
         "童蒙之吉，顺以巽也。",
         "利用御寇，上下顺也。"
       ],
-      "notes": "《易传》蒙第六十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》蒙第六十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3886e30eab24",
@@ -954,8 +1090,10 @@ export default {
         "不速之客来，敬之终吉。",
         "虽不当位，未大失也。"
       ],
-      "notes": "《易传》需第六十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》需第六十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-76f1b3cd1336",
@@ -972,8 +1110,10 @@ export default {
         "讼元吉，以中正也。",
         "以讼受服，亦不足敬也。"
       ],
-      "notes": "《易传》讼第七十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》讼第七十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-aeadc14c8195",
@@ -991,8 +1131,10 @@ export default {
         "大君有命，以正功也。",
         "小人勿用，必乱邦也。"
       ],
-      "notes": "《易传》师第七十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》师第七十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-5f5bb1c05577",
@@ -1009,8 +1151,10 @@ export default {
         "邑人不诫，上使中也。",
         "比之无首，无所终也。"
       ],
-      "notes": "《易传》比第七十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》比第七十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b1489292e5e5",
@@ -1026,8 +1170,10 @@ export default {
         "既雨既处，德积载也。",
         "君子征凶，有所疑也。"
       ],
-      "notes": "《易传》小畜第七十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》小畜第七十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c78e73a84ed5",
@@ -1045,8 +1191,10 @@ export default {
         "夬履贞厉，位正当也。",
         "元吉在上，大有庆也。"
       ],
-      "notes": "《易传》履第七十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》履第七十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-19ce5dd980d4",
@@ -1062,8 +1210,10 @@ export default {
         "以祉元吉，中以行愿也。",
         "城复于隍，其命乱也。"
       ],
-      "notes": "《易传》泰第七十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》泰第七十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c673bf0f2eb0",
@@ -1078,8 +1228,10 @@ export default {
         "大人之吉，位正当也。",
         "否终则倾，何可长也。"
       ],
-      "notes": "《易传》否第七十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》否第七十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-9ab07af0f625",
@@ -1097,8 +1249,10 @@ export default {
         "大师相遇，言相克也。",
         "同人于郊，志未得也。"
       ],
-      "notes": "《易传》同人第七十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》同人第七十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-8cd5a91ad4fd",
@@ -1114,8 +1268,10 @@ export default {
         "威如之吉，易而无备也。",
         "大有上吉，自天祐也。"
       ],
-      "notes": "《易传》大有第七十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大有第七十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c2a78759ae5d",
@@ -1131,8 +1287,10 @@ export default {
         "鸣谦，志未得也。",
         "可用行师，征邑国也。"
       ],
-      "notes": "《易传》谦七十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》谦七十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-f37d18e8288c",
@@ -1148,8 +1306,10 @@ export default {
         "恒不死，中未亡也。",
         "冥豫在上，何可长也？"
       ],
-      "notes": "《易传》豫第八十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》豫第八十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0c39461359a6",
@@ -1166,8 +1326,10 @@ export default {
         "孚于嘉吉，位正中也。",
         "拘系之，上穷也。"
       ],
-      "notes": "《易传》随第八十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》随第八十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-6903e6f6b706",
@@ -1182,8 +1344,10 @@ export default {
         "干父用誉，承以德也。",
         "不事王侯，志可则也。"
       ],
-      "notes": "《易传》蛊第八十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》蛊第八十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0a0a43466bb4",
@@ -1199,8 +1363,10 @@ export default {
         "大君之宜，行中之谓也。",
         "敦临之吉，志在内也。"
       ],
-      "notes": "《易传》临第八十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》临第八十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-7928e1ca4c60",
@@ -1215,8 +1381,10 @@ export default {
         "观我生，观民也。",
         "观其生，志未平也。"
       ],
-      "notes": "《易传》观第八十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》观第八十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-d327e6f6be10",
@@ -1231,8 +1399,10 @@ export default {
         "贞厉无咎，得当也。",
         "何校灭耳，聪不明也。"
       ],
-      "notes": "《易传》噬嗑第八十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》噬嗑第八十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c0c55c99f90a",
@@ -1248,8 +1418,10 @@ export default {
         "六五之吉，有喜也。",
         "白贲无咎，上得志也。"
       ],
-      "notes": "《易传》贲第八十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》贲第八十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-23d3fd6afe63",
@@ -1265,8 +1437,10 @@ export default {
         "君子得舆，民所载也。",
         "小人剥庐，终不可用也。"
       ],
-      "notes": "《易传》剥第八十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》剥第八十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-8280e855e3af",
@@ -1281,8 +1455,10 @@ export default {
         "敦复无悔，中以自考也。",
         "迷复之凶，反君道也。"
       ],
-      "notes": "《易传》复第八十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》复第八十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-f683c3cf2368",
@@ -1297,8 +1473,10 @@ export default {
         "无妄之药，不可试也。",
         "无妄之行，穷之灾也。"
       ],
-      "notes": "《易传》无妄第八十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》无妄第八十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-78b831d9fe1e",
@@ -1313,8 +1491,10 @@ export default {
         "六五之吉，有庆也。",
         "何天之衢，道大行也。"
       ],
-      "notes": "《易传》大畜第九十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大畜第九十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-34e3344c052a",
@@ -1329,8 +1509,10 @@ export default {
         "居贞之吉，顺以从上也。",
         "由颐厉吉，大有庆也。"
       ],
-      "notes": "《易传》颐第九十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》颐第九十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-7634b2ee7b44",
@@ -1346,8 +1528,10 @@ export default {
         "老妇士夫，亦可丑也。",
         "过涉之凶，不可咎也。"
       ],
-      "notes": "《易传》大过第九十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大过第九十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-70e7ee3e7622",
@@ -1362,8 +1546,10 @@ export default {
         "坎不盈，中未大也。",
         "上六失道，凶三岁也。"
       ],
-      "notes": "《易传》坎第九十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》坎第九十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0f34e24123f0",
@@ -1378,8 +1564,10 @@ export default {
         "六五之吉，离王公也。",
         "王用出征，以正邦也。"
       ],
-      "notes": "《易传》离第九十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》离第九十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b9d6eca27621",
@@ -1396,8 +1584,10 @@ export default {
         "咸其脢，志末也。",
         "咸其辅颊舌，滕口说也。"
       ],
-      "notes": "《易传》咸第九十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》咸第九十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-a7a8bd12c72e",
@@ -1413,8 +1603,10 @@ export default {
         "夫子制义，从妇凶也。",
         "振恒在上，大无功也。"
       ],
-      "notes": "《易传》恒第九十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》恒第九十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-35fb2c268130",
@@ -1430,8 +1622,10 @@ export default {
         "嘉遯贞吉，以正志也。",
         "肥遯无不利，无所疑也。"
       ],
-      "notes": "《易传》遯第九十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》遯第九十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-07f96e02fe7a",
@@ -1447,8 +1641,10 @@ export default {
         "不能退不能遂，不详也。",
         "艰则吉，咎不长也。"
       ],
-      "notes": "《易传》大壮第九十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》大壮第九十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-2546d9e6cf1a",
@@ -1464,8 +1660,10 @@ export default {
         "失得勿恤，往有庆也。",
         "维用伐邑，道未光也。"
       ],
-      "notes": "《易传》晋第九十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》晋第九十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-973d4c685c06",
@@ -1481,8 +1679,10 @@ export default {
         "初登于天，照四国也。",
         "后入于地，失则也。"
       ],
-      "notes": "《易传》明夷第一百。",
-      "appreciation": ""
+      "notes": [
+        "《易传》明夷第一百。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0bd53a9a88af",
@@ -1498,8 +1698,10 @@ export default {
         "王假有家，交相爱也。",
         "威如之吉，反身之谓也。"
       ],
-      "notes": "《易传》家人第一百零一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》家人第一百零一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-f3827a4a4d18",
@@ -1515,8 +1717,10 @@ export default {
         "厥宗噬肤，往有庆也。",
         "遇雨之吉，群疑亡也。"
       ],
-      "notes": "《易传》睽第一百零二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》睽第一百零二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-470243ac3d88",
@@ -1532,8 +1736,10 @@ export default {
         "往蹇来硕，志在内也。",
         "利见大人，以从贵也。"
       ],
-      "notes": "《易传》蹇第一百零三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》蹇第一百零三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ee7e0e0637d6",
@@ -1549,8 +1755,10 @@ export default {
         "君子有解，小人退也。",
         "公用射隼，以解悖也。"
       ],
-      "notes": "《易传》解第一百零四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》解第一百零四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3faaa7205d68",
@@ -1565,8 +1773,10 @@ export default {
         "六五元吉，自上祐也。",
         "弗损益之，大得志也。"
       ],
-      "notes": "《易传》损第一百零五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》损第一百零五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ece3f4af5416",
@@ -1583,8 +1793,10 @@ export default {
         "莫益之，偏辞也。",
         "或击之，自外来也。"
       ],
-      "notes": "《易传》益第一百零六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》益第一百零六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-21fba15f725f",
@@ -1600,8 +1812,10 @@ export default {
         "中行无咎，中未光也。",
         "无号之凶，终不可长也。"
       ],
-      "notes": "《易传》夬第一百零七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》夬第一百零七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-4fb5585137f7",
@@ -1617,8 +1831,10 @@ export default {
         "有陨自天，志不舍命也。",
         "姤其角，上穷吝也。"
       ],
-      "notes": "《易传》姤第一百零八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》姤第一百零八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ca2938e885af",
@@ -1633,8 +1849,10 @@ export default {
         "萃有位，志未光也。",
         "赍咨涕洟，未安上也。"
       ],
-      "notes": "《易传》萃第一百零九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》萃第一百零九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-d68bea703ee1",
@@ -1649,8 +1867,10 @@ export default {
         "贞吉升阶，大得志也。",
         "冥升在上，消不富也。"
       ],
-      "notes": "《易传》升第一百一十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》升第一百一十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-018ebde2173c",
@@ -1670,8 +1890,10 @@ export default {
         "困于葛藟，未当也。",
         "动悔有悔，吉行也。"
       ],
-      "notes": "《易传》困第一百一十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》困第一百一十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-6ac1a1053f88",
@@ -1688,8 +1910,10 @@ export default {
         "寒泉之食，中正也。",
         "元吉在上，大成也。"
       ],
-      "notes": "《易传》井第一百一十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》井第一百一十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-36e963853d89",
@@ -1705,8 +1929,10 @@ export default {
         "君子豹变，其文蔚也。",
         "小人革面，顺以从君也。"
       ],
-      "notes": "《易传》革第一百一十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》革第一百一十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-7d7146a67337",
@@ -1723,8 +1949,10 @@ export default {
         "鼎黄耳，中以为实也。",
         "玉铉在上，刚柔节也。"
       ],
-      "notes": "《易传》鼎第一百一十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》鼎第一百一十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-48360c89766e",
@@ -1742,8 +1970,10 @@ export default {
         "震索索，中未得也。",
         "虽凶无咎，畏邻戒也。"
       ],
-      "notes": "《易传》震第一百一十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》震第一百一十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-5f51f80efa66",
@@ -1758,8 +1988,10 @@ export default {
         "艮其辅，以中正也。",
         "敦艮之吉，以厚终也。"
       ],
-      "notes": "《易传》艮第一百一十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》艮第一百一十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b87846eaef24",
@@ -1776,8 +2008,10 @@ export default {
         "终莫之胜吉，得所愿也。",
         "其羽可用为仪吉，不可乱也。"
       ],
-      "notes": "《易传》渐第一百一十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》渐第一百一十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-03346ab9ed39",
@@ -1794,8 +2028,10 @@ export default {
         "其位在中，以贵行也。",
         "上六无实，承虚筐也。"
       ],
-      "notes": "《易传》归妹第一百一十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》归妹第一百一十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3c98ae0539bc",
@@ -1814,8 +2050,10 @@ export default {
         "丰其屋，天际翔也。",
         "窥其户阒其无人，自藏也。"
       ],
-      "notes": "《易传》丰第一百一十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》丰第一百一十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ab71da33acf1",
@@ -1833,8 +2071,10 @@ export default {
         "以旅在上，其义焚也。",
         "丧牛于易，终莫之闻也。"
       ],
-      "notes": "《易传》旅第一百二十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》旅第一百二十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-adc296b25807",
@@ -1851,8 +2091,10 @@ export default {
         "巽在床下，上穷也。",
         "丧其资斧，正乎凶也。"
       ],
-      "notes": "《易传》巽第一百二十一。",
-      "appreciation": ""
+      "notes": [
+        "《易传》巽第一百二十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-168d535e784b",
@@ -1867,8 +2109,10 @@ export default {
         "孚于剥，位正当也。",
         "上六引兑，未光也。"
       ],
-      "notes": "《易传》兑第一百二十二。",
-      "appreciation": ""
+      "notes": [
+        "《易传》兑第一百二十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ed2dba05ed5f",
@@ -1883,8 +2127,10 @@ export default {
         "王居无咎，正位也。",
         "涣其血，远害也。"
       ],
-      "notes": "《易传》涣第一百二十三。",
-      "appreciation": ""
+      "notes": [
+        "《易传》涣第一百二十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-608f1ad0b463",
@@ -1899,8 +2145,10 @@ export default {
         "甘节之吉，居位中也。",
         "苦节贞凶，其道穷也。"
       ],
-      "notes": "《易传》节第一百二十四。",
-      "appreciation": ""
+      "notes": [
+        "《易传》节第一百二十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-e7d62f08776a",
@@ -1915,8 +2163,10 @@ export default {
         "有孚挛如，位正当也。",
         "翰音登于天，何可长也？"
       ],
-      "notes": "《易传》中孚第一百二十五。",
-      "appreciation": ""
+      "notes": [
+        "《易传》中孚第一百二十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-590a23a3e0ac",
@@ -1932,8 +2182,10 @@ export default {
         "密云不雨，已上也。",
         "弗遇过之，已亢也。"
       ],
-      "notes": "《易传》小过第一百二十六。",
-      "appreciation": ""
+      "notes": [
+        "《易传》小过第一百二十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-4b047bc71df2",
@@ -1949,8 +2201,10 @@ export default {
         "实受其福，吉大来也。",
         "濡其首厉，何可久也？"
       ],
-      "notes": "《易传》既济第一百二十七。",
-      "appreciation": ""
+      "notes": [
+        "《易传》既济第一百二十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-250881af01af",
@@ -1965,8 +2219,10 @@ export default {
         "君子之光，其晖吉也。",
         "饮酒濡首，亦不知节也。"
       ],
-      "notes": "《易传》未济第一百二十八。",
-      "appreciation": ""
+      "notes": [
+        "《易传》未济第一百二十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-0919dbb2c038",
@@ -2028,8 +2284,10 @@ export default {
         "“亢”之为言也，知进而不知退，知存而不知亡，知得而不知丧，其唯圣人乎！",
         "知进退存亡而不失其正者，其唯圣人乎！"
       ],
-      "notes": "《易传》乾文言第一百二十九。",
-      "appreciation": ""
+      "notes": [
+        "《易传》乾文言第一百二十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-e7df59ae6733",
@@ -2058,8 +2316,10 @@ export default {
         "故称“龙”焉犹未离其类也，故称“血”焉。",
         "夫“玄黄”者，天地之杂也，天玄而地黄。"
       ],
-      "notes": "《易传》坤文言第一百三十。",
-      "appreciation": ""
+      "notes": [
+        "《易传》坤文言第一百三十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-bb689e6439c3",
@@ -2078,8 +2338,10 @@ export default {
         "易简而天下之理得矣。",
         "天下之理得，而成位乎其中矣。"
       ],
-      "notes": "《易传》第一章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ee671638f6bb",
@@ -2092,8 +2354,10 @@ export default {
         "是故君子所居而安者，《易》之序也；所乐而玩者，爻之辞也。",
         "是故君子居则观其象而玩其辞，动则观其变而玩其占，是以自天佑之，吉无不利。"
       ],
-      "notes": "《易传》第二章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b3877e3d11ea",
@@ -2106,8 +2370,10 @@ export default {
         "是故列贵贱者存乎位，齐小大者存乎卦，辩吉凶者存乎辞，忧悔吝者存乎介，震无咎者存乎悔。",
         "是故卦有小大，辞有险易；辞也者，各指其所之。"
       ],
-      "notes": "《易传》第三章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-2609fad629d1",
@@ -2119,8 +2385,10 @@ export default {
         "与天地相似，故不违；知周乎万物，而道济天下，故不过；旁行而不流，乐天知命，故不忧；安土敦乎仁，故能爱。",
         "范围天地之化而不过，曲成万物而不遗，通乎昼夜之道而知，故神无方而《易》无体。"
       ],
-      "notes": "《易传》第四章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-39373e2c179d",
@@ -2134,8 +2402,10 @@ export default {
         "富有之谓大业，日新之谓盛德。",
         "生生之谓易，成象之谓乾，效法之谓坤，极数知来之谓占，通变之谓事，阴阳不测之谓神。"
       ],
-      "notes": "《易传》第五章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ecf30ca2254e",
@@ -2147,8 +2417,10 @@ export default {
         "夫坤，其静也翕，其动也辟，是以广生焉。",
         "广大配天地，变通配四时，阴阳之义配日月，易简之善配至德。"
       ],
-      "notes": "《易传》第六章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-31b4d3191af6",
@@ -2161,8 +2433,10 @@ export default {
         "天地设位，而《易》行乎其中矣。",
         "成性存存，道义之门。"
       ],
-      "notes": "《易传》第七章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-f0d597fa5039",
@@ -2211,8 +2485,10 @@ export default {
         "《易》曰：‘负且乘，致寇至。",
         "’盗之招也。”"
       ],
-      "notes": "《易传》第八章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-1ca83cdce872",
@@ -2230,8 +2506,10 @@ export default {
         "显道神德行，是故可与酬酢，可与佑神矣。",
         "子曰：“知变化之道者，其知神之所为乎。”"
       ],
-      "notes": "《易传》第九章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-8d70fae1ca1d",
@@ -2251,8 +2529,10 @@ export default {
         "唯深也，故能通天下之志；唯几也，故能成天下之务；唯神也，故不疾而速，不行而至。",
         "子曰：“《易》有圣人之道四焉”者，此之谓也。"
       ],
-      "notes": "《易传》第十章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b685c6df3b74",
@@ -2279,8 +2559,10 @@ export default {
         "《易》有四象，所以示也。",
         "系辞焉，所以告也；定之以吉凶，所以断也。"
       ],
-      "notes": "《易传》第十一章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-c407096a9760",
@@ -2306,8 +2588,10 @@ export default {
         "圣人有以见天下之动，而观其会通，以行其典礼，系辞焉以断其吉凶，是故谓之爻。",
         "极天下之赜者存乎卦，鼓天下之动者存乎辞；化而裁之存乎变；推而行之存乎通；神而明之存乎其人；默而成之，不言而信，存乎德行。"
       ],
-      "notes": "《易传》第十二章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-8ca55f0ea23d",
@@ -2327,8 +2611,10 @@ export default {
         "曰财。",
         "理财正辞、禁民为非曰义。"
       ],
-      "notes": "《易传》第一章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b5f6590e21c0",
@@ -2353,8 +2639,10 @@ export default {
         "后世圣人易之以棺椁，盖取诸大过。",
         "上古结绳而治，后世圣人易之以书契，百官以治，万民以察，盖取诸夬。"
       ],
-      "notes": "《易传》第二章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-334184de9714",
@@ -2365,8 +2653,10 @@ export default {
         "彖者，材也；爻也者，效天下之动者也。",
         "是故吉凶生而悔吝著也。"
       ],
-      "notes": "《易传》第三章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3f62482e18de",
@@ -2379,8 +2669,10 @@ export default {
         "阳一君而二民，君子之道也。",
         "阴二君而一民，小人之道也。"
       ],
-      "notes": "《易传》第四章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-e805a4a67035",
@@ -2438,8 +2730,10 @@ export default {
         "危以动，则民不与也；惧以语，则民不应也；无交而求，则民不与也；莫之与，则伤之者至矣。",
         "《易》曰：‘莫益之，或击之，立心勿恒，凶。’”"
       ],
-      "notes": "《易传》第五章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-499415055f7a",
@@ -2457,8 +2751,10 @@ export default {
         "其旨远，其辞文，其言曲而中，其事肆而隐。",
         "因贰以济民行，以明失得之报。"
       ],
-      "notes": "《易传》第六章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-a6d210a6844c",
@@ -2472,8 +2768,10 @@ export default {
         "谦，尊而光；复，小而辨于物；恒，杂而不厌；损，先难而后易；益，长裕而不设；困，穷而通；井，居其所而迁；巽，称而隐。",
         "履以和行，谦以制礼，复以自知，恒以一德，损以远害，益以兴利，困以寡怨，井以辨义，巽以行权。"
       ],
-      "notes": "《易传》第七章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ffaa165c0ea1",
@@ -2488,8 +2786,10 @@ export default {
         "初率其辞而揆其方，既有典常。",
         "苟非其人，道不虚行。"
       ],
-      "notes": "《易传》第八章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-d02a57f2d772",
@@ -2510,8 +2810,10 @@ export default {
         "三与五同功而异位，三多凶，五多功，贵贱之等也。",
         "其柔危，其刚胜耶？"
       ],
-      "notes": "《易传》第九章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-978c2063e4a5",
@@ -2524,8 +2826,10 @@ export default {
         "六者非它也，三材之道也。",
         "道有变动，故曰爻；爻有等，故曰物；物相杂，故曰文；文不当，故吉凶生焉。"
       ],
-      "notes": "《易传》第十章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-acf5cb0c6a2b",
@@ -2539,8 +2843,10 @@ export default {
         "其道甚大，百物不废。",
         "惧以终始，其要无咎，此之谓《易》之道也。"
       ],
-      "notes": "《易传》第十一章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-9f7bbd36ca78",
@@ -2560,8 +2866,10 @@ export default {
         "凡《易》之情，近而不相得则凶，或害之，悔且吝。",
         "将叛者其辞惭，中心疑者其辞枝，吉人之辞寡，躁人之辞多，诬善之人其辞游，失其守者其辞屈。"
       ],
-      "notes": "《易传》第十二章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-2345d6531ef4",
@@ -2571,8 +2879,10 @@ export default {
         "昔者，圣人之作易也，幽赞神明而生蓍。",
         "参天两地而倚数，观变於阴阳，而立卦；发挥於刚柔，而生爻；和顺於道德，而理於义；穷理尽性，以至於命。"
       ],
-      "notes": "《易传》第一章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-93abbfafe647",
@@ -2584,8 +2894,10 @@ export default {
         "兼三才而两之，故易六画而成卦。",
         "分阴分阳，迭用柔刚，故易六位而成章。"
       ],
-      "notes": "《易传》第二章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-453af28b69c5",
@@ -2594,8 +2906,10 @@ export default {
       "text": [
         "天地定位，山泽通气，雷风相薄，水火不相射，八卦相错，数往者顺，知来者逆；是故，易逆数也。"
       ],
-      "notes": "《易传》第三章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-2dd46cd40579",
@@ -2604,8 +2918,10 @@ export default {
       "text": [
         "雷以动之，风以散之，雨以润之，日以烜之，艮以止之，兑以说之，乾以君之，坤以藏之。"
       ],
-      "notes": "《易传》第四章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-720da4487131",
@@ -2622,8 +2938,10 @@ export default {
         "坎者水也，正北方之卦也，劳卦也，万物之所归也，故曰劳乎坎。",
         "艮东北之卦也，万物之所成，终而所成始也，故曰成言乎艮。"
       ],
-      "notes": "《易传》第五章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-613addc0345e",
@@ -2634,8 +2952,10 @@ export default {
         "动万物者，莫疾乎雷；桡万物者，莫疾乎风；燥万物者，莫熯乎火；说万物者，莫说乎泽；润万物者，莫润乎水；终万物始万物者，莫盛乎艮。",
         "故水火相逮，雷风不相悖，山泽通气，然后能变化，既成万物也。"
       ],
-      "notes": "《易传》第六章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-a6f92252c875",
@@ -2644,8 +2964,10 @@ export default {
       "text": [
         "乾，健也；坤，顺也；震，动也；巽，入也；坎，陷也；离，丽也；艮，止也；兑，说也。"
       ],
-      "notes": "《易传》第七章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-3929b92c79de",
@@ -2654,8 +2976,10 @@ export default {
       "text": [
         "乾为马，坤为牛，震为龙，巽为鸡，坎为豕，离为雉，艮为狗，兑为羊。"
       ],
-      "notes": "《易传》第八章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-31a53a0dfb70",
@@ -2664,8 +2988,10 @@ export default {
       "text": [
         "乾为首，坤为腹，震为足，巽为股，坎为耳，离为目，艮为手，兑为口。"
       ],
-      "notes": "《易传》第九章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-1209fa67db6d",
@@ -2674,8 +3000,10 @@ export default {
       "text": [
         "乾天也，故称父，坤地也，故称母；震一索而得男，故谓之长男；巽一索而得女，故谓之长女；坎再索而得男，故谓之中男；离再索而得女，故谓之中女；艮三索而得男，故谓之少男；兑三索而得女，故谓之少女。"
       ],
-      "notes": "《易传》第十章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-2066d5e2cf33",
@@ -2707,8 +3035,10 @@ export default {
         "其於地也，为刚卤。",
         "为妾、为羊。"
       ],
-      "notes": "《易传》第十一章。",
-      "appreciation": ""
+      "notes": [
+        "《易传》第十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-5cd550a89e58",
@@ -2759,8 +3089,10 @@ export default {
         "陷必有所丽，故受之以《离》。",
         "《离》者，丽也。"
       ],
-      "notes": "《易传》上篇。",
-      "appreciation": ""
+      "notes": [
+        "《易传》上篇。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-ecc59b6622a5",
@@ -2819,8 +3151,10 @@ export default {
         "有过物者必济，故受之以《既济》。",
         "物不可穷也，故受之以《未济》终焉。"
       ],
-      "notes": "《易传》下篇。",
-      "appreciation": ""
+      "notes": [
+        "《易传》下篇。"
+      ],
+      "appreciation": []
     },
     {
       "id": "adb08001c74f-b64fdc9b38d6",
@@ -2875,8 +3209,10 @@ export default {
         "《未济》男之穷也。",
         "《夬》决也，刚决柔也，君子道长，小人道忧也。"
       ],
-      "notes": "《易传》全文。",
-      "appreciation": ""
+      "notes": [
+        "《易传》全文。"
+      ],
+      "appreciation": []
     }
   ]
 }

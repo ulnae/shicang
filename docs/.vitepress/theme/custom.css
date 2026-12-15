@@ -12,11 +12,25 @@
   line-height: 24px;
 }
 
-/* 注释 / 赏析正文：默认 16px → 14px，行高略收，紧跟在两个小标题之后 */
-.vp-doc h3[id='注释'] ~ p,
+/* 赏析正文：默认 16px → 14px，行高略收，紧跟在小标题之后 */
 .vp-doc h3[id='赏析'] ~ p {
   font-size: 14px;
   line-height: 1.7;
+}
+
+/* 注释列表：14px，收紧 VitePress 默认的列表外边距与项间距，一条一项紧凑排列 */
+.vp-doc h3[id='注释'] ~ ul {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.vp-doc h3[id='注释'] ~ ul > li + li {
+  margin-top: 4px;
+}
+
+.vp-doc h3[id='注释'] ~ ul > li > p {
+  margin: 0;
 }
 
 /* 尾部分隔线之后的返回导航不属于注释/赏析正文（仍是同级 p，会被上面的 ~ 误伤），恢复默认字号 */

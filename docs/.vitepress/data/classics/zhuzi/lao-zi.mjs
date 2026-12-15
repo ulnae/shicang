@@ -24,8 +24,10 @@ export default {
         "故常无，欲以观其妙；常有，欲以观其徼。",
         "此两者同出而异名，同谓之玄，玄之又玄，众妙之门。"
       ],
-      "notes": "《老子》第一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-1b6bf917f516",
@@ -38,8 +40,10 @@ export default {
         "夫唯弗居，是以不去。",
         "(高下相倾 一作：高下相盈；万物作焉而不辞 一作：万物作焉而不为始)"
       ],
-      "notes": "《老子》第二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-707abe280c97",
@@ -52,8 +56,10 @@ export default {
         "使夫知者不敢为也。",
         "为无为，则无不治。"
       ],
-      "notes": "《老子》第三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-efa351ddc1c3",
@@ -66,8 +72,10 @@ export default {
         "湛兮，似或存。",
         "吾不知谁之子，象帝之先。"
       ],
-      "notes": "《老子》第四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-2eb38f157c06",
@@ -79,8 +87,10 @@ export default {
         "虚而不屈，动而愈出。",
         "多言数穷，不如守中。"
       ],
-      "notes": "《老子》第五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-cf224778b5bd",
@@ -91,8 +101,10 @@ export default {
         "玄牝之门，是谓天地根。",
         "绵绵若存，用之不勤。"
       ],
-      "notes": "《老子》第六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-4b01871e420d",
@@ -106,8 +118,10 @@ export default {
         "故能成其私。",
         "(后其身 一作：退其身)"
       ],
-      "notes": "《老子》第七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-01bcd8413ca9",
@@ -119,8 +133,10 @@ export default {
         "居善地，心善渊，与善仁，言善信，政善治，事善能，动善时。",
         "夫唯不争，故无尤。"
       ],
-      "notes": "《老子》第八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-e1902fa4008b",
@@ -133,8 +149,10 @@ export default {
         "富贵而骄，自遗其咎。",
         "功遂身退，天之道也。"
       ],
-      "notes": "《老子》第九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-b657c458f63d",
@@ -151,8 +169,10 @@ export default {
         "是谓玄德。",
         "(玄览 一作：玄鉴)"
       ],
-      "notes": "《老子》第十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-5ac2d5dc003d",
@@ -164,8 +184,10 @@ export default {
         "凿户牖以为室，当其无，有室之用。",
         "故有之以为利，无之以为用。"
       ],
-      "notes": "《老子》第十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-e4f379e849f4",
@@ -175,8 +197,10 @@ export default {
         "五色令人目盲；五音令人耳聋；五味令人口爽；驰骋畋猎，令人心发狂；难得之货，令人行妨。",
         "是以圣人为腹不为目，故去彼取此。"
       ],
-      "notes": "《老子》第十二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-a765101151fd",
@@ -190,8 +214,10 @@ export default {
         "吾所以有大患者，为吾有身，及吾无身，吾有何患？",
         "故贵以身为天下，若可寄天下；爱以身为天下，若可托天下。"
       ],
-      "notes": "《老子》第十三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-a3d4775ed3da",
@@ -207,8 +233,10 @@ export default {
         "能知古始，是谓道纪。",
         "(执今之道 一作：执古之道)"
       ],
-      "notes": "《老子》第十四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-7e3866adb87f",
@@ -222,8 +250,10 @@ export default {
         "夫唯不盈，故能蔽而新成。",
         "(古之善为士者 帛书版：古之善为道者；能蔽而新成 帛书版：能蔽而不成)"
       ],
-      "notes": "《老子》第十五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-d46440d06b59",
@@ -239,8 +269,10 @@ export default {
         "知常容，容乃公，公乃王，王乃天，天乃道，道乃久，没身不殆。",
         "(王 一作：全)"
       ],
-      "notes": "《老子》第十六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-3c90f5f32a41",
@@ -253,8 +285,10 @@ export default {
         "功成事遂，百姓皆谓：“我自然”。",
         "(不知有之 一作：下知有知)"
       ],
-      "notes": "《老子》第十七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-fc8ab38fd21b",
@@ -263,8 +297,10 @@ export default {
       "text": [
         "大道废，有仁义；智慧出，有大伪；六亲不和，有孝慈；国家昏乱，有忠臣。"
       ],
-      "notes": "《老子》第十八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-0634c8dad60f",
@@ -275,8 +311,10 @@ export default {
         "此三者，以为文不足，故令有所属。",
         "见素抱朴，少私寡欲，绝学无忧。"
       ],
-      "notes": "《老子》第十九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-a38d526de63b",
@@ -296,8 +334,10 @@ export default {
         "众人皆有以，而我独顽似鄙。",
         "我独异于人，而贵食母。"
       ],
-      "notes": "《老子》第二十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-f545a4029d76",
@@ -311,8 +351,10 @@ export default {
         "吾何以知众甫之状哉？",
         "以此。"
       ],
-      "notes": "《老子》第二十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-a35ba47e31ff",
@@ -326,8 +368,10 @@ export default {
         "古之所谓“曲则全”者，岂虚言哉！",
         "诚全而归之。"
       ],
-      "notes": "《老子》第二十二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-6a2267e29f55",
@@ -343,8 +387,10 @@ export default {
         "同於道者，道亦乐得之；同於德者，德亦乐得之；同於失者，失亦乐得之。",
         "信不足焉，有不信焉。"
       ],
-      "notes": "《老子》第二十三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-4691812e8b23",
@@ -355,8 +401,10 @@ export default {
         "其在道也，曰余食赘行，物或恶之，故有道者不处。",
         "(企者 一作：跂者)"
       ],
-      "notes": "《老子》第二十四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-0b1278714ab5",
@@ -371,8 +419,10 @@ export default {
         "人法地，地法天，天法道，道法自然。",
         "(人亦大 一作：王亦大；而人居其一焉 一作：而王居其一焉)"
       ],
-      "notes": "《老子》第二十五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-e5728e963d3a",
@@ -383,8 +433,10 @@ export default {
         "是以君子终日行不离辎重，虽有荣观，燕处超然，奈何万乘之主，而以身轻天下？",
         "轻则失根，躁则失君。"
       ],
-      "notes": "《老子》第二十六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-2ecc436e70d2",
@@ -398,8 +450,10 @@ export default {
         "不贵其师，不爱其资，虽智大迷。",
         "是谓要妙。"
       ],
-      "notes": "《老子》第二十七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-34b2b4ac9802",
@@ -414,8 +468,10 @@ export default {
         "为天下谷，常德乃足，复归于朴。",
         "朴散则为器，圣人用之，则为官长，故大制不割。"
       ],
-      "notes": "《老子》第二十八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-4fbbe80a6941",
@@ -428,8 +484,10 @@ export default {
         "夫物或行或随；或嘘或吹；或强或羸；或载或隳。",
         "是以圣人去甚，去奢，去泰。"
       ],
-      "notes": "《老子》第二十九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第二十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-8a1801317ce6",
@@ -445,8 +503,10 @@ export default {
         "果而不得已，果而勿强。",
         "物壮则老，是谓不道，不道早已。"
       ],
-      "notes": "《老子》第三十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-00b8f8bcc56e",
@@ -462,8 +522,10 @@ export default {
         "偏将军居左，上将军居右，言以丧礼处之。",
         "杀人之众，以悲哀泣之，战胜以丧礼处之。"
       ],
-      "notes": "《老子》第三十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-985b84b7f0a6",
@@ -476,8 +538,10 @@ export default {
         "始制有名，名亦既有，夫亦将知止，知止可以不殆。",
         "譬道之在天下，犹川谷之於江海。"
       ],
-      "notes": "《老子》第三十二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-1b96a26bcf42",
@@ -491,8 +555,10 @@ export default {
         "不失其所者久。",
         "死而不亡者寿。"
       ],
-      "notes": "《老子》第三十三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-e79ec2a7c142",
@@ -505,8 +571,10 @@ export default {
         "常无欲，可名于小；万物归焉而不为主，可名为大。",
         "以其终不自为大，故能成其大。"
       ],
-      "notes": "《老子》第三十四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-06a93801cd62",
@@ -518,8 +586,10 @@ export default {
         "乐与饵，过客止。",
         "道之出口，淡乎其无味，视之不足见，听之不足闻，用之不足既。"
       ],
-      "notes": "《老子》第三十五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-10cf82da938a",
@@ -531,8 +601,10 @@ export default {
         "柔弱胜刚强。",
         "鱼不可脱于渊，国之利器不可以示人。"
       ],
-      "notes": "《老子》第三十六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-0fcfecffaff1",
@@ -545,8 +617,10 @@ export default {
         "镇之以无名之朴，夫将不欲。",
         "不欲以静，天下将自定。"
       ],
-      "notes": "《老子》第三十七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-cd970e7de01c",
@@ -563,8 +637,10 @@ export default {
         "是以大丈夫处其厚，不居其薄；处其实，不居其华。",
         "故去彼取此。"
       ],
-      "notes": "《老子》第三十八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-f20c948fe183",
@@ -580,8 +656,10 @@ export default {
         "故至誉无誉。",
         "是故不欲琭琭如玉，珞珞如石。"
       ],
-      "notes": "《老子》第三十九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第三十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-033fbfc80f3f",
@@ -591,8 +669,10 @@ export default {
         "反者道之动；弱者道之用。",
         "天下万物生于有，有生于无。"
       ],
-      "notes": "《老子》第四十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-89f674258f7c",
@@ -606,8 +686,10 @@ export default {
         "夫唯道，善始且善成。",
         "(大器免成 一作：大器晚成)"
       ],
-      "notes": "《老子》第四十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-f2f188c05710",
@@ -621,8 +703,10 @@ export default {
         "人之所教，我亦教之。",
         "强梁者不得其死，吾将以为教父。"
       ],
-      "notes": "《老子》第四十二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-032fb5a2bdbc",
@@ -633,8 +717,10 @@ export default {
         "无有入无间，吾是以知无为之有益。",
         "不言之教，无为之益，天下希及之。"
       ],
-      "notes": "《老子》第四十三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-f3f96558dff4",
@@ -647,8 +733,10 @@ export default {
         "甚爱必大费；多藏必厚亡。",
         "故知足不辱，知止不殆，可以长久。"
       ],
-      "notes": "《老子》第四十四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-001b7e3e4171",
@@ -661,8 +749,10 @@ export default {
         "躁胜寒，静胜热。",
         "清静为天下正。"
       ],
-      "notes": "《老子》第四十五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-6b041486e2ba",
@@ -674,8 +764,10 @@ export default {
         "祸莫大于不知足；咎莫大于欲得。",
         "故知足之足，常足矣。"
       ],
-      "notes": "《老子》第四十六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-aadb0261d471",
@@ -686,8 +778,10 @@ export default {
         "其出弥远，其知弥少。",
         "是以圣人不行而知，不见而明，不为而成。"
       ],
-      "notes": "《老子》第四十七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-1019321fb676",
@@ -699,8 +793,10 @@ export default {
         "无为而无不为。",
         "取天下常以无事，及其有事，不足以取天下。"
       ],
-      "notes": "《老子》第四十八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-7d910ae77f87",
@@ -712,8 +808,10 @@ export default {
         "信者，吾信之；不信者，吾亦信之；德信。",
         "圣人在天下，歙歙焉，为天下浑其心，百姓皆注其耳目，圣人皆孩之。"
       ],
-      "notes": "《老子》第四十九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第四十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-9162563f6bc5",
@@ -728,8 +826,10 @@ export default {
         "夫何故？",
         "以其无死地。"
       ],
-      "notes": "《老子》第五十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-d963c5226b1b",
@@ -743,8 +843,10 @@ export default {
         "生而不有，为而不恃，长而不宰。",
         "是谓玄德。"
       ],
-      "notes": "《老子》第五十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-207b11669133",
@@ -758,8 +860,10 @@ export default {
         "见小曰明，守柔曰强。",
         "用其光，复归其明，无遗身殃；是为袭常。"
       ],
-      "notes": "《老子》第五十二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-c0ef47c29d22",
@@ -772,8 +876,10 @@ export default {
         "非道也哉！",
         "(盗竽 一作：盗夸)"
       ],
-      "notes": "《老子》第五十三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-ac57565ce2ec",
@@ -786,8 +892,10 @@ export default {
         "吾何以知天下之然哉？",
         "以此。"
       ],
-      "notes": "《老子》第五十四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-6a1d07c7fa26",
@@ -801,8 +909,10 @@ export default {
         "知和曰常，知常曰明，益生曰祥，心使气曰强。",
         "物壮则老，谓之不道，不道早已。"
       ],
-      "notes": "《老子》第五十五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-38866e5c11c4",
@@ -813,8 +923,10 @@ export default {
         "塞其兑，闭其门；挫其锐，解其纷；和其光，同其尘，是谓玄同。",
         "故不可得而亲，不可得而疏；不可得而利，不可得而害；不可得而贵，不可得而贱；故为天下贵。"
       ],
-      "notes": "《老子》第五十六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-c8d3513b8415",
@@ -826,8 +938,10 @@ export default {
         "以此：天下多忌讳，而民弥贫；民多利器，国家滋昏；人多伎巧，奇物滋起；法令滋彰，盗贼多有。",
         "故圣人云：“我无为，而民自化；我好静，而民自正；我无事，而民自富；我无欲，而民自朴。”"
       ],
-      "notes": "《老子》第五十七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-61c20ef47f98",
@@ -842,8 +956,10 @@ export default {
         "人之迷，其日固久。",
         "是以圣人方而不割，廉而不刿，直而不肆，光而不耀。"
       ],
-      "notes": "《老子》第五十八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-d02716f98ce5",
@@ -853,8 +969,10 @@ export default {
         "治人事天，莫若啬。",
         "夫唯啬，是谓早服；早服谓之重积德；重积德则无不克；无不克则莫知其极；莫知其极，可以有国；有国之母，可以长久；是谓深根固柢，长生久视之道。"
       ],
-      "notes": "《老子》第五十九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第五十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-d9e21dacc705",
@@ -867,8 +985,10 @@ export default {
         "非其神不伤人，圣人亦不伤人。",
         "夫两不相伤，故德交归焉。"
       ],
-      "notes": "《老子》第六十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-ef2be017a929",
@@ -882,8 +1002,10 @@ export default {
         "大邦不过欲兼畜人，小邦不过欲入事人。",
         "夫两者各得所欲，大者宜为下。"
       ],
-      "notes": "《老子》第六十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-a85f98f4661c",
@@ -899,8 +1021,10 @@ export default {
         "不曰：求以得，有罪以免邪？",
         "故为天下贵。"
       ],
-      "notes": "《老子》第六十二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-cbe230d1ebe0",
@@ -915,8 +1039,10 @@ export default {
         "夫轻诺必寡信，多易必多难。",
         "是以圣人犹难之，故终无难矣。"
       ],
-      "notes": "《老子》第六十三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-bf9326eb9ea5",
@@ -932,8 +1058,10 @@ export default {
         "慎终如始，则无败事。",
         "是以圣人欲不欲，不贵难得之货，学不学，复众人之所过，以辅万物之自然而不敢为。"
       ],
-      "notes": "《老子》第六十四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-5619c7a3fe12",
@@ -947,8 +1075,10 @@ export default {
         "常知稽式，是谓“玄德”。",
         "“玄德”深矣，远矣，与物反矣，然后乃至大顺。"
       ],
-      "notes": "《老子》第六十五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-a4e22b988b06",
@@ -961,8 +1091,10 @@ export default {
         "是以天下乐推而不厌。",
         "以其不争，故天下莫能与之争。"
       ],
-      "notes": "《老子》第六十六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-03f008cf82bf",
@@ -979,8 +1111,10 @@ export default {
         "夫慈以战则胜，以守则固。",
         "天将救之，以慈卫之。"
       ],
-      "notes": "《老子》第六十七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-2ab0e40a84bb",
@@ -990,8 +1124,10 @@ export default {
         "善为士者，不武；善战者，不怒；善胜敌者，不与；善用人者，为之下。",
         "是谓不争之德，是谓用人之力，是谓配天古之极。"
       ],
-      "notes": "《老子》第六十八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-53184c2637c6",
@@ -1004,8 +1140,10 @@ export default {
         "故抗兵相若，哀者胜矣。",
         "(扔无敌 帛书版作：乃无敌)"
       ],
-      "notes": "《老子》第六十九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第六十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-87f5b181ff2f",
@@ -1019,8 +1157,10 @@ export default {
         "知我者希，则我者贵。",
         "是以圣人被褐而怀玉。"
       ],
-      "notes": "《老子》第七十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-3dc2270369f6",
@@ -1031,8 +1171,10 @@ export default {
         "圣人不病，以其病病。",
         "夫唯病病，是以不病。"
       ],
-      "notes": "《老子》第七十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-d993d4de8569",
@@ -1045,8 +1187,10 @@ export default {
         "是以圣人自知不自见；自爱不自贵。",
         "故去彼取此。"
       ],
-      "notes": "《老子》第七十二章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-447eec1e2892",
@@ -1060,8 +1204,10 @@ export default {
         "天之道，不争而善胜，不言而善应，不召而自来，繟然而善谋。",
         "天网恢恢，疏而不失。"
       ],
-      "notes": "《老子》第七十三章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-071ce48f5f52",
@@ -1074,8 +1220,10 @@ export default {
         "夫代司杀者杀，是谓代大匠斲。",
         "夫代大匠斲者，希有不伤其手矣。"
       ],
-      "notes": "《老子》第七十四章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-f6a76296267e",
@@ -1087,8 +1235,10 @@ export default {
         "民之轻死，以其上求生之厚，是以轻死。",
         "夫唯无以生为者，是贤於贵生。"
       ],
-      "notes": "《老子》第七十五章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-20a9014644d4",
@@ -1101,8 +1251,10 @@ export default {
         "是以兵强则灭，木强则折。",
         "强大处下，柔弱处上。"
       ],
-      "notes": "《老子》第七十六章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-eb4aafb86155",
@@ -1116,8 +1268,10 @@ export default {
         "孰能有余以奉天下，唯有道者。",
         "是以圣人为而不恃，功成而不处，其不欲见贤邪。"
       ],
-      "notes": "《老子》第七十七章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-692bc624844a",
@@ -1129,8 +1283,10 @@ export default {
         "是以圣人云：「受国之垢，是谓社稷主；受国不祥，是为天下王。",
         "」正言若反。"
       ],
-      "notes": "《老子》第七十八章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-d0c7c7a10357",
@@ -1142,8 +1298,10 @@ export default {
         "故有德司契，无德司彻。",
         "天道无亲，常与善人。"
       ],
-      "notes": "《老子》第七十九章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第七十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-536bfa49604b",
@@ -1155,8 +1313,10 @@ export default {
         "使民复结绳而用之。",
         "甘其食，美其服，安其居，乐其俗，邻国相望，鸡犬之声相闻，民至老死不相往来。"
       ],
-      "notes": "《老子》第八十章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第八十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "db8fe8b5a11f-18313b3243d4",
@@ -1169,8 +1329,10 @@ export default {
         "圣人不积，既以为人，己愈有，既以与人，己愈多。",
         "天之道，利而不害；圣人之道，为而不争。"
       ],
-      "notes": "《老子》第八十一章。",
-      "appreciation": ""
+      "notes": [
+        "《老子》第八十一章。"
+      ],
+      "appreciation": []
     }
   ]
 }

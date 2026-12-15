@@ -89,8 +89,10 @@ export default {
         "汝陟帝位。”",
         "舜让于德，弗嗣。"
       ],
-      "notes": "《尚书》尧典第一。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》尧典第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-b27087b50f43",
@@ -184,8 +186,10 @@ export default {
         "帝厘下土，方设居方，别生分类。",
         "作《汩作》、《九共》九篇、《槀饫》。"
       ],
-      "notes": "《尚书》舜典第二。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》舜典第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-60d937f10e13",
@@ -269,8 +273,10 @@ export default {
         "”班师振旅。",
         "帝乃诞敷文德，舞干羽于两阶，七旬有苗格。"
       ],
-      "notes": "《尚书》大禹谟第三。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》大禹谟第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-add2cd811d02",
@@ -317,8 +323,10 @@ export default {
         "乃言厎可绩。",
         "”皋陶曰：“予未有知，思曰赞赞襄哉！”"
       ],
-      "notes": "《尚书》皋陶谟第四。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》皋陶谟第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-4a73bd73310f",
@@ -389,8 +397,10 @@ export default {
         "”又歌曰：“元首丛脞哉，股肱惰哉，万事堕哉！",
         "”帝拜曰：“俞，往钦哉！”"
       ],
-      "notes": "《尚书》益稷第五。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》益稷第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-cf0274bb1c43",
@@ -489,8 +499,10 @@ export default {
         "东渐于海，西被于流沙，朔南暨声教讫于四海。",
         "禹锡玄圭，告厥成功。"
       ],
-      "notes": "《尚书》禹贡第一。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》禹贡第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-5c1bc232c8eb",
@@ -504,8 +516,10 @@ export default {
         "左不攻于左，汝不恭命；右不攻于右，汝不恭命；御非其马之正，汝不恭命。",
         "用命，赏于祖；弗用命，戮于社，予则孥戮汝。”"
       ],
-      "notes": "《尚书》甘誓第二。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》甘誓第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-bcfc23295a5b",
@@ -534,8 +548,10 @@ export default {
         "郁陶乎予心，颜厚有忸怩。",
         "弗慎厥德，虽悔可追？”"
       ],
-      "notes": "《尚书》五子之歌第三。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》五子之歌第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-d92c9c8c7f7b",
@@ -556,8 +572,10 @@ export default {
         "威克厥爱，允济；爱克厥威，允罔功。",
         "其尔众士懋戒哉！”"
       ],
-      "notes": "《尚书》胤征第四。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》胤征第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-f37061d76825",
@@ -578,8 +596,10 @@ export default {
         "尔无不信，朕不食言。",
         "尔不从誓言，予则孥戮汝，罔有攸赦。”"
       ],
-      "notes": "《尚书》汤誓第一。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》汤誓第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-d4e1bafb3ad7",
@@ -614,8 +634,10 @@ export default {
         "殖有礼，覆昏暴。",
         "钦崇天道，永保天命。”"
       ],
-      "notes": "《尚书》仲虺之诰第二。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》仲虺之诰第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-5d8864e78fd7",
@@ -642,8 +664,10 @@ export default {
         "呜呼！",
         "尚克时忱，乃亦有终。”"
       ],
-      "notes": "《尚书》汤诰第三。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》汤诰第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-4bac2ce87b19",
@@ -674,8 +698,10 @@ export default {
         "惟上帝不常，作善降之百祥，作不善降之百殃。",
         "尔惟德罔小，万邦惟庆；尔惟不德罔大，坠厥宗。”"
       ],
-      "notes": "《尚书》伊训第四。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》伊训第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-d1229836da87",
@@ -702,8 +728,10 @@ export default {
         "予弗狎于弗顺，营于桐宫，密迩先王其训，无俾世迷。",
         "王徂桐宫居忧，克终允德。”"
       ],
-      "notes": "《尚书》太甲上第五。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》太甲上第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-d9dc2a26bb7c",
@@ -724,8 +752,10 @@ export default {
         "视远惟明；听德惟聪。",
         "朕承王之休无斁。”"
       ],
-      "notes": "《尚书》太甲中第六。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》太甲中第六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-573d9f83674a",
@@ -752,8 +782,10 @@ export default {
         "一人元良，万邦以贞。",
         "君罔以辩言乱旧政，臣罔以宠利居成功，邦其永孚于休。”"
       ],
-      "notes": "《尚书》太甲下第七。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》太甲下第七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-1bfc380b287e",
@@ -788,8 +820,10 @@ export default {
         "后非民罔使；民非后罔事。",
         "无自广以狭人，匹夫匹妇，不获自尽，民主罔与成厥功。”"
       ],
-      "notes": "《尚书》咸有一德第八。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》咸有一德第八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-06444f83b1c6",
@@ -837,8 +871,10 @@ export default {
         "凡尔众， 其惟致告：自今至于后日，各恭尔事，齐乃位，度乃口。",
         "罚及尔身，弗可悔。”"
       ],
-      "notes": "《尚书》盘庚上第九。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》盘庚上第九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-2b5090b73a70",
@@ -883,8 +919,10 @@ export default {
         "生生！",
         "今予将试以汝迁，永建乃家。”"
       ],
-      "notes": "《尚书》盘庚中第十。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》盘庚中第十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-e39bbe01314f",
@@ -911,8 +949,10 @@ export default {
         "无总于货宝，生生自庸。",
         "式敷民德，永肩一心。”"
       ],
-      "notes": "《尚书》盘庚下第十一。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》盘庚下第十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-13655d6d3872",
@@ -940,8 +980,10 @@ export default {
         "说复于王曰：“惟木从绳则正，后从谏则圣。",
         "后克圣，臣不命其承，畴敢不祗若王之休命？”"
       ],
-      "notes": "《尚书》说命上第十二。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》说命上第十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-c4179b9dd97a",
@@ -969,8 +1011,10 @@ export default {
         "”说拜稽首曰：“非知之艰，行之惟艰。",
         "王忱不艰，允协于先王成德，惟说不言有厥咎。”"
       ],
-      "notes": "《尚书》说命中第十三。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》说命中第十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-8d604440f2b0",
@@ -1001,8 +1045,10 @@ export default {
         "其尔克绍乃辟于先王，永绥民。”",
         "说拜稽首曰：“敢对扬天子之休命。”"
       ],
-      "notes": "《尚书》说命下第十四。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》说命下第十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-2b59c2e648bc",
@@ -1020,8 +1066,10 @@ export default {
         "’呜呼！",
         "王司敬民，罔非天胤，典祀无丰于昵。”"
       ],
-      "notes": "《尚书》高宗肜日第十五。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》高宗肜日第十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-b895cbb64591",
@@ -1045,8 +1093,10 @@ export default {
         "乃罪多，参在上，乃能责命于天？",
         "殷之即丧，指乃功，不无戮于尔邦！”"
       ],
-      "notes": "《尚书》西伯戡黎第十六。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》西伯戡黎第十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-3cfd9cd26980",
@@ -1075,8 +1125,10 @@ export default {
         "王子弗出，我乃颠隮。",
         "自靖，人自献于先王，我不顾行遁。”"
       ],
-      "notes": "《尚书》微子第十七。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》微子第十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-a2524b57b0ee",
@@ -1159,8 +1211,10 @@ export default {
         "惟我有周诞受多方。",
         "予克受，非予武，惟朕文考无罪；受克予，非朕文考有罪，惟予小子无良。”"
       ],
-      "notes": "《尚书》泰誓第一。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》泰誓第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-fde499b1e04e",
@@ -1185,8 +1239,10 @@ export default {
         "弗迓克奔，以役西土，勖哉夫子！",
         "尔所弗勖，其于尔躬有戮！”"
       ],
-      "notes": "《尚书》牧誓第二。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》牧誓第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-0378b0f90dab",
@@ -1229,8 +1285,10 @@ export default {
         "惇信明义，崇德报功。",
         "垂拱而天下治。"
       ],
-      "notes": "《尚书》武成第三。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》武成第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-dc0d3fb78df0",
@@ -1305,8 +1363,10 @@ export default {
         "九、五福：一曰寿，二曰富，三曰康宁，四曰攸好德，五曰考终命。",
         "六极：一曰凶、短、折，二曰疾，三曰忧，四曰贫，五曰恶，六曰弱。"
       ],
-      "notes": "《尚书》洪范第四。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》洪范第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-ec7a11025b25",
@@ -1333,8 +1393,10 @@ export default {
         "为山九仞，功亏一篑。",
         "允迪兹，生民保厥居，惟乃世王。”"
       ],
-      "notes": "《尚书》旅獒第五。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》旅獒第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-0a14ba545c6b",
@@ -1382,8 +1444,10 @@ export default {
         "二公命邦人凡大木所偃，尽起而筑之。",
         "岁则大熟。"
       ],
-      "notes": "《尚书》金縢第五。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》金縢第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-3a5d02574061",
@@ -1440,8 +1504,10 @@ export default {
         "肆朕诞以尔东征。",
         "天命不僭，卜陈惟若兹。”"
       ],
-      "notes": "《尚书》大诰第七。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》大诰第七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-8ce4a8f465a9",
@@ -1465,8 +1531,10 @@ export default {
         "呜呼！",
         "往哉惟休，无替朕命。”"
       ],
-      "notes": "《尚书》微子之命第八。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》微子之命第八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-20c164b1d649",
@@ -1541,8 +1609,10 @@ export default {
         "王若曰：“往哉！",
         "封，勿替敬，典听朕告，汝乃以殷民世享。”"
       ],
-      "notes": "《尚书》康诰第九。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》康诰第九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-db4dfe443f00",
@@ -1588,8 +1658,10 @@ export default {
         "有斯明享，乃不用我教辞，惟我一人弗恤弗蠲，乃事时同于杀。”",
         "王曰：“封，汝典听朕毖，勿辩乃司民湎于酒。”"
       ],
-      "notes": "《尚书》酒诰第十。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》酒诰第十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-e6f344496979",
@@ -1614,8 +1686,10 @@ export default {
         "已！",
         "若兹监，惟曰欲至于万年，惟王子子孙孙永保民。”"
       ],
-      "notes": "《尚书》梓材第十一。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》梓材第十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-3336a47b93b2",
@@ -1677,8 +1751,10 @@ export default {
         "王末有成命，王亦显。",
         "我非敢勤，惟恭奉币，用供王能祈天永命。”"
       ],
-      "notes": "《尚书》召诰第十二。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》召诰第十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-0217c293d0cc",
@@ -1743,8 +1819,10 @@ export default {
         "王命周公后，作册逸诰，在十有二月。",
         "惟周公诞保文武受命，惟七年。"
       ],
-      "notes": "《尚书》洛诰第十三。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》洛诰第十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-96a61f00c028",
@@ -1785,8 +1863,10 @@ export default {
         "尔小子乃兴，从尔迁。”",
         "王曰：“又曰时予，乃或言尔攸居。”"
       ],
-      "notes": "《尚书》多士第十四。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》多士第十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-e96c7339880b",
@@ -1845,8 +1925,10 @@ export default {
         "嗣王！",
         "其监于兹。”"
       ],
-      "notes": "《尚书》无逸第十五。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》无逸第十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-c5a07d6b0e08",
@@ -1912,8 +1994,10 @@ export default {
         "惟乃知民德亦罔不能厥初，惟其终。",
         "祗若兹，往敬用治！”"
       ],
-      "notes": "《尚书》君奭第十六。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》君奭第十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-a689cb293af8",
@@ -1941,8 +2025,10 @@ export default {
         "小子胡，汝往哉！",
         "无荒弃朕命！”"
       ],
-      "notes": "《尚书》蔡仲之命第十七。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》蔡仲之命第十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-6d2107c15601",
@@ -1999,8 +2085,10 @@ export default {
         "王曰：“我不惟多诰，我惟祗告尔命。",
         "”又曰：“时惟尔初，不克敬于和，则无我怨。”"
       ],
-      "notes": "《尚书》多方第十八。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》多方第十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-77d5d0e32b62",
@@ -2054,8 +2142,10 @@ export default {
         "司寇苏公式敬尔由狱，以长我王国。",
         "兹式有慎，以列用中罚。”"
       ],
-      "notes": "《尚书》立政第十九。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》立政第十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-e5662d6ef228",
@@ -2108,8 +2198,10 @@ export default {
         "三事暨大夫，敬尔有官，乱尔有政，以佑乃辟。",
         "永康兆民，万邦惟无斁。"
       ],
-      "notes": "《尚书》周官第二十。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》周官第二十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-dfa20d95e22d",
@@ -2144,8 +2236,10 @@ export default {
         "尔克敬典在德，时乃罔不变。",
         "允升于大猷，惟予一人膺受多福，其尔之休，终有辞于永世。”"
       ],
-      "notes": "《尚书》君陈第二十一。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》君陈第二十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-bc8cebf838c7",
@@ -2204,8 +2298,10 @@ export default {
         "太保降，收。",
         "诸侯出庙门俟。"
       ],
-      "notes": "《尚书》顾命第二十二。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》顾命第二十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-96653a762f79",
@@ -2232,8 +2328,10 @@ export default {
         "群公既皆听命，相楫，趋出。",
         "王释冕，反丧服。"
       ],
-      "notes": "《尚书》康王之诰第二十三。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》康王之诰第二十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-45c3e6a97efe",
@@ -2277,8 +2375,10 @@ export default {
         "罔曰弗克，惟既厥心；罔曰民寡，惟慎厥事。",
         "钦若先王成烈，以休于前政。”"
       ],
-      "notes": "《尚书》毕命第二十四。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》毕命第二十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-5d20aacdf0fa",
@@ -2304,8 +2404,10 @@ export default {
         "王若曰：“君牙，乃惟由先正旧典时式，民之治乱在兹。",
         "率乃祖考之攸行，昭乃辟之有乂。”"
       ],
-      "notes": "《尚书》君牙第二十五。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》君牙第二十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-08b991a8a220",
@@ -2326,8 +2428,10 @@ export default {
         "钦哉！",
         "永弼乃后于彝宪。”"
       ],
-      "notes": "《尚书》冏命第二十六。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》冏命第二十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-3609849037cc",
@@ -2418,8 +2522,10 @@ export default {
         "哲人惟刑，无疆之辞，属于五极，咸中有庆。",
         "受王嘉师，监于兹祥刑。”"
       ],
-      "notes": "《尚书》吕刑第二十七。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》吕刑第二十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-0d6e6ec92fb8",
@@ -2447,8 +2553,10 @@ export default {
         "柔远能迩，惠康小民，无荒宁。",
         "简恤尔都，用成尔显德。”"
       ],
-      "notes": "《尚书》文侯之命第二十八。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》文侯之命第二十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-0edbed6c3ebf",
@@ -2473,8 +2581,10 @@ export default {
         "甲戌，我惟筑，无敢不供；汝则有无馀刑，非杀。",
         "鲁人三郊三遂，峙乃刍茭，无敢不多；汝则有大刑！”"
       ],
-      "notes": "《尚书》费誓第二十九。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》费誓第二十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e4ecba4b9fc4-851bf442edde",
@@ -2498,8 +2608,10 @@ export default {
         "人之有技，冒疾以恶之；人之彦圣而违之，俾不达是不能容，以不能保我子孙黎民，亦曰殆哉！",
         "邦之杌陧，曰由一人；邦之荣怀，亦尚一人之庆。”"
       ],
-      "notes": "《尚书》秦誓第三十。",
-      "appreciation": ""
+      "notes": [
+        "《尚书》秦誓第三十。"
+      ],
+      "appreciation": []
     }
   ]
 }

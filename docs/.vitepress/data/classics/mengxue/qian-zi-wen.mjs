@@ -145,8 +145,10 @@ export default {
         "孤陋寡闻，愚蒙等诮。",
         "谓语助者，焉哉乎也。"
       ],
-      "notes": "《千字文》全文。",
-      "appreciation": ""
+      "notes": [
+        "《千字文》全文。"
+      ],
+      "appreciation": []
     }
   ]
 }

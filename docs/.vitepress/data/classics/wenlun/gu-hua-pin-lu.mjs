@@ -29,8 +29,10 @@ export default {
         "然迹有巧拙，艺无古今，谨依远近，随其品第，裁成序引。",
         "故此所述不广其源，但传出自神仙，莫之闻见也。"
       ],
-      "notes": "《古画品录》序文。",
-      "appreciation": ""
+      "notes": [
+        "《古画品录》序文。"
+      ],
+      "appreciation": []
     },
     {
       "id": "0bf21274b7af-3c72f0b6f7d2",
@@ -59,8 +61,10 @@ export default {
         "若拘以物体，则未见精粹。",
         "若取之外，方厌高腴，可谓微妙也。"
       ],
-      "notes": "《古画品录》第一品。",
-      "appreciation": ""
+      "notes": [
+        "《古画品录》第一品。"
+      ],
+      "appreciation": []
     },
     {
       "id": "0bf21274b7af-bd1d521b8faf",
@@ -86,8 +90,10 @@ export default {
         "但志守师法，更无新意。",
         "然和璧微玷，岂贬十城之价也。"
       ],
-      "notes": "《古画品录》第二品。",
-      "appreciation": ""
+      "notes": [
+        "《古画品录》第二品。"
+      ],
+      "appreciation": []
     },
     {
       "id": "0bf21274b7af-7fffff3b8ca6",
@@ -135,8 +141,10 @@ export default {
         "桂枝一芳，足征本性。",
         "流液之素，难效其功。"
       ],
-      "notes": "《古画品录》第三品。",
-      "appreciation": ""
+      "notes": [
+        "《古画品录》第三品。"
+      ],
+      "appreciation": []
     },
     {
       "id": "0bf21274b7af-670811390d40",
@@ -156,8 +164,10 @@ export default {
         "然王得其细，史传以似真。",
         "细而论之，景玄为劣。"
       ],
-      "notes": "《古画品录》第四品。",
-      "appreciation": ""
+      "notes": [
+        "《古画品录》第四品。"
+      ],
+      "appreciation": []
     },
     {
       "id": "0bf21274b7af-518ca522c3bc",
@@ -178,8 +188,10 @@ export default {
         "至于雀鼠笔迹，历落往往出群。",
         "时人为之语，号曰移画，然述而不作，非画所先。"
       ],
-      "notes": "《古画品录》第五品。",
-      "appreciation": ""
+      "notes": [
+        "《古画品录》第五品。"
+      ],
+      "appreciation": []
     },
     {
       "id": "0bf21274b7af-b9687849dc21",
@@ -192,8 +204,10 @@ export default {
         "虽擅名蝉雀，而笔迹轻羸。",
         "非不精谨，乏于生气。"
       ],
-      "notes": "《古画品录》第六品。",
-      "appreciation": ""
+      "notes": [
+        "《古画品录》第六品。"
+      ],
+      "appreciation": []
     }
   ]
 }

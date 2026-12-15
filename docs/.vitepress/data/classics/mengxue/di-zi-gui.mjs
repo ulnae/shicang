@@ -24,8 +24,10 @@ export default {
         "泛爱众，而亲仁。",
         "有余力，则学文。"
       ],
-      "notes": "《弟子规》总叙第一。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》总叙第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "646551f2777c-67f74fdb879d",
@@ -61,8 +63,10 @@ export default {
         "丧尽礼，祭尽诚。",
         "事死者，如事生。"
       ],
-      "notes": "《弟子规》入则孝第二。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》入则孝第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "646551f2777c-31f87a259c1c",
@@ -92,8 +96,10 @@ export default {
         "事诸父，如事父。",
         "事诸兄，如事兄。"
       ],
-      "notes": "《弟子规》出则悌第三。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》出则悌第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "646551f2777c-248b4f242847",
@@ -135,8 +141,10 @@ export default {
         "借人物，及时还。",
         "人借物，有勿悭。"
       ],
-      "notes": "《弟子规》谨第四。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》谨第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "646551f2777c-3e1f43a4eac4",
@@ -174,8 +182,10 @@ export default {
         "过能改，归于无。",
         "倘掩饰，增一辜。"
       ],
-      "notes": "《弟子规》信第五。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》信第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "646551f2777c-10fc80b991d8",
@@ -213,8 +223,10 @@ export default {
         "势服人，心不然。",
         "理服人，方无言。"
       ],
-      "notes": "《弟子规》泛爱众第六。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》泛爱众第六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "646551f2777c-b0a10a527213",
@@ -226,8 +238,10 @@ export default {
         "能亲仁，无限好，德日进，过日少。",
         "不亲仁，无限害，小人进，百事坏。"
       ],
-      "notes": "《弟子规》亲仁第七。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》亲仁第七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "646551f2777c-f453cb1a9c2d",
@@ -259,8 +273,10 @@ export default {
         "勿自暴，勿自弃。",
         "圣与贤，可驯致。"
       ],
-      "notes": "《弟子规》余力学文第八。",
-      "appreciation": ""
+      "notes": [
+        "《弟子规》余力学文第八。"
+      ],
+      "appreciation": []
     }
   ]
 }

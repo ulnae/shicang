@@ -10,7 +10,10 @@
  *
  * 字段约定：
  *   order   同一文件夹内的展示顺序，缺省排在最后
- *   works:  { id, title, genre, text[], notes, appreciation, layout? }
+ *   works:  { id, title, genre, text[], notes[], appreciation[], layout? }
+ *           text[]:         原文，一个元素一行（诗词）或一段（散文，见 layout）
+ *           notes[]:        注释条目，每条一项（渲染为无序列表）
+ *           appreciation[]: 赏析段落，每段一项（渲染为独立段落）
  *           layout: 'prose' → text 一个元素一段（散文）
  *           缺省            → text 一个元素一行（诗词）
  *

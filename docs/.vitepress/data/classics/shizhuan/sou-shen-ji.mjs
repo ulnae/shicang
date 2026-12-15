@@ -363,8 +363,10 @@ export default {
         "但不日日往来，每于三月三日，五月五日，七月七日，九月九日旦，十五日辄下，往来经宿而去。",
         "张茂先为之作《神女赋》。"
       ],
-      "notes": "《搜神记》卷一。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-ae5035796fb5",
@@ -508,8 +510,10 @@ export default {
         "”时比日行心腹病，无有不死者，弘乃教人杀乌鸡以薄之，十不失八九。",
         "今治中恶辄用乌鸡薄之者，弘之由也。"
       ],
-      "notes": "《搜神记》卷二。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-1e97ddcfb844",
@@ -785,8 +789,10 @@ export default {
         "佗闻其呻吟声，驻车往视语之曰：“向来道边，有卖饼家蒜虀大酢，从取三升饮之，病自当去。",
         "”即如佗言，立吐蛇一枚。"
       ],
-      "notes": "《搜神记》卷三。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-881f375acf1e",
@@ -1024,8 +1030,10 @@ export default {
         "夜闻荆山有数千人噉声，乡民往视之，则棺已成冢。",
         "遂改为君山，因立祠祀之。"
       ],
-      "notes": "《搜神记》卷四。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-8fe9e66e9585",
@@ -1204,8 +1212,10 @@ export default {
         "’亭长起视亭中，因有新井。",
         "入地百尺。”"
       ],
-      "notes": "《搜神记》卷五。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-1bf6780eb5b1",
@@ -1536,8 +1546,10 @@ export default {
         "孙休后，衣服之制，上长，下短，又积领五六，而裳居一二。",
         "盖上饶奢，下俭逼，上有余，下不足之象也。"
       ],
-      "notes": "《搜神记》卷六。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-85f1510e1fa0",
@@ -1766,8 +1778,10 @@ export default {
         "京房易传曰：“蛇见于邑，不出三年，有大兵，国有大忧。",
         "”寻有王敦之逆。"
       ],
-      "notes": "《搜神记》卷七。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-5480cc5a9abb",
@@ -1861,8 +1875,10 @@ export default {
         "”洋信之，遂不去。",
         "既而皆如其梦。"
       ],
-      "notes": "《搜神记》卷八。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-a9dbadf8ba72",
@@ -1982,8 +1998,10 @@ export default {
         "其火愈猛，其虫愈壮。",
         "宠遂北征，军败于坛邱，为徐龛所杀。"
       ],
-      "notes": "《搜神记》卷九。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-daad0fea2a1d",
@@ -2067,8 +2085,10 @@ export default {
         "”遂不复见。",
         "泰觉，叔病乃差。"
       ],
-      "notes": "《搜神记》卷十。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-d9ae4b20a4a7",
@@ -2368,8 +2388,10 @@ export default {
         "于是乃前。",
         "式遂留止冢次，为修坟树，然后乃去。"
       ],
-      "notes": "《搜神记》卷十一。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-9ed10060d0c6",
@@ -2530,8 +2552,10 @@ export default {
         "及家人归，妇具白其事，举家惊惋。",
         "未几，其家疾疫，死亡略尽。"
       ],
-      "notes": "《搜神记》卷十二。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-9040cac953bc",
@@ -2625,8 +2649,10 @@ export default {
         "”取以为笛，发声辽亮。",
         "一云：“邕告吴人曰：‘吾昔尝经会稽高迁亭，见屋东间第十六竹椽可为笛，取用，果有异声。’”"
       ],
-      "notes": "《搜神记》卷十三。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-42321133b378",
@@ -2819,8 +2845,10 @@ export default {
         "闻陈留界复有怪如此。",
         "时人咸以为此翁。"
       ],
-      "notes": "《搜神记》卷十四。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-2fe52679a962",
@@ -3013,8 +3041,10 @@ export default {
         "”乃以杖叩王左足。",
         "王觉，肿痛，即生疮，至死不差。"
       ],
-      "notes": "《搜神记》卷十五。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-aaa8fcd68091",
@@ -3372,8 +3402,10 @@ export default {
         "妇人即出，以新绵拭血，竟路。",
         "明日，使人寻迹之，至一大冢，木中有好妇人，形体如生人，着白练衫，丹绣裲裆，伤左髀，以裲裆中绵拭血。"
       ],
-      "notes": "《搜神记》卷十六。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-e3b59cdbebf6",
@@ -3563,8 +3595,10 @@ export default {
         "取手巾缚鼻口，亦被入。",
         "积年无他病，唯患头重。"
       ],
-      "notes": "《搜神记》卷十七。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-16ec8a23b82a",
@@ -3936,8 +3970,10 @@ export default {
         "称府君者，是一老狶也；部郡者，是一老狸也。",
         "自是遂绝。"
       ],
-      "notes": "《搜神记》卷十八。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-8b6fd9779014",
@@ -4064,8 +4100,10 @@ export default {
         "至年十五，有置凿于梁上者，其末出，奴以为木也，自下钩之，凿从梁落，陷脑而死，后仲举为豫章太守，故遣吏往饷之申家，幷问奴所在；其家以此具告。",
         "仲举闻之，叹曰：“此谓命也。”"
       ],
-      "notes": "《搜神记》卷十九。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "f18dc4b6b06d-bbdcac2c451c",
@@ -4195,8 +4233,10 @@ export default {
         "自言：“村妇也，常与姊姒辈分养蚕，己独频年损耗，因窃其姒一囊茧焚之，顷之，背患此疮，渐成此瘤。",
         "以衣覆之，即气闭闷；常露之，乃可，而重如负囊。”"
       ],
-      "notes": "《搜神记》卷二十。",
-      "appreciation": ""
+      "notes": [
+        "《搜神记》卷二十。"
+      ],
+      "appreciation": []
     }
   ]
 }

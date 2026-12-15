@@ -238,8 +238,10 @@ export default {
         "以笼盛诞，辘轳长絙引上，使就榜题。",
         "去地二十五丈，诞危惧，戒子孙，绝此楷法。"
       ],
-      "notes": "《书断》卷一。",
-      "appreciation": ""
+      "notes": [
+        "《书断》卷一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "ce4d6cf8996f-dfbd72f55347",
@@ -459,8 +461,10 @@ export default {
         "虚张夸耀，无乃小人儒乎。",
         "”智果隶行草入能。"
       ],
-      "notes": "《书断》卷二。",
-      "appreciation": ""
+      "notes": [
+        "《书断》卷二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "ce4d6cf8996f-efe34825bf02",
@@ -656,8 +660,10 @@ export default {
         "自言圣三昧，弃笔堆积，埋山下，号笔冢。",
         "（出《国史补》）"
       ],
-      "notes": "《书断》卷三。",
-      "appreciation": ""
+      "notes": [
+        "《书断》卷三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "ce4d6cf8996f-a287e1a9683b",
@@ -799,8 +805,10 @@ export default {
         "因剪己发为笔，甚善，更使为之。",
         "工者辞焉，语其由，因实对，遂下令使一户输人须，或不能致，辄责其直。"
       ],
-      "notes": "《书断》卷四。",
-      "appreciation": ""
+      "notes": [
+        "《书断》卷四。"
+      ],
+      "appreciation": []
     }
   ]
 }

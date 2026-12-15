@@ -448,8 +448,10 @@ export default {
         "奉劝君子，各宜守己。",
         "只此呈示，万无一失。"
       ],
-      "notes": "《增广贤文》上集。",
-      "appreciation": ""
+      "notes": [
+        "《增广贤文》上集。"
+      ],
+      "appreciation": []
     },
     {
       "id": "0f26fe2bda53-327c958ec0cc",
@@ -774,8 +776,10 @@ export default {
         "此书传后世，句句必精读，其中礼和义，奉劝告世人。",
         "勤奋读，苦发奋，走遍天涯如游刃。"
       ],
-      "notes": "《增广贤文》下集。",
-      "appreciation": ""
+      "notes": [
+        "《增广贤文》下集。"
+      ],
+      "appreciation": []
     }
   ]
 }

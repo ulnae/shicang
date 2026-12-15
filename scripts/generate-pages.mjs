@@ -61,41 +61,49 @@ function createWriter(total) {
 /** 转义正文中的方括号，避免被解析为 Markdown 链接。 */
 const esc = (s = '') => String(s).replace(/\[/g, '\\[').replace(/\]/g, '\\]')
 
-/** 多行文本 → 硬换行行（行尾两空格）。用于注释：一条一行，紧凑排列。 */
-function hardBreakLines(text) {
-  if (text == null || !String(text).trim()) return ''
-  return String(text)
-    .split('\n')
-    .map((s) => s.trim())
-    .filter(Boolean)
-    .map((line) => esc(line) + '  ')
+/** 把数组字段（注释 / 赏析）规整为去空行的字符串数组；兼容遗留的换行字符串。 */
+function toLines(value) {
+  if (Array.isArray(value)) return value.map((s) => String(s ?? '').trim()).filter(Boolean)
+  if (typeof value === 'string') {
+    return value
+      .split('\n')
+      .map((s) => s.trim())
+      .filter(Boolean)
+  }
+  return []
+}
+
+/** 注释数组 → Markdown 无序列表，每条一项。 */
+function renderNotes(notes) {
+  return toLines(notes)
+    .map((item) => `- ${esc(item)}`)
     .join('\n')
-    .trimEnd()
 }
 
-/** 多行文本 → 多个 Markdown 段落（段间空行）。用于赏析：每段独立 <p>，阅读更透气。 */
-function paragraphs(text) {
-  if (text == null || !String(text).trim()) return ''
-  return String(text)
-    .split('\n')
-    .map((s) => s.trim())
-    .filter(Boolean)
-    .map((line) => esc(line))
-    .join('\n\n')
+/** 赏析数组 → 多个 Markdown 段落（段间空行），每段独立 <p>，阅读更透气。 */
+function renderParagraphs(list) {
+  return toLines(list).map((para) => esc(para)).join('\n\n')
 }
 
-/** 作品原文 → 引用块。两种版式由作品上的 layout 字段决定：
- *  - prose：一个元素 = 一个段落，元素之间插入独立 '>' 形成空行；
- *  - 诗词（缺省）：一个元素 = 一行，行尾两空格硬换行；空字符串元素保留为独立 '>' 作分阕。 */
+/** 作品原文 → 正文段落。两种版式由作品上的 layout 字段决定：
+ *  - prose：一个元素 = 一段，段间空行；
+ *  - 诗词（缺省）：一个元素 = 一行，行内两空格硬换行；空字符串元素作分阕，阕间空行分段。 */
 function renderText(work) {
-  if (work.layout === 'prose') return work.text.map((para) => `> ${esc(para)}`).join('\n>\n')
-  return work.text
-    .map((line, i, arr) => {
-      if (!line) return '>'
-      const nextIsLine = Boolean(arr[i + 1])
-      return `> ${esc(line)}${nextIsLine ? '  ' : ''}`
-    })
-    .join('\n')
+  const lines = Array.isArray(work.text) ? work.text.map((s) => String(s ?? '').trim()) : []
+  if (work.layout === 'prose') return lines.filter(Boolean).map(esc).join('\n\n')
+
+  const stanzas = []
+  let current = []
+  for (const line of lines) {
+    if (!line) {
+      if (current.length) stanzas.push(current)
+      current = []
+      continue
+    }
+    current.push(esc(line))
+  }
+  if (current.length) stanzas.push(current)
+  return stanzas.map((stanza) => stanza.join('  \n')).join('\n\n')
 }
 
 const section = (title, body, level = 2) => (body ? `${'#'.repeat(level)} ${title}\n\n${body}` : '')
@@ -199,8 +207,8 @@ ${p.bio.map((para) => esc(para)).join('\n\n')}
 function workPage(d, p, w) {
   const body = [
     section('原文', renderText(w)),
-    section('注释', hardBreakLines(w.notes), 3),
-    section('赏析', paragraphs(w.appreciation), 3)
+    section('注释', renderNotes(w.notes), 3),
+    section('赏析', renderParagraphs(w.appreciation), 3)
   ]
     .filter(Boolean)
     .join('\n\n')

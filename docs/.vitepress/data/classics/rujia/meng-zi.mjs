@@ -34,8 +34,10 @@ export default {
         "未有仁而遗其亲者也，未有义而后其君者也。",
         "王亦曰仁义而已矣，何必曰利？”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d51faa125a04",
@@ -54,8 +56,10 @@ export default {
         "《汤誓》曰：‘时日曷丧，予及女偕亡。",
         "’民欲与之偕亡，虽有台池鸟兽，岂能独乐哉？”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fd59a52d5521",
@@ -86,8 +90,10 @@ export default {
         "’是何异于刺人而杀之，曰：‘非我也，兵也。",
         "’王无罪岁，斯天下之民至焉。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fec663fe8e1a",
@@ -105,8 +111,10 @@ export default {
         "’为其象人而用之也。",
         "如之何其使斯民饥而死也？”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-13157664bbee",
@@ -124,8 +132,10 @@ export default {
         "故曰：‘仁者无敌。",
         "’王请勿疑！”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-84b38da3d499",
@@ -147,8 +157,10 @@ export default {
         "今夫天下之人牧，未有不嗜杀人者也，如有不嗜杀人者，则天下之民皆引领而望之矣。",
         "诚如是也，民归之，由水之就下，沛然谁能御之？’”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2bdecc14c70f",
@@ -260,8 +272,10 @@ export default {
         "谨庠序之教，申之以孝悌之义，颁白者不负戴于道路矣。",
         "老者衣帛食肉，黎民不饥不寒，然而不王者，未之有也。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0cdb154c0092",
@@ -292,8 +306,10 @@ export default {
         "’此无他，与民同乐也。",
         "今王与百姓同乐，则王矣。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-270cef3a7b55",
@@ -312,8 +328,10 @@ export default {
         "则是方四十里，为阱于国中。",
         "民以为大，不亦宜乎？”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f2561f070216",
@@ -342,8 +360,10 @@ export default {
         "而武王亦一怒而安天下之民。",
         "今王亦一怒而安天下之民，民惟恐王之不好勇也。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-ea13f97c9021",
@@ -380,8 +400,10 @@ export default {
         "其诗曰：‘畜君何尤？",
         "’畜君者，好君也。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-045224c4aa63",
@@ -417,8 +439,10 @@ export default {
         "’当是时也，内无怨女，外无旷夫。",
         "王如好色，与百姓同之，于王何有？”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-09e483b095c5",
@@ -433,8 +457,10 @@ export default {
         "曰：“四境之内不治，则如之何？",
         "”王顾左右而言他。"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8bc601f47202",
@@ -451,8 +477,10 @@ export default {
         "故曰，国人杀之也。",
         "如此，然后可以为民父母。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a75b9668e043",
@@ -465,8 +493,10 @@ export default {
         "曰：“贼仁者谓之贼，贼义者谓之残，残贼之人谓之一夫。",
         "闻诛一夫纣矣，未闻弑君也。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-62599b31fc72",
@@ -482,8 +512,10 @@ export default {
         "今有璞玉于此，虽万镒，必使玉人雕琢之。",
         "至于治国家，则曰‘姑舍女所学而从我’，则何以异于教玉人雕琢玉哉？”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-1114ac0ed3af",
@@ -504,8 +536,10 @@ export default {
         "避水火也。",
         "如水益深，如火益热，亦运而已矣。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-bc543331558d",
@@ -532,8 +566,10 @@ export default {
         "今又倍地而不行仁政，是动天下之兵也。",
         "王速出令，反其旄倪，止其重器，谋于燕众，置君而后去之，则犹可及止也。”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fe174cd6b82b",
@@ -550,8 +586,10 @@ export default {
         "君无尤焉。",
         "君行仁政，斯民亲其上、死其长矣。”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-4448b66e7259",
@@ -564,8 +602,10 @@ export default {
         "”孟子对曰：“是谋非吾所能及也。",
         "无已，则有一焉：凿斯池也，筑斯城也，与民守之，效死而民弗去，则是可为也。”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0dd2b99d9826",
@@ -582,8 +622,10 @@ export default {
         "君如彼何哉？",
         "强为善而已矣。”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-9e5b9f595346",
@@ -606,8 +648,10 @@ export default {
         "效死勿去。",
         "’君请择于斯二者。”"
       ],
-      "notes": "《孟子》第十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b75012422ddc",
@@ -639,8 +683,10 @@ export default {
         "吾之不遇鲁侯，天也。",
         "臧氏之子焉能使予不遇哉？”"
       ],
-      "notes": "《孟子》第十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-1d9e6da78c90",
@@ -678,8 +724,10 @@ export default {
         "’当今之时，万乘之国行仁政，民之悦之，犹解倒悬也。",
         "故事半古之人，功必倍之，惟此时为然。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b532fa8a8929",
@@ -776,8 +824,10 @@ export default {
         "圣人之于民，亦类也。",
         "出于其类，拔乎其萃，自生民以来，未有盛于孔子也。’”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0520fcdc292b",
@@ -790,8 +840,10 @@ export default {
         "诗云：‘自西自东，自南自北，无思不服。",
         "’此之谓也。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3bd24c7e3f0a",
@@ -813,8 +865,10 @@ export default {
         "’太甲曰：‘天作孽，犹可违；自作孽，不可活。",
         "’此之谓也。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5b98944a39ec",
@@ -832,8 +886,10 @@ export default {
         "无敌于天下者，天吏也。",
         "然而不王者，未之有也。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f57513aba7bc",
@@ -852,8 +908,10 @@ export default {
         "凡有四端于我者，知皆扩而充之矣，若火之始然，泉之始达。",
         "苟能充之，足以保四海；苟不充之，不足以事父母。”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2c8c093a820b",
@@ -873,8 +931,10 @@ export default {
         "仁者如射，射者正己而后发。",
         "发而不中，不怨胜己者，反求诸己而已矣。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f51a8aa26016",
@@ -889,8 +949,10 @@ export default {
         "取诸人以为善，是与人为善者也。",
         "故君子莫大乎与人为善。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-98b40944725f",
@@ -912,8 +974,10 @@ export default {
         "孟子曰：“伯夷隘，柳下惠不恭。",
         "隘与不恭，君子不由也。”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-9f6aa4f15c9b",
@@ -929,8 +993,10 @@ export default {
         "寡助之至，亲戚畔之；多助之至，天下顺之。",
         "以天下之所顺，攻亲戚之所畔；故君子有不战，战必胜矣。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-affc73e039bb",
@@ -973,8 +1039,10 @@ export default {
         "汤之于伊尹，桓公之于管仲，则不敢召。",
         "管仲且犹不可召，而况不为管仲者乎？”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d6d863a3b200",
@@ -995,8 +1063,10 @@ export default {
         "无处而馈之，是货之也。",
         "焉有君子而可以货取乎？”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-679e87d6be04",
@@ -1018,8 +1088,10 @@ export default {
         "为王诵之。",
         "”王曰：“此则寡人之罪也。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fed082fd19c9",
@@ -1034,8 +1106,10 @@ export default {
         "曰：“吾闻之也：有官守者，不得其职则去；有言责者，不得其言则去。",
         "我无官守，我无言责也，则吾进退，岂不绰绰然有余裕哉？”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8a6fba10c23d",
@@ -1048,8 +1122,10 @@ export default {
         "反之而未尝与言行事，何也？”",
         "曰：“夫既或治之，予何言哉？”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-259158fc786e",
@@ -1068,8 +1144,10 @@ export default {
         "且比化者，无使土亲肤，于人心独无恔乎？",
         "吾闻之也，君子不以天下俭其亲。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-4d24e0990c1a",
@@ -1094,8 +1172,10 @@ export default {
         "则将应之曰：‘为士师，则可以杀之。",
         "’今以燕伐燕，何为劝之哉？”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-14cd9f3dac67",
@@ -1125,8 +1205,10 @@ export default {
         "古之君子，其过也，如日月之食，民皆见之；及其更也，民皆仰之。",
         "今之君子，岂徒顺之，又从为之辞。”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d6f4a7805d50",
@@ -1152,8 +1234,10 @@ export default {
         "人皆以为贱，故从而征之。",
         "征商，自此贱丈夫始矣。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7299202755bd",
@@ -1170,8 +1254,10 @@ export default {
         "子为长者虑，而不及子思，子绝长者乎？",
         "长者绝子乎？”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fc325f3fffd4",
@@ -1200,8 +1286,10 @@ export default {
         "去则穷日之力而后宿哉？”",
         "尹士闻之曰：“士诚小人也。”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f4368ff478de",
@@ -1218,8 +1306,10 @@ export default {
         "夫天，未欲平治天下也；如欲平治天下，当今之世，舍我其谁也？",
         "吾何为不豫哉？”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5ab9514c6d14",
@@ -1234,8 +1324,10 @@ export default {
         "继而有师命，不可以请。",
         "久于齐，非我志也。”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0bc84f2a70f2",
@@ -1253,8 +1345,10 @@ export default {
         "’今滕，绝长补短，将五十里也，犹可以为善国。",
         "书曰：‘若药不瞑眩，厥疾不瘳。’”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5f29bdb6a2a0",
@@ -1293,8 +1387,10 @@ export default {
         "百官族人可谓曰知。",
         "及至葬，四方来观之，颜色之戚，哭泣之哀，吊者大悦。"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-1898abe0a1f7",
@@ -1346,8 +1442,10 @@ export default {
         "此其大略也。",
         "若夫润泽之，则在君与子矣。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-e37792508879",
@@ -1437,8 +1535,10 @@ export default {
         "巨屦小屦同贾，人岂为之哉？",
         "从许子之道，相率而为伪者也，恶能治国家？”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d62538dff3c7",
@@ -1472,8 +1572,10 @@ export default {
         "”徐子以告夷子。",
         "夷子怃然为间曰：“命之矣。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-48761dfa9ce4",
@@ -1504,8 +1606,10 @@ export default {
         "如枉道而从彼，何也？",
         "且子过矣，枉己者，未有能直人者也。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5fe8a8e75bf1",
@@ -1523,8 +1627,10 @@ export default {
         "富贵不能淫，贫贱不能移，威武不能屈。",
         "此之谓大丈夫。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-908b268007a6",
@@ -1551,8 +1657,10 @@ export default {
         "古之人未尝不欲仕也，又恶不由其道。",
         "不由其道而往者，与钻穴隙之类也。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7a79164f7689",
@@ -1576,8 +1684,10 @@ export default {
         "”曰：“否。”",
         "曰：“然则子非食志也，食功也。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3b3f856eeef4",
@@ -1611,8 +1721,10 @@ export default {
         "’不行王政云尔，苟行王政，四海之内皆举首而望之，欲以为君。",
         "齐楚虽大，何畏焉？”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-29b440d81767",
@@ -1630,8 +1742,10 @@ export default {
         "在王所者，长幼卑尊，皆非薛居州也，王谁与为善？",
         "一薛居州，独如宋王何？”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-9cc5e2e9bfdd",
@@ -1649,8 +1763,10 @@ export default {
         "’子路曰：‘未同而言，观其色赧赧然，非由之所知也。",
         "’由是观之，则君子之所养可知已矣。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-25ea3294ac16",
@@ -1663,8 +1779,10 @@ export default {
         "’曰：‘请损之，月攘一鸡，以待来年，然后已。",
         "’如知其非义，斯速已矣，何待来年。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7d035a82aef4",
@@ -1704,8 +1822,10 @@ export default {
         "予不得已也。",
         "能言距杨墨者，圣人之徒也。"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-6ca548311bc9",
@@ -1737,8 +1857,10 @@ export default {
         "是尚为能充其类也乎？",
         "若仲子者，蚓而后充其操者也。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f5489488a4f6",
@@ -1765,8 +1887,10 @@ export default {
         "事君无义，进退无礼，言则非先王之道者，犹沓沓也。",
         "故曰：责难于君谓之恭，陈善闭邪谓之敬，吾君不能谓之贼。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-76e087323c29",
@@ -1781,8 +1905,10 @@ export default {
         "名之曰‘幽厉’，虽孝子慈孙，百世不能改也。",
         "诗云‘殷鉴不远，在夏后之世’，此之谓也。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-eb9670d88eef",
@@ -1794,8 +1920,10 @@ export default {
         "天子不仁，不保四海；诸侯不仁，不保社稷；卿大夫不仁，不保宗庙；士庶人不仁，不保四体。",
         "今恶死亡而乐不仁，是犹恶醉而强酒。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2c3000f5add8",
@@ -1806,8 +1934,10 @@ export default {
         "行有不得者，皆反求诸己，其身正而天下归之。",
         "诗云：‘永言配命，自求多福。’”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8a01ce495ca1",
@@ -1817,8 +1947,10 @@ export default {
         "孟子曰：“人有恒言，皆曰‘天下国家’。",
         "天下之本在国，国之本在家，家之本在身。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-870a873670ef",
@@ -1828,8 +1960,10 @@ export default {
         "孟子曰：“为政不难，不得罪于巨室。",
         "巨室之所慕，一国慕之；一国之所慕，天下慕之；故沛然德教溢乎四海。”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-e82a43457e1d",
@@ -1853,8 +1987,10 @@ export default {
         "’今也欲无敌于天下而不以仁，是犹执热而不以濯也。",
         "诗云：‘谁能执热，逝不以濯？’”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-084275b66dc7",
@@ -1871,8 +2007,10 @@ export default {
         "太甲曰：‘天作孽，犹可违；自作孽，不可活。",
         "’此之谓也。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fc17a1f9b811",
@@ -1889,8 +2027,10 @@ export default {
         "​《诗》云‘其何能淑，载胥及溺’，此之谓也。",
         "​”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3927c698f16d",
@@ -1902,8 +2042,10 @@ export default {
         "仁，人之安宅也；义，人之正路也。",
         "旷安宅而弗居，舍正路而不由，哀哉！”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7d9e7bfcd36a",
@@ -1913,8 +2055,10 @@ export default {
         "孟子曰：“道在迩而求诸远，事在易而求之难。",
         "人人亲其亲、长其长而天下平。”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-87c01f4e96cc",
@@ -1926,8 +2070,10 @@ export default {
         "是故诚者，天之道也；思诚者，人之道也。",
         "至诚而不动者，未之有也；不诚，未有能动者也。”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c368974bb557",
@@ -1942,8 +2088,10 @@ export default {
         "天下之父归之，其子焉往？",
         "诸侯有行文王之政者，七年之内，必为政于天下矣。”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a1a93c674744",
@@ -1958,8 +2106,10 @@ export default {
         "此所谓率土地而食人肉，罪不容于死。",
         "故善战者服上刑，连诸侯者次之，辟草莱、任土地者次之。”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-1c5209be0f74",
@@ -1971,8 +2121,10 @@ export default {
         "胸中正，则眸子瞭焉；胸中不正，则眸子眊焉。",
         "听其言也，观其眸子，人焉廋哉？”"
       ],
-      "notes": "《孟子》第十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7949530a962d",
@@ -1983,8 +2135,10 @@ export default {
         "侮夺人之君，惟恐不顺焉，恶得为恭俭？",
         "恭俭岂可以声音笑貌为哉？”"
       ],
-      "notes": "《孟子》第十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-78f4fc48daaf",
@@ -2000,8 +2154,10 @@ export default {
         "曰：“天下溺，援之以道；嫂溺，援之以手。",
         "子欲手援天下乎？”"
       ],
-      "notes": "《孟子》第十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f9650981b54d",
@@ -2018,8 +2174,10 @@ export default {
         "父子之间不责善。",
         "责善则离，离则不祥莫大焉。”"
       ],
-      "notes": "《孟子》第十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a913230b7bd4",
@@ -2044,8 +2202,10 @@ export default {
         "若曾子，则可谓养志也。",
         "事亲若曾子者，可也。”"
       ],
-      "notes": "《孟子》第十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f3c76d8a2a3a",
@@ -2057,8 +2217,10 @@ export default {
         "君仁莫不仁，君义莫不义，君正莫不正。",
         "一正君而国定矣。”"
       ],
-      "notes": "《孟子》第二十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3cbe8015c942",
@@ -2067,8 +2229,10 @@ export default {
       "text": [
         "孟子曰：“有不虞之誉，有求全之毁。”"
       ],
-      "notes": "《孟子》第二十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-59f0b0424535",
@@ -2077,8 +2241,10 @@ export default {
       "text": [
         "孟子曰：“人之易其言也，无责耳矣。”"
       ],
-      "notes": "《孟子》第二十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c46d72e74bb9",
@@ -2087,8 +2253,10 @@ export default {
       "text": [
         "孟子曰：“人之患，在好为人师。”"
       ],
-      "notes": "《孟子》第二十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7b23213f89cf",
@@ -2106,8 +2274,10 @@ export default {
         "曰：“子闻之也，舍馆定，然后求见长者乎？”",
         "曰：“克有罪。”"
       ],
-      "notes": "《孟子》第二十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b96885c0381d",
@@ -2117,8 +2287,10 @@ export default {
         "孟子谓乐正子曰：“子之从于子敖来，徒哺啜也。",
         "我不意子学古之道，而以哺啜也。”"
       ],
-      "notes": "《孟子》第二十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-dec6fd9b042d",
@@ -2128,8 +2300,10 @@ export default {
         "孟子曰：“不孝有三，无后为大。",
         "舜不告而娶，为无后也，君子以为犹告也。”"
       ],
-      "notes": "《孟子》第二十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-089e541a5425",
@@ -2139,8 +2313,10 @@ export default {
         "孟子曰：“仁之实，事亲是也；义之实，从兄是也。",
         "智之实，知斯二者弗去是也；礼之实，节文斯二者是也；乐之实，乐斯二者，乐则生矣；生则恶可已也，恶可已，则不知足之蹈之、手之舞之。”"
       ],
-      "notes": "《孟子》第二十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d891a02acb71",
@@ -2153,8 +2329,10 @@ export default {
         "不得乎亲，不可以为人；不顺乎亲，不可以为子。",
         "舜尽事亲之道而瞽瞍厎豫，瞽瞍厎豫而天下化，瞽瞍厎豫而天下之为父子者定，此之谓大孝。”"
       ],
-      "notes": "《孟子》第二十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-ad55ac124ac5",
@@ -2167,8 +2345,10 @@ export default {
         "得志行乎中国，若合符节。",
         "先圣后圣，其揆一也。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3b75cbc732aa",
@@ -2182,8 +2362,10 @@ export default {
         "焉得人人而济之？",
         "故为政者，每人而悦之，日亦不足矣。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d49248bd6508",
@@ -2200,8 +2382,10 @@ export default {
         "此之谓寇雠。",
         "寇雠何服之有？”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-548c0b788552",
@@ -2210,8 +2394,10 @@ export default {
       "text": [
         "孟子曰：“无罪而杀士，则大夫可以去；无罪而戮民，则士可以徙。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-e6a148d9e311",
@@ -2220,8 +2406,10 @@ export default {
       "text": [
         "孟子曰：“君仁莫不仁，君义莫不义。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d5167affdb70",
@@ -2230,8 +2418,10 @@ export default {
       "text": [
         "孟子曰：“非礼之礼，非义之义，大人弗为。”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-bd72523b0713",
@@ -2241,8 +2431,10 @@ export default {
         "孟子曰：“中也养不中，才也养不才，故人乐有贤父兄也。",
         "如中也弃不中，才也弃不才，则贤不肖之相去，其间不能以寸。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3e3f6f494acf",
@@ -2251,8 +2443,10 @@ export default {
       "text": [
         "孟子曰：“人有不为也，而后可以有为。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b746f2856ec2",
@@ -2261,8 +2455,10 @@ export default {
       "text": [
         "孟子曰：“言人之不善，当如后患何？”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3fee47c15604",
@@ -2271,8 +2467,10 @@ export default {
       "text": [
         "孟子曰：“仲尼不为已甚者。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-07cab0c9f9af",
@@ -2281,8 +2479,10 @@ export default {
       "text": [
         "孟子曰：“大人者，言不必信，行不必果，惟义所在。”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d67bb7ab8a0b",
@@ -2291,8 +2491,10 @@ export default {
       "text": [
         "孟子曰：“大人者，不失其赤子之心者也。”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-cee11198be6f",
@@ -2301,8 +2503,10 @@ export default {
       "text": [
         "孟子曰：“养生者不足以当大事，惟送死可以当大事。”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-517db5676d19",
@@ -2312,8 +2516,10 @@ export default {
         "孟子曰：“君子深造之以道，欲其自得之也。",
         "自得之，则居之安；居之安，则资之深；资之深，则取之左右逢其原，故君子欲其自得之也。”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-699ed3a7ac0e",
@@ -2322,8 +2528,10 @@ export default {
       "text": [
         "孟子曰：“博学而详说之，将以反说约也。”"
       ],
-      "notes": "《孟子》第十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-95fae954fb19",
@@ -2333,8 +2541,10 @@ export default {
         "孟子曰：“以善服人者，未有能服人者也；以善养人，然后能服天下。",
         "天下不心服而王者，未之有也。”"
       ],
-      "notes": "《孟子》第十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3412f12c2bd7",
@@ -2344,8 +2554,10 @@ export default {
         "孟子曰：“言无实，不祥。",
         "不祥之实，蔽贤者当之。”"
       ],
-      "notes": "《孟子》第十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-39cbdd289a8e",
@@ -2359,8 +2571,10 @@ export default {
         "苟为无本，七八月之间雨集，沟浍皆盈；其涸也，可立而待也。",
         "故声闻过情，君子耻之。”"
       ],
-      "notes": "《孟子》第十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3486fb663a05",
@@ -2370,8 +2584,10 @@ export default {
         "孟子曰：“人之所以异于禽兽者几希，庶民去之，君子存之。",
         "舜明于庶物，察于人伦，由仁义行，非行仁义也。”"
       ],
-      "notes": "《孟子》第十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-156ca554c2de",
@@ -2384,8 +2600,10 @@ export default {
         "武王不泄迩，不忘远。",
         "周公思兼三王，以施四事；其有不合者，仰而思之，夜以继日；幸而得之，坐以待旦。”"
       ],
-      "notes": "《孟子》第二十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b21492b5e816",
@@ -2397,8 +2615,10 @@ export default {
         "其事则齐桓、晋文，其文则史。",
         "孔子曰：‘其义则丘窃取之矣。’”"
       ],
-      "notes": "《孟子》第二十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5e60909f2d2a",
@@ -2408,8 +2628,10 @@ export default {
         "孟子曰：“君子之泽，五世而斩；小人之泽，五世而斩。",
         "予未得为孔子徒也，予私淑诸人也。”"
       ],
-      "notes": "《孟子》第二十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a4e3c8e51343",
@@ -2418,8 +2640,10 @@ export default {
       "text": [
         "孟子曰：“可以取，可以无取，取，伤廉；可以与，可以无与，与，伤惠；可以死，可以无死，死，伤勇。”"
       ],
-      "notes": "《孟子》第二十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-76e8a98339ba",
@@ -2445,8 +2669,10 @@ export default {
         "虽然，今日之事，君事也，我不敢废。",
         "’抽矢扣轮，去其金，发乘矢而后反。”"
       ],
-      "notes": "《孟子》第二十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5ce9ca7880ad",
@@ -2456,8 +2682,10 @@ export default {
         "孟子曰：“西子蒙不洁，则人皆掩鼻而过之。",
         "虽有恶人，齐戒沐浴，则可以祀上帝。”"
       ],
-      "notes": "《孟子》第二十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b38e0649271e",
@@ -2472,8 +2700,10 @@ export default {
         "如智者亦行其所无事，则智亦大矣。",
         "天之高也，星辰之远也，苟求其故，千岁之日至，可坐而致也。”"
       ],
-      "notes": "《孟子》第二十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-16d0f3e07975",
@@ -2485,8 +2715,10 @@ export default {
         "孟子闻之，曰：“礼，朝廷不历位而相与言，不逾阶而相揖也。",
         "我欲行礼，子敖以我为简，不亦异乎？”"
       ],
-      "notes": "《孟子》第二十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7061d2d7f1e5",
@@ -2510,8 +2742,10 @@ export default {
         "非仁无为也，非礼无行也，如有一朝之患，则君子不患矣。",
         "​”"
       ],
-      "notes": "《孟子》第二十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d85bc7bc8820",
@@ -2528,8 +2762,10 @@ export default {
         "今有同室之人斗者，救之，虽被发缨冠而救之，可也。",
         "乡邻有斗者，被发缨冠而往救之，则惑也，虽闭户可也。”"
       ],
-      "notes": "《孟子》第二十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2bd103faf662",
@@ -2547,8 +2783,10 @@ export default {
         "其设心以为不若是，是则罪之大者，是则章子已矣。",
         "​”"
       ],
-      "notes": "《孟子》第三十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5137120a0338",
@@ -2571,8 +2809,10 @@ export default {
         "曾子，师也，父兄也；子思，臣也，微也。",
         "曾子、子思易地则皆然。”"
       ],
-      "notes": "《孟子》第三十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7ec6afe405e0",
@@ -2583,8 +2823,10 @@ export default {
         "”孟子曰：“何以异于人哉？",
         "尧舜与人同耳。”"
       ],
-      "notes": "《孟子》第三十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-86e653d86859",
@@ -2602,8 +2844,10 @@ export default {
         "而良人未之知也，施施从外来，骄其妻妾。",
         "由君子观之，则人之所以求富贵利达者，其妻妾不羞也，而不相泣者，几希矣。"
       ],
-      "notes": "《孟子》第三十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-40a2357de9a6",
@@ -2626,8 +2870,10 @@ export default {
         "大孝终身慕父母。",
         "五十而慕者，予于大舜见之矣。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5ae209c66377",
@@ -2666,8 +2912,10 @@ export default {
         "’故君子可欺以其方，难罔以非其道。",
         "彼以爱兄之道来，故诚信而喜之，奚伪焉？”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d63f78a65366",
@@ -2690,8 +2938,10 @@ export default {
         "虽然，欲常常而见之，故源源而来。",
         "‘不及贡，以政接于有庳’，此之谓也。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-702fd9730bd2",
@@ -2725,8 +2975,10 @@ export default {
         "书曰：‘只载见瞽瞍，夔夔齐栗，瞽瞍亦允若。",
         "’是为父不得而子也。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b34745160838",
@@ -2754,8 +3006,10 @@ export default {
         "而居尧之宫，逼尧之子，是篡也，非天与也。",
         "太誓曰：‘天视自我民视，天听自我民听’，此之谓也。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-37d9548cd05b",
@@ -2788,8 +3042,10 @@ export default {
         "周公之不有天下，犹益之于夏，伊尹之于殷也。",
         "孔子曰：‘唐虞禅，夏后、殷、周继，其义一也。’”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-cea935b8fc9d",
@@ -2815,8 +3071,10 @@ export default {
         "吾闻其以尧舜之道要汤，未闻以割烹也。",
         "伊训曰：‘天诛造攻自牧宫，朕载自亳。’”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3733986fc160",
@@ -2838,8 +3096,10 @@ export default {
         "吾闻观近臣，以其所为主；观远臣，以其所主。",
         "若孔子主痈疽与侍人瘠环，何以为孔子？”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2f760d92347e",
@@ -2860,8 +3120,10 @@ export default {
         "相秦而显其君于天下，可传于后世，不贤而能之乎？",
         "自鬻以成其君，乡党自好者不为，而谓贤者为之乎？”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d4031630d57d",
@@ -2898,8 +3160,10 @@ export default {
         "智，譬则巧也；圣，譬则力也。",
         "由射于百步之外也，其至，尔力也；其中，非尔力也。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d59098ba572d",
@@ -2922,8 +3186,10 @@ export default {
         "百亩之粪，上农夫食九人，上次食八人，中食七人，中次食六人，下食五人。",
         "庶人在官者，其禄以是为差。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-917e2f224adb",
@@ -2948,8 +3214,10 @@ export default {
         "用下敬上，谓之贵贵；用上敬下，谓之尊贤。",
         "贵贵、尊贤，其义一也。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-03666e323fd3",
@@ -2985,8 +3253,10 @@ export default {
         "孔子有见行可之仕，有际可之仕，有公养之仕也。",
         "于季桓子，见行可之仕也；于卫灵公，际可之仕也；于卫孝公，公养之仕也。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f45f4f05ded7",
@@ -3001,8 +3271,10 @@ export default {
         "尝为乘田矣，曰‘牛羊茁壮，长而已矣’。",
         "位卑而言高，罪也；立乎人之本朝，而道不行，耻也”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-59e82dedbdf8",
@@ -3035,8 +3307,10 @@ export default {
         "尧之于舜也，使其子九男事之，二女女焉，百官牛羊仓廪备，以养舜于畎亩之中，后举而加诸上位。",
         "故曰：“王公之尊贤者也。”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-cc8a4b04397c",
@@ -3077,8 +3351,10 @@ export default {
         "然则孔子非与？",
         "”曰：“孔子当仕有官职，而以其官召之也。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-372e45ccbc65",
@@ -3091,8 +3367,10 @@ export default {
         "是以论其世也。",
         "是尚友也。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d8f645bf6af5",
@@ -3112,8 +3390,10 @@ export default {
         "”王色定，然后请问异姓之卿。",
         "曰：“君有过则谏，反覆之而不听，则去。”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-14daa6087340",
@@ -3127,8 +3407,10 @@ export default {
         "如将戕贼杞柳而以为桮棬，则亦将戕贼人以为仁义与？",
         "率天下之人而祸仁义者，必子之言夫！”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-aad6a8290d77",
@@ -3146,8 +3428,10 @@ export default {
         "其势则然也。",
         "人之可使为不善，其性亦犹是也。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-469b59b31418",
@@ -3161,8 +3445,10 @@ export default {
         "”曰：“然。",
         "”“然则犬之性，犹牛之性；牛之性，犹人之性与？”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-e42cb3a2f30c",
@@ -3181,8 +3467,10 @@ export default {
         "曰：“耆秦人之炙，无以异于耆吾炙。",
         "夫物则亦有然者也，然则耆炙亦有外与？”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-13567cef675c",
@@ -3209,8 +3497,10 @@ export default {
         "’”季子闻之曰：“敬叔父则敬，敬弟则敬，果在外，非由内也。",
         "”公都子曰：“冬日则饮汤，夏日则饮水，然则饮食亦在外也？”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-03d5d61e27a7",
@@ -3233,8 +3523,10 @@ export default {
         "’孔子曰：‘为此诗者，其知道乎！",
         "故有物必有则，民之秉彝也，故好是懿德。’”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d022efc7de5e",
@@ -3264,8 +3556,10 @@ export default {
         "圣人先得我心之所同然耳。",
         "故理义之悦我心，犹刍豢之悦我口。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-83e5bab2b909",
@@ -3284,8 +3578,10 @@ export default {
         "孔子曰：‘操则存，舍则亡；出入无时，莫知其乡。",
         "’惟心之谓与？”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-1a52f7d03fb9",
@@ -3303,8 +3599,10 @@ export default {
         "为是其智弗若与？",
         "曰：非然也。”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-32e5f4732665",
@@ -3326,8 +3624,10 @@ export default {
         "乡为身死而不受，今为宫室之美为之；乡为身死而不受，今为妻妾之奉为之；乡为身死而不受，今为所识穷乏者得我而为之，是亦不可以已乎？",
         "此之谓失其本心。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-848785b1e02d",
@@ -3339,8 +3639,10 @@ export default {
         "人有鸡犬放，则知求之；有放心，而不知求。",
         "学问之道无他，求其放心而已矣。”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-75d04c7d7167",
@@ -3350,8 +3652,10 @@ export default {
         "孟子曰：“今有无名之指，屈而不信，非疾痛害事也，如有能信之者，则不远秦楚之路，为指之不若人也。",
         "指不若人，则知恶之；心不若人，则不知恶，此之谓不知类也。”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c4726f2ee553",
@@ -3362,8 +3666,10 @@ export default {
         "至于身，而不知所以养之者，岂爱身不若桐梓哉？",
         "弗思甚也。”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-379f51f921cc",
@@ -3383,8 +3689,10 @@ export default {
         "饮食之人，则人贱之矣，为其养小以失大也。",
         "饮食之人无有失也，则口腹岂适为尺寸之肤哉？”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d6e02462b3e1",
@@ -3399,8 +3707,10 @@ export default {
         "此天之所与我者，先立乎其大者，则其小者弗能夺也。",
         "此为大人而已矣。”"
       ],
-      "notes": "《孟子》第十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-ad9216090030",
@@ -3412,8 +3722,10 @@ export default {
         "古之人修其天爵，而人爵从之。",
         "今之人修其天爵，以要人爵；既得人爵，而弃其天爵，则惑之甚者也，终亦必亡而已矣。”"
       ],
-      "notes": "《孟子》第十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2b5eb24aabd4",
@@ -3427,8 +3739,10 @@ export default {
         "诗云：‘既醉以酒，既饱以德。",
         "’言饱乎仁义也，所以不愿人之膏粱之味也；令闻广誉施于身，所以不愿人之文绣也。”"
       ],
-      "notes": "《孟子》第十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a6f8ae5218f1",
@@ -3439,8 +3753,10 @@ export default {
         "今之为仁者，犹以一杯水，救一车薪之火也；不熄，则谓之水不胜火，此又与于不仁之甚者也。",
         "亦终必亡而已矣。”"
       ],
-      "notes": "《孟子》第十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-eae58d088e54",
@@ -3450,8 +3766,10 @@ export default {
         "孟子曰：“五谷者，种之美者也；苟为不熟，不如荑稗。",
         "夫仁亦在乎熟之而已矣。”"
       ],
-      "notes": "《孟子》第十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-57ea0b6cec22",
@@ -3461,8 +3779,10 @@ export default {
         "孟子曰：“羿之教人射，必志于彀；学者亦必志于彀。",
         "大匠诲人，必以规矩；学者亦必以规矩。”"
       ],
-      "notes": "《孟子》第二十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5fa5035fea12",
@@ -3484,8 +3804,10 @@ export default {
         "往应之曰：‘紾兄之臂而夺之食，则得食；不紾，则不得食，则将紾之乎？",
         "逾东家墙而搂其处子，则得妻；不搂，则不得妻，则将搂之乎？’”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-41e5949e6c79",
@@ -3511,8 +3833,10 @@ export default {
         "人病不求耳。",
         "子归而求之，有余师。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-cc8a4a2e81ad",
@@ -3534,8 +3858,10 @@ export default {
         "愈疏，不孝也；不可矶，亦不孝也。",
         "孔子曰：‘舜其至孝矣，五十而慕。’”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-90fe510e0447",
@@ -3558,8 +3884,10 @@ export default {
         "然而不王者，未之有也。",
         "何必曰利？”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a62335d3a778",
@@ -3578,8 +3906,10 @@ export default {
         "或问之。",
         "屋庐子曰：“季子不得之邹，储子得之平陆。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-607514dfbd4d",
@@ -3607,8 +3937,10 @@ export default {
         "乃孔子则欲以微罪行，不欲为苟去。",
         "君子之所为，众人固不识也。”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-e430a85bddd4",
@@ -3635,8 +3967,10 @@ export default {
         "长君之恶其罪小，逢君之恶其罪大。",
         "今之大夫，皆逢君之恶，故曰：今之大夫，今之诸侯之罪人也。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-92805fd7f808",
@@ -3658,8 +3992,10 @@ export default {
         "徒取诸彼以与此，然且仁者不为，况于杀人以求之乎？",
         "君子之事君也，务引其君以当道，志于仁而已。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d2bb74a9ede6",
@@ -3674,8 +4010,10 @@ export default {
         "君不乡道，不志于仁，而求为之强战，是辅桀也。",
         "由今之道，无变今之俗，虽与之天下，不能一朝居也。”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7b3f67392c51",
@@ -3692,8 +4030,10 @@ export default {
         "陶以寡，且不可以为国，况无君子乎？",
         "欲轻之于尧舜之道者，大貉小貉也；欲重之于尧舜之道者，大桀小桀也。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5b38b9edb8ef",
@@ -3708,8 +4048,10 @@ export default {
         "洚水者，洪水也，仁人之所恶也。",
         "吾子过矣。”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-ec0acbd016a5",
@@ -3718,8 +4060,10 @@ export default {
       "text": [
         "孟子曰：“君子不亮，恶乎执？”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-cd1510ae5467",
@@ -3744,8 +4088,10 @@ export default {
         "士止于千里之外，则谗谄面谀之人至矣。",
         "与谗谄面谀之人居，国欲治，可得乎？”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-eb369b373183",
@@ -3760,8 +4106,10 @@ export default {
         "君闻之曰：‘吾大者不能行其道，又不能从其言也，使饥饿于我土地，吾耻之。",
         "’周之，亦可受也，免死而已矣。”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-6aed841083ed",
@@ -3774,8 +4122,10 @@ export default {
         "入则无法家拂士，出则无敌国外患者，国恒亡。",
         "然后知生于忧患而死于安乐也。”"
       ],
-      "notes": "《孟子》第十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c0465c444a2d",
@@ -3784,8 +4134,10 @@ export default {
       "text": [
         "孟子曰：“教亦多术矣，予不屑之教诲也者，是亦教诲之而已矣。”"
       ],
-      "notes": "《孟子》第十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a75e0d6a17d3",
@@ -3797,8 +4149,10 @@ export default {
         "存其心，养其性，所以事天也。",
         "殀寿不贰，修身以俟之，所以立命也。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3a35f3714552",
@@ -3809,8 +4163,10 @@ export default {
         "是故知命者，不立乎岩墙之下。",
         "尽其道而死者，正命也；桎梏死者，非正命也。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-793a837b69a1",
@@ -3820,8 +4176,10 @@ export default {
         "孟子曰：“求则得之，舍则失之，是求有益于得也，求在我者也。",
         "求之有道，得之有命，是求无益于得也，求在外者也。”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-e5240545fd73",
@@ -3832,8 +4190,10 @@ export default {
         "反身而诚，乐莫大焉。",
         "强恕而行，求仁莫近焉。”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0bbe5e6ffa15",
@@ -3842,8 +4202,10 @@ export default {
       "text": [
         "孟子曰：“行之而不著焉，习矣而不察焉，终身由之而不知其道者，众也。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-9712b6a48b54",
@@ -3853,8 +4215,10 @@ export default {
         "孟子曰：“人不可以无耻。",
         "无耻之耻，无耻矣。”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2f1ebbeb8353",
@@ -3865,8 +4229,10 @@ export default {
         "为机变之巧者，无所用耻焉。",
         "不耻不若人，何若人有？”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-44279550b1aa",
@@ -3878,8 +4244,10 @@ export default {
         "故王公不致敬尽礼，则不得亟见之。",
         "见且由不得亟，而况得而臣之乎？”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2ab7a4823153",
@@ -3896,8 +4264,10 @@ export default {
         "古之人，得志，泽加于民；不得志，修身见于世。",
         "穷则独善其身，达则兼善天下。”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8b7e78904fc7",
@@ -3907,8 +4277,10 @@ export default {
         "孟子曰：“待文王而后兴者，凡民也。",
         "若夫豪杰之士，虽无文王犹兴。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b0b41c8b1039",
@@ -3917,8 +4289,10 @@ export default {
       "text": [
         "孟子曰：“附之以韩魏之家，如其自视欿然，则过人远矣。”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7f3077b77466",
@@ -3927,8 +4301,10 @@ export default {
       "text": [
         "孟子曰：“以佚道使民，虽劳不怨；以生道杀民，虽死不怨杀者。”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-4251f7b03222",
@@ -3939,8 +4315,10 @@ export default {
         "杀之而不怨，利之而不庸，民日迁善而不知为之者。",
         "夫君子所过者化，所存者神，上下与天地同流，岂曰小补之哉？”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-82b8c99db857",
@@ -3951,8 +4329,10 @@ export default {
         "善政，不如善教之得民也。",
         "善政民畏之，善教民爱之；善政得民财，善教得民心。”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-2f03abf42783",
@@ -3964,8 +4344,10 @@ export default {
         "亲亲，仁也；敬长，义也。",
         "无他，达之天下也。”"
       ],
-      "notes": "《孟子》第十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-41d6720ebbdd",
@@ -3975,8 +4357,10 @@ export default {
         "孟子曰：“舜之居深山之中，与木石居，与鹿豕游，其所以异于深山之野人者几希。",
         "及其闻一善言，见一善行，若决江河，沛然莫之能御也。”"
       ],
-      "notes": "《孟子》第十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7d2ffe779fe8",
@@ -3985,8 +4369,10 @@ export default {
       "text": [
         "孟子曰：“无为其所不为，无欲其所不欲，如此而已矣。”"
       ],
-      "notes": "《孟子》第十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c152db85ecc4",
@@ -3996,8 +4382,10 @@ export default {
         "孟子曰：“人之有德慧术知者，恒存乎疢疾。",
         "独孤臣孽子，其操心也危，其虑患也深，故达。”"
       ],
-      "notes": "《孟子》第十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-bac9483ff188",
@@ -4009,8 +4397,10 @@ export default {
         "有天民者，达可行于天下而后行之者也。",
         "有大人者，正己而物正者也。”"
       ],
-      "notes": "《孟子》第十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d407255e3cf5",
@@ -4023,8 +4413,10 @@ export default {
         "得天下英才而教育之，三乐也。",
         "君子有三乐，而王天下不与存焉。”"
       ],
-      "notes": "《孟子》第二十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a3756b6c6616",
@@ -4037,8 +4429,10 @@ export default {
         "君子所性，仁义礼智根于心。",
         "其生色也，睟然见于面，盎于背，施于四体，四体不言而喻。”"
       ],
-      "notes": "《孟子》第二十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-99bcad0282fb",
@@ -4058,8 +4452,10 @@ export default {
         "不暖不饱，谓之冻馁。",
         "文王之民，无冻馁之老者，此之谓也。”"
       ],
-      "notes": "《孟子》第二十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-bda9b74b0fa8",
@@ -4072,8 +4468,10 @@ export default {
         "圣人治天下，使有菽粟如水火。",
         "菽粟如水火，而民焉有不仁者乎？”"
       ],
-      "notes": "《孟子》第二十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-743317c83fcd",
@@ -4086,8 +4484,10 @@ export default {
         "日月有明，容光必照焉。",
         "流水之为物也，不盈科不行；君子之志于道也，不成章不达。”"
       ],
-      "notes": "《孟子》第二十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5fc0fc02e598",
@@ -4098,8 +4498,10 @@ export default {
         "鸡鸣而起，孳孳为利者，跖之徒也。",
         "欲知舜与跖之分，无他，利与善之间也。”"
       ],
-      "notes": "《孟子》第二十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-93d8c708f3f0",
@@ -4111,8 +4513,10 @@ export default {
         "子莫执中，执中为近之，执中无权，犹执一也。",
         "所恶执一者，为其贼道也，举一而废百也。”"
       ],
-      "notes": "《孟子》第二十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-082caad21ca5",
@@ -4124,8 +4528,10 @@ export default {
         "人心亦皆有害。",
         "人能无以饥渴之害为心害，则不及人不为忧矣。”"
       ],
-      "notes": "《孟子》第二十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-63080fc421c0",
@@ -4134,8 +4540,10 @@ export default {
       "text": [
         "孟子曰：“柳下惠不以三公易其介。”"
       ],
-      "notes": "《孟子》第二十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-474fa8bce024",
@@ -4144,8 +4552,10 @@ export default {
       "text": [
         "孟子曰：“有为者辟若掘井，掘井九轫而不及泉，犹为弃井也。”"
       ],
-      "notes": "《孟子》第二十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c102d13fc90e",
@@ -4155,8 +4565,10 @@ export default {
         "孟子曰：“尧舜，性之也；汤武，身之也；五霸，假之也。",
         "久假而不归，恶知其非有也。”"
       ],
-      "notes": "《孟子》第三十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-dd639ea03e07",
@@ -4170,8 +4582,10 @@ export default {
         "贤者之为人臣也，其君不贤，则固可放与？”",
         "孟子曰：“有伊尹之志，则可；无伊尹之志，则篡也。”"
       ],
-      "notes": "《孟子》第三十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-e0c43a12eed1",
@@ -4182,8 +4596,10 @@ export default {
         "孟子曰：“君子居是国也，其君用之，则安富尊荣；其子弟从之，则孝弟忠信。",
         "‘不素餐兮’，孰大于是？”"
       ],
-      "notes": "《孟子》第三十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8416361d2d57",
@@ -4200,8 +4616,10 @@ export default {
         "义是也。",
         "居仁由义，大人之事备矣。”"
       ],
-      "notes": "《孟子》第三十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-cac9062cb3e4",
@@ -4212,8 +4630,10 @@ export default {
         "人莫大焉亡亲戚、君臣、上下。",
         "以其小者信其大者，奚可哉？”"
       ],
-      "notes": "《孟子》第三十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-358d417e5411",
@@ -4229,8 +4649,10 @@ export default {
         "曰：“舜视弃天下，犹弃敝蹝也。",
         "窃负而逃，遵海滨而处，终身欣然，乐而忘天下。”"
       ],
-      "notes": "《孟子》第三十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-898cf58cb87b",
@@ -4245,8 +4667,10 @@ export default {
         "守者曰：‘此非吾君也，何其声之似我君也？",
         "’此无他，居相似也。”"
       ],
-      "notes": "《孟子》第三十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0f7e7f4e8e02",
@@ -4257,8 +4681,10 @@ export default {
         "恭敬者，币之未将者也。",
         "恭敬而无实，君子不可虚拘。”"
       ],
-      "notes": "《孟子》第三十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-dbfb105d1d02",
@@ -4267,8 +4693,10 @@ export default {
       "text": [
         "孟子曰：“形色，天性也；惟圣人，然后可以践形。”"
       ],
-      "notes": "《孟子》第三十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f9d2db23a8c7",
@@ -4283,8 +4711,10 @@ export default {
         "曰：“是欲终之而不可得也。",
         "虽加一日愈于已，谓夫莫之禁而弗为者也。"
       ],
-      "notes": "《孟子》第三十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f5a71c8b7285",
@@ -4294,8 +4724,10 @@ export default {
         "孟子曰：“君子之所以教者五：有如时雨化之者，有成德者，有达财者，有答问者，有私淑艾者。",
         "此五者，君子之所以教也。”"
       ],
-      "notes": "《孟子》第四十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a113723bc30e",
@@ -4308,8 +4740,10 @@ export default {
         "君子引而不发，跃如也。",
         "中道而立，能者从之。”"
       ],
-      "notes": "《孟子》第四十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c449b13bcb6c",
@@ -4319,8 +4753,10 @@ export default {
         "孟子曰：“天下有道，以道殉身；天下无道，以身殉道。",
         "未闻以道殉乎人者也。”"
       ],
-      "notes": "《孟子》第四十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5a5c20ad4b2c",
@@ -4332,8 +4768,10 @@ export default {
         "”孟子曰：“挟贵而问，挟贤而问，挟长而问，挟有勋劳而问，挟故而问，皆所不答也。",
         "滕更有二焉。”"
       ],
-      "notes": "《孟子》第四十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3b5f76d0ebe1",
@@ -4343,8 +4781,10 @@ export default {
         "孟子曰：“于不可已而已者，无所不已；于所厚者薄，无所不薄也。",
         "其进锐者，其退速。”"
       ],
-      "notes": "《孟子》第四十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d027949a10d6",
@@ -4354,8 +4794,10 @@ export default {
         "孟子曰：“君子之于物也，爱之而弗仁；于民也，仁之而弗亲。",
         "亲亲而仁民，仁民而爱物。”"
       ],
-      "notes": "《孟子》第四十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-bfb91321395f",
@@ -4366,8 +4808,10 @@ export default {
         "尧舜之知而不遍物，急先务也；尧舜之仁不遍爱人，急亲贤也。",
         "不能三年之丧，而缌小功之察；放饭流歠，而问无齿决，是之谓不知务。”"
       ],
-      "notes": "《孟子》第四十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7dc211592bef",
@@ -4379,8 +4823,10 @@ export default {
         "”公孙丑曰：“何谓也？”",
         "“梁惠王以土地之故，糜烂其民而战之，大败，将复之，恐不能胜，故驱其所爱子弟以殉之，是之谓以其所不爱及其所爱也。”"
       ],
-      "notes": "《孟子》第一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7ae8fcb16978",
@@ -4391,8 +4837,10 @@ export default {
         "彼善于此，则有之矣。",
         "征者上伐下也，敌国不相征也。”"
       ],
-      "notes": "《孟子》第二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0d2d9ef575ec",
@@ -4404,8 +4852,10 @@ export default {
         "仁人无敌于天下。",
         "以至仁伐至不仁，而何其血之流杵也？”"
       ],
-      "notes": "《孟子》第三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8524f1494438",
@@ -4423,8 +4873,10 @@ export default {
         "’若崩厥角稽首。",
         "征之为言正也，各欲正己也，焉用战？”"
       ],
-      "notes": "《孟子》第四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-ba7113d54e2a",
@@ -4433,8 +4885,10 @@ export default {
       "text": [
         "孟子曰：“梓匠轮舆，能与人规矩，不能使人巧。”"
       ],
-      "notes": "《孟子》第五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8b17b737a34c",
@@ -4443,8 +4897,10 @@ export default {
       "text": [
         "孟子曰：“舜之饭糗茹草也，若将终身焉；及其为天子也，被袗衣，鼓琴，二女果，若固有之。”"
       ],
-      "notes": "《孟子》第六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5d741ada8770",
@@ -4454,8 +4910,10 @@ export default {
         "孟子曰：“吾今而后知杀人亲之重也：杀人之父，人亦杀其父；杀人之兄，人亦杀其兄。",
         "然则非自杀之也，一间耳。”"
       ],
-      "notes": "《孟子》第七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-9d1802b6d849",
@@ -4465,8 +4923,10 @@ export default {
         "孟子曰：“古之为关也，将以御暴。",
         "今之为关也，将以为暴。”"
       ],
-      "notes": "《孟子》第八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-0c05fd931cac",
@@ -4475,8 +4935,10 @@ export default {
       "text": [
         "孟子曰：“身不行道，不行于妻子；使人不以道，不能行于妻子。”"
       ],
-      "notes": "《孟子》第九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-5141501d7034",
@@ -4485,8 +4947,10 @@ export default {
       "text": [
         "孟子曰：“周于利者，凶年不能杀；周于德者，邪世不能乱。”"
       ],
-      "notes": "《孟子》第十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a7f388541299",
@@ -4495,8 +4959,10 @@ export default {
       "text": [
         "孟子曰：“好名之人，能让千乘之国；苟非其人，箪食豆羹见于色。”"
       ],
-      "notes": "《孟子》第十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d2cf3872debc",
@@ -4507,8 +4973,10 @@ export default {
         "无礼义，则上下乱。",
         "无政事，则财用不足。”"
       ],
-      "notes": "《孟子》第十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c541484e1a89",
@@ -4517,8 +4985,10 @@ export default {
       "text": [
         "孟子曰：“不仁而得国者，有之矣；不仁而得天下，未之有也。”"
       ],
-      "notes": "《孟子》第十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f44274173c36",
@@ -4530,8 +5000,10 @@ export default {
         "诸侯危社稷，则变置。",
         "牺牲既成，粢盛既洁，祭祀以时，然而旱干水溢，则变置社稷。”"
       ],
-      "notes": "《孟子》第十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a014c4eb5d76",
@@ -4544,8 +5016,10 @@ export default {
         "百世之下，闻者莫不兴起也。",
         "非圣人而能若是乎，而况于亲炙之者乎？”"
       ],
-      "notes": "《孟子》第十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-6b3c109df7d5",
@@ -4555,8 +5029,10 @@ export default {
         "孟子曰：“仁也者，人也。",
         "合而言之，道也。”"
       ],
-      "notes": "《孟子》第十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f6cd9a3535da",
@@ -4567,8 +5043,10 @@ export default {
         "’去父母国之道也。",
         "去齐，接淅而行，去他国之道也。”"
       ],
-      "notes": "《孟子》第十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-016a75b57e58",
@@ -4577,8 +5055,10 @@ export default {
       "text": [
         "孟子曰：“君子之厄于陈蔡之间，无上下之交也。”"
       ],
-      "notes": "《孟子》第十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-bf764050a049",
@@ -4593,8 +5073,10 @@ export default {
         "‘肆不殄厥愠，亦不陨厥问。",
         "’文王也。”"
       ],
-      "notes": "《孟子》第十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-1028417d3110",
@@ -4603,8 +5085,10 @@ export default {
       "text": [
         "孟子曰：“贤者以其昭昭，使人昭昭；今以其昏昏，使人昭昭。”"
       ],
-      "notes": "《孟子》第二十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-7d569e792eb4",
@@ -4615,8 +5099,10 @@ export default {
         "为间不用，则茅塞之矣。",
         "今茅塞子之心矣。”"
       ],
-      "notes": "《孟子》第二十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-a020a2970e7a",
@@ -4629,8 +5115,10 @@ export default {
         "”曰：“是奚足哉？",
         "城门之轨，两马之力与？”"
       ],
-      "notes": "《孟子》第二十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-ee1f1b228e22",
@@ -4647,8 +5135,10 @@ export default {
         "冯妇攘臂下车。",
         "众皆悦之，其为士者笑之。”"
       ],
-      "notes": "《孟子》第二十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-ebb4ea2d83c8",
@@ -4658,8 +5148,10 @@ export default {
         "孟子曰：“口之于味也，目之于色也，耳之于声也，鼻之于臭也，四肢之于安佚也，性也，有命焉，君子不谓性也。",
         "仁之于父子也，义之于君臣也，礼之于宾主也，知之于贤者也，圣人之于天道也，命也，有性焉，君子不谓命也。”"
       ],
-      "notes": "《孟子》第二十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-b23188d0495d",
@@ -4674,8 +5166,10 @@ export default {
         "充实之谓美，充实而有光辉之谓大，大而化之之谓圣，圣而不可知之之谓神。",
         "乐正子，二之中，四之下也。”"
       ],
-      "notes": "《孟子》第二十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-3bb02c55b1a6",
@@ -4686,8 +5180,10 @@ export default {
         "归，斯受之而已矣。",
         "今之与杨墨辩者，如追放豚，既入其苙，又从而招之。”"
       ],
-      "notes": "《孟子》第二十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-f680046c8abb",
@@ -4698,8 +5194,10 @@ export default {
         "君子用其一，缓其二。",
         "用其二而民有殍，用其三而父子离。”"
       ],
-      "notes": "《孟子》第二十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8fa264664203",
@@ -4709,8 +5207,10 @@ export default {
         "孟子曰：“诸侯之宝三：土地，人民，政事。",
         "宝珠玉者，殃必及身。”"
       ],
-      "notes": "《孟子》第二十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十八节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-56e5609e6420",
@@ -4723,8 +5223,10 @@ export default {
         "门人问曰：“夫子何以知其将见杀？”",
         "曰：“其为人也小有才，未闻君子之大道也，则足以杀其躯而已矣。”"
       ],
-      "notes": "《孟子》第二十九节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第二十九节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-14dd8f4e765d",
@@ -4739,8 +5241,10 @@ export default {
         "夫子之设科也，往者不追，来者不拒。",
         "苟以是心至，斯受之而已矣。”"
       ],
-      "notes": "《孟子》第三十节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fda75092956c",
@@ -4752,8 +5256,10 @@ export default {
         "人能充无受尔汝之实，无所往而不为义也。",
         "士未可以言而言，是以言餂之也；可以言而不言，是以不言餂之也，是皆穿逾之类也。”"
       ],
-      "notes": "《孟子》第三十一节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十一节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-c5070ac58301",
@@ -4765,8 +5271,10 @@ export default {
         "君子之守，修其身而天下平。",
         "人病舍其田而芸人之田，所求于人者重，而所以自任者轻。”"
       ],
-      "notes": "《孟子》第三十二节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十二节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-d93f0349c8d0",
@@ -4777,8 +5285,10 @@ export default {
         "动容周旋中礼者，盛德之至也；哭死而哀，非为生者也；经德不回，非以干禄也；言语必信，非以正行也。",
         "君子行法，以俟命而已矣。”"
       ],
-      "notes": "《孟子》第三十三节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十三节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-61c993031741",
@@ -4789,8 +5299,10 @@ export default {
         "堂高数仞，榱题数尺，我得志弗为也；食前方丈，侍妾数百人，我得志弗为也；般乐饮酒，驱骋田猎，后车千乘，我得志弗为也。",
         "在彼者，皆我所不为也；在我者，皆古之制也，吾何畏彼哉？”"
       ],
-      "notes": "《孟子》第三十四节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十四节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-33cefc572c63",
@@ -4800,8 +5312,10 @@ export default {
         "孟子曰：“养心莫善于寡欲。",
         "其为人也寡欲，虽有不存焉者，寡矣；其为人也多欲，虽有存焉者，寡矣。”"
       ],
-      "notes": "《孟子》第三十五节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十五节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-866f7e7f18d1",
@@ -4815,8 +5329,10 @@ export default {
         "”曰：“脍炙所同也，羊枣所独也。",
         "讳名不讳姓，姓所同也，名所独也。”"
       ],
-      "notes": "《孟子》第三十六节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十六节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-8c84e542f032",
@@ -4850,8 +5366,10 @@ export default {
         "’君子反经而已矣。",
         "经正，则庶民兴；庶民兴，斯无邪慝矣。”"
       ],
-      "notes": "《孟子》第三十七节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十七节。"
+      ],
+      "appreciation": []
     },
     {
       "id": "9b11ea1dfd91-fa766ba2b4c6",
@@ -4863,8 +5381,10 @@ export default {
         "由文王至于孔子，五百有余岁，若太公望、散宜生，则见而知之；若孔子，则闻而知之。",
         "由孔子而来至于今，百有余岁，去圣人之世，若此其未远也；近圣人之居，若此其甚也，然而无有乎尔，则亦无有乎尔。”"
       ],
-      "notes": "《孟子》第三十八节。",
-      "appreciation": ""
+      "notes": [
+        "《孟子》第三十八节。"
+      ],
+      "appreciation": []
     }
   ]
 }

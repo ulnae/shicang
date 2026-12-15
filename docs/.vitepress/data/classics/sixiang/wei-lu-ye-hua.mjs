@@ -21,8 +21,10 @@ export default {
       "text": [
         "教子弟于幼时，便当有正大光明气象；检身心于平日，不可无忧勤惕厉工夫。"
       ],
-      "notes": "《围炉夜话》第一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-529e61bf6b5f",
@@ -31,8 +33,10 @@ export default {
       "text": [
         "与朋友交游，须将他好处留心学来，方能受益；对圣贤言语，必要我平时照样行去，才算读书。"
       ],
-      "notes": "《围炉夜话》第二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-0b6b4f0ac28b",
@@ -41,8 +45,10 @@ export default {
       "text": [
         "贫无可奈惟求俭，拙亦何妨只要勤。"
       ],
-      "notes": "《围炉夜话》第三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a6d5f26eef1d",
@@ -51,8 +57,10 @@ export default {
       "text": [
         "稳当话，却是平常话，所以听稳当话者不多；本分人，即是快活人，无奈做本分人者甚少。"
       ],
-      "notes": "《围炉夜话》第四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-3567856c6817",
@@ -61,8 +69,10 @@ export default {
       "text": [
         "处事要代人作想，读书须切己用功。"
       ],
-      "notes": "《围炉夜话》第五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-90ad920a7cc0",
@@ -71,8 +81,10 @@ export default {
       "text": [
         "一信字是立身之本，所以人不可无也；一恕字是接物之要，所以终身可行也。"
       ],
-      "notes": "《围炉夜话》第六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-65ea6d592531",
@@ -81,8 +93,10 @@ export default {
       "text": [
         "人皆欲会说话，苏秦乃因会说话而杀身；人皆欲多积财，石崇乃因多积财而丧命。"
       ],
-      "notes": "《围炉夜话》第七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e52fcf5c8ed7",
@@ -91,8 +105,10 @@ export default {
       "text": [
         "教小儿宜严，严气足以平躁气；待小人宜敬，敬心可以化邪心。"
       ],
-      "notes": "《围炉夜话》第八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4f2701c061ad",
@@ -101,8 +117,10 @@ export default {
       "text": [
         "善谋生者，但令长幼内外，勤修恒业，而不必富其家；善处事者，但就是非可否，审定章程，而不必利于己。"
       ],
-      "notes": "《围炉夜话》第九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-58ab90a34d2b",
@@ -112,8 +130,10 @@ export default {
         "名利之不宜得者竟得之，福终为祸；困穷之最难耐者能耐之，苦定回甘。",
         "生资之高在忠信，非关机巧；学业之美在德行，不仅文章。"
       ],
-      "notes": "《围炉夜话》第十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f20dd5090a27",
@@ -122,8 +142,10 @@ export default {
       "text": [
         "风俗日趋于奢淫，靡所底止，安得有敦古朴之君子，力挽江河；人心日丧其廉耻，渐至消亡，安得有讲名节之大人，光争日月。"
       ],
-      "notes": "《围炉夜话》第十一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-213e978d2668",
@@ -132,8 +154,10 @@ export default {
       "text": [
         "人心统耳目官骸，而于百体为君，必随处见神明之宰；人面合眉眼鼻口，以成一字曰苦（两眉为草眼横鼻直而下承口乃苦字也），知终身无安逸之时。"
       ],
-      "notes": "《围炉夜话》第十二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5e235c5f2457",
@@ -142,8 +166,10 @@ export default {
       "text": [
         "伍子胥报父兄之仇，而郢都灭，申包胥救君上之难，而楚国存，可知人心足恃也；秦始皇灭东周之岁，而刘季生，梁武帝灭南齐之年，而侯景降，可知天道好还也。"
       ],
-      "notes": "《围炉夜话》第十三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f5af6a0fbfbd",
@@ -152,8 +178,10 @@ export default {
       "text": [
         "有才必韬藏，如浑金璞玉，暗然而日章也；为学无间断，如流水行云，日进而不已也。"
       ],
-      "notes": "《围炉夜话》第十四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-496ef19367d5",
@@ -165,8 +193,10 @@ export default {
         "贤而多财，则损其志；愚而多财，则益其过。",
         "可知积财以遗子孙，其害无穷也。"
       ],
-      "notes": "《围炉夜话》第十五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a2c3e087d45c",
@@ -178,8 +208,10 @@ export default {
         "人品之不高，总为一利字看不破；学业之不进，总为一懒字丢不开。",
         "德足以感人，而以有德当大权，其感尤速；财足以累己，而以有财处乱世，其累尤深。"
       ],
-      "notes": "《围炉夜话》第十六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-9f948accba84",
@@ -188,8 +220,10 @@ export default {
       "text": [
         "读书无论资性高低，但能勤学好问，凡事思一个所以然，自有义理贯通之日；立身不嫌家世贫贱，但能忠厚老成，所行无一毫苟且处，便为乡党仰望之人。"
       ],
-      "notes": "《围炉夜话》第十七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e15eba622ad2",
@@ -198,8 +232,10 @@ export default {
       "text": [
         "孔子何以恶乡愿，只为他似忠似廉，无非假面孔；孔子何以弃鄙夫，只因他患得患失，尽是俗心肠。"
       ],
-      "notes": "《围炉夜话》第十八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-eb0f5cc63990",
@@ -208,8 +244,10 @@ export default {
       "text": [
         "打算精明，自谓自计，然败祖父之家声者，必此人也；朴实浑厚，初无甚奇，然培子孙之元气者，必此人也。"
       ],
-      "notes": "《围炉夜话》第十九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第十九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b2a21c4de6f7",
@@ -218,8 +256,10 @@ export default {
       "text": [
         "心能辨是非，处事方能决断；人不忘廉耻，立身自不卑污。"
       ],
-      "notes": "《围炉夜话》第二十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-eb515764f190",
@@ -228,8 +268,10 @@ export default {
       "text": [
         "忠有愚忠，孝有愚孝，可知忠孝二字，不是怜俐人做得来；仁有假仁，义有假义，可知仁义两途，不无奸恶人藏其内。"
       ],
-      "notes": "《围炉夜话》第二一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-bb7a379f3f5c",
@@ -238,8 +280,10 @@ export default {
       "text": [
         "权势之徒，虽至亲亦作威福，岂知烟云过眼，已立见其消亡；奸邪之辈，即平地亦起风波，岂知神鬼有灵，不肯听其颠倒。"
       ],
-      "notes": "《围炉夜话》第二二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a7cd9b917e66",
@@ -248,8 +292,10 @@ export default {
       "text": [
         "自家富贵，不着意里，人家富贵，不着眼里，此是何等胸襟；古人忠孝，不离心头，今人忠孝，不离口头，此是何等志量。"
       ],
-      "notes": "《围炉夜话》第二三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-884898b6611a",
@@ -258,8 +304,10 @@ export default {
       "text": [
         "王者不令人放生，而无故却不杀生，则物命可惜也；圣人不责人无过，唯多方诱之改过，庶人心可回也。"
       ],
-      "notes": "《围炉夜话》第二四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ce65c9dde4b5",
@@ -268,8 +316,10 @@ export default {
       "text": [
         "大丈夫处事，论是非，不论祸福；士君子立言，贵平正，尤贵精详。"
       ],
-      "notes": "《围炉夜话》第二五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-30685f4fe382",
@@ -278,8 +328,10 @@ export default {
       "text": [
         "存科名之心者，未必有琴书之乐；讲性命之学者，不可无经济之才。"
       ],
-      "notes": "《围炉夜话》第二六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-bee432b25567",
@@ -289,8 +341,10 @@ export default {
         "泼妇之啼哭怒骂，伎俩要亦无多，唯静而镇之，则自止矣。",
         "谗人之簸弄挑唆，情形虽若甚迫，苟淡而置之，是自消矣。"
       ],
-      "notes": "《围炉夜话》第二七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ad2a9c3e6263",
@@ -299,8 +353,10 @@ export default {
       "text": [
         "肯救人坑坎中，便是活菩萨；能脱身牢笼外，便是大英雄。"
       ],
-      "notes": "《围炉夜话》第二八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d794515d234f",
@@ -309,8 +365,10 @@ export default {
       "text": [
         "气性乖张，多是夭亡之子；语言深刻，终为薄福之人。"
       ],
-      "notes": "《围炉夜话》第二九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-63ed1b929e95",
@@ -319,8 +377,10 @@ export default {
       "text": [
         "志不可不高，志不高，则同流合污，无足有为矣；心不可太大，心太大，则舍近图远，难期有成矣。"
       ],
-      "notes": "《围炉夜话》第三十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-47d679edb66e",
@@ -330,8 +390,10 @@ export default {
         "贫贱非辱，贫贱而谄求于人者为辱；富贵非荣，富贵而利济于世者为荣。",
         "讲大经纶，只是实实落落；有真学问，决不怪怪奇奇。"
       ],
-      "notes": "《围炉夜话》第三一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5f3333e116a8",
@@ -340,8 +402,10 @@ export default {
       "text": [
         "古人比父子为桥梓，比兄弟为花萼，比朋友为芝兰，敦伦者，当即物穷理也；今人称诸生曰秀才，称贡生曰明经，称举人曰孝廉，为士者，当顾名思义也。"
       ],
-      "notes": "《围炉夜话》第三二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5513146a5198",
@@ -351,8 +415,10 @@ export default {
         "父兄有善行，子弟学之或不肖；父兄有恶行，子弟学之则无不肖；可知父兄教子弟，必正其身以率子，无庸徒事言词也。",
         "君子有过行，小人嫉之不能容；君子无过行，小人嫉之亦不能容；可知君子处小人，必平其气以待之，不可稍形激切也。"
       ],
-      "notes": "《围炉夜话》第三三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-1ba90fb35481",
@@ -361,8 +427,10 @@ export default {
       "text": [
         "守身不敢妄为，恐贻羞于父母；创业还须深虑，恐贻害于子孙。"
       ],
-      "notes": "《围炉夜话》第三四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-1b97f973a0dc",
@@ -371,8 +439,10 @@ export default {
       "text": [
         "无论作何等人，总不可有势利气；无论习何等业，总不可有粗浮心。"
       ],
-      "notes": "《围炉夜话》第三五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b503d1ccab0e",
@@ -381,8 +451,10 @@ export default {
       "text": [
         "知道自家是何等身份，则不敢虚骄矣；想到他日是那样下场，则可以发愤矣。"
       ],
-      "notes": "《围炉夜话》第三六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-8f549977f85c",
@@ -392,8 +464,10 @@ export default {
         "常人突遭祸患，可决其再兴，心动于警励也。",
         "大家渐及消亡，难期其复振，势成于因循也。"
       ],
-      "notes": "《围炉夜话》第三七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-20b5e1821f21",
@@ -402,8 +476,10 @@ export default {
       "text": [
         "天地无穷期，生命则有穷期，去一日，便少一日；富贵有定数，学问则无定数，求一分，便得一分。"
       ],
-      "notes": "《围炉夜话》第三八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-8afd45410799",
@@ -412,8 +488,10 @@ export default {
       "text": [
         "处事有何定凭，但求此心过得去；立业无论大小，总要此身做得来。"
       ],
-      "notes": "《围炉夜话》第三九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第三九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-27e31b863734",
@@ -422,8 +500,10 @@ export default {
       "text": [
         "气性不和平，则文章事功，俱无足取；语言多矫饰，则人品心术，尽属可疑。"
       ],
-      "notes": "《围炉夜话》第四十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e5175db00c70",
@@ -432,8 +512,10 @@ export default {
       "text": [
         "误用聪明，何若一生守拙；滥交朋友，不如终日读书。"
       ],
-      "notes": "《围炉夜话》第四一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-052745b9a320",
@@ -442,8 +524,10 @@ export default {
       "text": [
         "看书须放开眼孔，做人要立定脚跟。"
       ],
-      "notes": "《围炉夜话》第四二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a138855967e1",
@@ -453,8 +537,10 @@ export default {
         "严近乎矜，然严是正气，矜是乖气；故持身贵严，而不可矜。",
         "谦似乎谄，然谦是虚心，谄是媚心；故处世贵谦，而不可谄。"
       ],
-      "notes": "《围炉夜话》第四三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-6716de44539a",
@@ -463,8 +549,10 @@ export default {
       "text": [
         "财不患其不得，患财得，而不能善用其财；禄不患其不来，患禄来，而不能无愧其禄。"
       ],
-      "notes": "《围炉夜话》第四四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-893c3c49ea87",
@@ -473,8 +561,10 @@ export default {
       "text": [
         "交朋友增体面，不如交朋友益身心；教子弟求显荣，不如教子弟立品行。"
       ],
-      "notes": "《围炉夜话》第四五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-075e635184ce",
@@ -483,8 +573,10 @@ export default {
       "text": [
         "君子存心，但凭忠信，而妇孺皆敬之如神，所以君子乐得为君子；小人处世，尽设机关，而乡党皆避之若鬼，所以小人枉做了小人。"
       ],
-      "notes": "《围炉夜话》第四六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ced17151339a",
@@ -493,8 +585,10 @@ export default {
       "text": [
         "求个良心管我，留些余地处人。"
       ],
-      "notes": "《围炉夜话》第四七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-0e8b3f9e0fb9",
@@ -503,8 +597,10 @@ export default {
       "text": [
         "一言足以召大祸，故古人守口如瓶，惟恐其覆坠也；一行足以玷终身，故古人饬躬若璧，惟恐有瑕疵也。"
       ],
-      "notes": "《围炉夜话》第四八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4835c9e0c688",
@@ -513,8 +609,10 @@ export default {
       "text": [
         "颜子之不校，孟子之自反，是贤人处横逆之方；子贡之无谄，原思之坐弦，是贤人守贫穷之法。"
       ],
-      "notes": "《围炉夜话》第四九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第四九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-62af82b76435",
@@ -524,8 +622,10 @@ export default {
         "观朱霞，悟其明丽；观白云，悟其卷舒；观山岳，悟得灵奇；观河海，悟其浩瀚，则俯仰间皆文章也。",
         "对绿竹得其虚心；对黄华得其晚节；对松柏得其本性；对芝兰得其幽芳，则游览处皆师友也。"
       ],
-      "notes": "《围炉夜话》第五十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d56dda498ef7",
@@ -534,8 +634,10 @@ export default {
       "text": [
         "行善济人，人遂得以安全，即在我亦为快意；逞奸谋事，事难必其稳重，可惜他徒自坏心。"
       ],
-      "notes": "《围炉夜话》第五一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f01f6dcc3c38",
@@ -544,8 +646,10 @@ export default {
       "text": [
         "不镜于水，而镜于人，则吉凶可鉴也；不蹶于山，而蹶于垤，则细微宜防也。"
       ],
-      "notes": "《围炉夜话》第五二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ec305dcfa4e8",
@@ -554,8 +658,10 @@ export default {
       "text": [
         "凡事谨守规模，必不大错；一生但足衣食，便称小康。"
       ],
-      "notes": "《围炉夜话》第五三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-329193d8d27e",
@@ -564,8 +670,10 @@ export default {
       "text": [
         "十分不耐烦，乃为人大病；一味学吃亏，是处事良方。"
       ],
-      "notes": "《围炉夜话》第五四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ed8762f4f0b7",
@@ -574,8 +682,10 @@ export default {
       "text": [
         "习读书之业，便当知读书之乐；存为善之心，不必邀为善之名。"
       ],
-      "notes": "《围炉夜话》第五五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-319f20d87ee0",
@@ -584,8 +694,10 @@ export default {
       "text": [
         "知往日所往之非，则学日进矣；见世人可取者多，则德日进矣。"
       ],
-      "notes": "《围炉夜话》第五六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a93f0282940e",
@@ -594,8 +706,10 @@ export default {
       "text": [
         "敬他人，即是敬自己；靠自己，胜于靠他人。"
       ],
-      "notes": "《围炉夜话》第五七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-db180b43cb20",
@@ -605,8 +719,10 @@ export default {
         "见人善行，多方赞成；见人过举，多方提醒，此长者待人之道也。",
         "闻人誉言，加意奋勉；闻人谤语，加意警惕，此君子修己之功也。"
       ],
-      "notes": "《围炉夜话》第五八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b02ff0d2682d",
@@ -618,8 +734,10 @@ export default {
         "庸愚足以覆事；精明亦足以覆事。",
         "庸愚之覆事，犹为小咎；而精明之覆事，必见大凶。"
       ],
-      "notes": "《围炉夜话》第五九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第五九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-10f17fe5ebde",
@@ -628,8 +746,10 @@ export default {
       "text": [
         "种田人，改习尘市生涯，定为败路；读书人，干与衙门词讼，便入下流。"
       ],
-      "notes": "《围炉夜话》第六十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-02c0c3ed69ba",
@@ -638,8 +758,10 @@ export default {
       "text": [
         "常思某人境界不及我，某人命运不及我，则可以知足矣；常思某人德业胜于我，某人学问胜于我，则可以自惭矣。"
       ],
-      "notes": "《围炉夜话》第六一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5c69da8e3a50",
@@ -649,8 +771,10 @@ export default {
         "读《论语》公子荆一章，富者可以为法；读《论语》齐景公一章，贫者可以自兴。",
         "舍不得钱，不能为义士；舍不得命，不能为忠臣。"
       ],
-      "notes": "《围炉夜话》第六二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-138c2fac019c",
@@ -659,8 +783,10 @@ export default {
       "text": [
         "富贵易生祸端，必忠厚谦恭，才无大患；衣禄原有定数，必节俭简省，乃可久延。"
       ],
-      "notes": "《围炉夜话》第六三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-545627ffa445",
@@ -669,8 +795,10 @@ export default {
       "text": [
         "作善降祥，不善降殃，可见尘世之间，已分天堂地狱；人同此心，心同此理，可知庸愚之辈，不隔圣域贤关。"
       ],
-      "notes": "《围炉夜话》第六四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-2d170c7df8e3",
@@ -679,8 +807,10 @@ export default {
       "text": [
         "和平处事，勿矫俗以为高；正直居心，勿设机以为智。"
       ],
-      "notes": "《围炉夜话》第六五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-04ba4deb648d",
@@ -689,8 +819,10 @@ export default {
       "text": [
         "君子以名教为乐，岂如嵇阮之逾闲；圣人以悲悯为心，不取沮溺之忘世。"
       ],
-      "notes": "《围炉夜话》第六六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d6adf5cfee68",
@@ -699,8 +831,10 @@ export default {
       "text": [
         "纵容子孙偷安，其后必至耽酒色而败门庭；专教子孙谋利，其后必至争赀财而伤骨肉。"
       ],
-      "notes": "《围炉夜话》第六七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ce47fc8c1ad5",
@@ -709,8 +843,10 @@ export default {
       "text": [
         "谨守父兄教条，沉实谦恭，便是醇潜子弟；不改祖宗成法，忠厚勤俭，定为修久人家。"
       ],
-      "notes": "《围炉夜话》第六八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ec098595af04",
@@ -720,8 +856,10 @@ export default {
         "莲朝开而暮合，至不能合，则将落矣，富贵而无收敛意者，尚其鉴之。",
         "草春荣而冬枯，至于极枯，则又生矣，困穷而有振兴志者，亦如是也。"
       ],
-      "notes": "《围炉夜话》第六九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第六九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-c85ce6213117",
@@ -730,8 +868,10 @@ export default {
       "text": [
         "伐字从戈，矜字从矛，自伐自矜者，可为大戒；仁字从人，义（義）字从我，讲仁讲义者，不必远求。"
       ],
-      "notes": "《围炉夜话》第七十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-566b9540d867",
@@ -740,8 +880,10 @@ export default {
       "text": [
         "家纵贫寒，也须留读书种子；人虽富贵，不可忘稼穑艰辛。"
       ],
-      "notes": "《围炉夜话》第七一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4bf249a69492",
@@ -751,8 +893,10 @@ export default {
         "俭可养廉，觉茅舍竹篱，自饶清趣；静能生悟，即鸟啼花落，都是化机。",
         "一生快活皆庸福，万种艰辛出伟人。"
       ],
-      "notes": "《围炉夜话》第七二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-7003aec28fd4",
@@ -761,8 +905,10 @@ export default {
       "text": [
         "济世虽乏赀财，而存心方便，即称长者；生资虽少智慧，而虑事精详，即是能人。"
       ],
-      "notes": "《围炉夜话》第七三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-2279fd7715a0",
@@ -771,8 +917,10 @@ export default {
       "text": [
         "一室闲居，必常怀振卓心，才有生气；同人聚处，须多说切直话，方见古风。"
       ],
-      "notes": "《围炉夜话》第七四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f3a0220a41b3",
@@ -782,8 +930,10 @@ export default {
         "观周公之不骄不吝，有才何可自矜；观颜子之若无若虚，为学岂容自足。",
         "门户之衰，总由于子孙之骄惰；风俗之坏，多起于富贵之奢淫。"
       ],
-      "notes": "《围炉夜话》第七五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-032ff585677e",
@@ -792,8 +942,10 @@ export default {
       "text": [
         "孝子忠臣，是天地正气所钟，鬼神亦为之呵护；圣经贤传，乃古今命脉所系，人物悉赖以裁成。"
       ],
-      "notes": "《围炉夜话》第七六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-155c1e911b17",
@@ -803,8 +955,10 @@ export default {
         "饱暖人所共羡，然使享一生饱暖，而气昏志惰，岂足有为？",
         "饥寒人所不甘，然必带几分饥寒，则神紧骨坚，乃能任事。"
       ],
-      "notes": "《围炉夜话》第七七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-204b8d6a08fb",
@@ -813,8 +967,10 @@ export default {
       "text": [
         "愁烦中具潇洒襟怀，满抱皆春风和气；暗昧处见光明世界，此心即白日青天。"
       ],
-      "notes": "《围炉夜话》第七八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-28685d876164",
@@ -823,8 +979,10 @@ export default {
       "text": [
         "势利人装腔做调，都只在体面上铺张，可知其百为皆假；虚浮人指东画西，全不向身心内打算，定卜其一事无成。"
       ],
-      "notes": "《围炉夜话》第七九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第七九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-35fd448f3049",
@@ -833,8 +991,10 @@ export default {
       "text": [
         "不忮不求，可想见光明境界；勿忘勿助，是形容涵养功夫。"
       ],
-      "notes": "《围炉夜话》第八十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-0a7c9db5cad6",
@@ -843,8 +1003,10 @@ export default {
       "text": [
         "数虽有定，而君子但求其理，理既得，数亦难违；变固宜防，而君子但守其常，常无失，变亦能御。"
       ],
-      "notes": "《围炉夜话》第八一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-2d464f95ee0b",
@@ -853,8 +1015,10 @@ export default {
       "text": [
         "和为祥气，骄为衰气，相人者不难以一望而知；善是吉星，恶是凶星，推命者岂必因五行而定。"
       ],
-      "notes": "《围炉夜话》第八二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e48eeef47919",
@@ -863,8 +1027,10 @@ export default {
       "text": [
         "人生不可安闲，有恒业，才足收放心；日用必须简省，杜奢端，即以昭俭德。"
       ],
-      "notes": "《围炉夜话》第八三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-fc5e03971761",
@@ -873,8 +1039,10 @@ export default {
       "text": [
         "成大事功，全仗着秤心斗胆，有真气节，才算得铁面铜头。"
       ],
-      "notes": "《围炉夜话》第八四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ce04326077bc",
@@ -883,8 +1051,10 @@ export default {
       "text": [
         "但责己，不责人，此远怨之道也；但信己，不信人，此取败之由也。"
       ],
-      "notes": "《围炉夜话》第八五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-062cbc1957ba",
@@ -893,8 +1063,10 @@ export default {
       "text": [
         "无执滞心，才是通方士；有做作气，便非本色人。"
       ],
-      "notes": "《围炉夜话》第八六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-58646b5b2562",
@@ -903,8 +1075,10 @@ export default {
       "text": [
         "耳目口鼻，皆无知识之辈，全靠者（俗作这）心作主人；身体发肤，总有毁坏之时，要留个名称后世。"
       ],
-      "notes": "《围炉夜话》第八七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e11082086298",
@@ -913,8 +1087,10 @@ export default {
       "text": [
         "有生资，不加学习，气质究难化也；慎大德，不矜细行，形迹终可疑也。"
       ],
-      "notes": "《围炉夜话》第八八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e65b2c1c46b6",
@@ -923,8 +1099,10 @@ export default {
       "text": [
         "世风之狡诈多端，到底忠厚人颠扑不破；末俗以繁华相尚，终觉冷淡处趣味弥长。"
       ],
-      "notes": "《围炉夜话》第八九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第八九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a7de9f598a08",
@@ -933,8 +1111,10 @@ export default {
       "text": [
         "能结交直道朋友，其人必有令名；肯亲近耆德老成，其家必多善事。"
       ],
-      "notes": "《围炉夜话》第九十则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九十则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-0deb427ad7c2",
@@ -943,8 +1123,10 @@ export default {
       "text": [
         "为乡邻解纷争，使得和好如初，即化人之事也；为世俗谈因果，使知报应不爽，亦劝善之方也。"
       ],
-      "notes": "《围炉夜话》第九一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-8eb4bb8f3aeb",
@@ -953,8 +1135,10 @@ export default {
       "text": [
         "发达虽命定，亦由肯做工夫；福寿虽天生，还是多积阴德。"
       ],
-      "notes": "《围炉夜话》第九二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-8d17b477e41d",
@@ -963,8 +1147,10 @@ export default {
       "text": [
         "常存仁孝心，则天下凡不可为者，皆不忍为，所以孝居百行之先；一起邪恶念，则生平极不欲为者，皆不难为，所以淫是万恶之首。"
       ],
-      "notes": "《围炉夜话》第九三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-46fa664cf24b",
@@ -973,8 +1159,10 @@ export default {
       "text": [
         "自奉必减几分方好，处世能退一步为高。"
       ],
-      "notes": "《围炉夜话》第九四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-65511d0e48dd",
@@ -983,8 +1171,10 @@ export default {
       "text": [
         "守分安贫，何等清闲，而好事者，偏自寻烦恼；持盈保泰，总须忍让，而恃强者，乃自取灭亡。"
       ],
-      "notes": "《围炉夜话》第九五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4657eb239fd3",
@@ -993,8 +1183,10 @@ export default {
       "text": [
         "人生境遇无常，须自谋取一吃饭本领；人生光阴易逝，要早定一成器日期。"
       ],
-      "notes": "《围炉夜话》第九六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-1a138920460e",
@@ -1003,8 +1195,10 @@ export default {
       "text": [
         "川学海而至海，故谋道者不可有止心；莠非苗而似苗，故穷理者不可无真见。"
       ],
-      "notes": "《围炉夜话》第九七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-522c142225e4",
@@ -1013,8 +1207,10 @@ export default {
       "text": [
         "守身必谨严，凡足以戕吾身者宜戒之；养心须淡泊，凡足以累吾心者勿为也。"
       ],
-      "notes": "《围炉夜话》第九八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-7cb89e735aed",
@@ -1023,8 +1219,10 @@ export default {
       "text": [
         "人之足传，在有德，不在有位；世所相信，在能行，不在能言。"
       ],
-      "notes": "《围炉夜话》第九九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第九九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ddd4a4b6b36d",
@@ -1033,8 +1231,10 @@ export default {
       "text": [
         "与其使乡党有誉言，不如令乡党无怨言；与其为子孙谋产业，不如教子孙习恒业。"
       ],
-      "notes": "《围炉夜话》第一ＯＯ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一ＯＯ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-8d0a59a43702",
@@ -1043,8 +1243,10 @@ export default {
       "text": [
         "多记先正格言，胸中方有主宰；闲看他人行事，眼前即是规箴。"
       ],
-      "notes": "《围炉夜话》第一Ｏ一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ca366c3ca611",
@@ -1053,8 +1255,10 @@ export default {
       "text": [
         "陶侃运甓官斋，其精勤可企而及也；谢安围棋别墅，其镇定非学而能也。"
       ],
-      "notes": "《围炉夜话》第一Ｏ二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4d95e9d4a790",
@@ -1063,8 +1267,10 @@ export default {
       "text": [
         "但患不肯济人，休患我不能济人；须使人不忍欺我，勿使人不敢欺我。"
       ],
-      "notes": "《围炉夜话》第一Ｏ三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-6dbd3e5052d6",
@@ -1073,8 +1279,10 @@ export default {
       "text": [
         "何谓享福之才，能读书者便是；何谓创家之人，能教子者便是。"
       ],
-      "notes": "《围炉夜话》第一Ｏ四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d84062025f44",
@@ -1084,8 +1292,10 @@ export default {
         "子弟天性未漓，教易入也，则体孔子之言以劳之（爱之能勿劳乎），勿溺爱以长其自肆之心。",
         "子弟习气已坏，教难行也，则守孟子之言以养之（中也养不中，才也养不才），勿轻弃以绝其自新之路。"
       ],
-      "notes": "《围炉夜话》第一Ｏ五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5dfe04ffee7d",
@@ -1094,8 +1304,10 @@ export default {
       "text": [
         "忠实而无才，尚可立功，心志专一也；忠实而无识，必至偾事，意见多偏也。"
       ],
-      "notes": "《围炉夜话》第一Ｏ六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d8c790214d4e",
@@ -1104,8 +1316,10 @@ export default {
       "text": [
         "人虽无艰难之时，却不可忘艰难之境；世虽有侥幸之事，断不可存侥幸之心。"
       ],
-      "notes": "《围炉夜话》第一Ｏ七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-24bd5d84d8d8",
@@ -1114,8 +1328,10 @@ export default {
       "text": [
         "心静则明，水止乃能照物；品超斯远，云飞而不碍空。"
       ],
-      "notes": "《围炉夜话》第一Ｏ八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b3f3f2284a8f",
@@ -1124,8 +1340,10 @@ export default {
       "text": [
         "清贫乃读书人顺境，节俭即种田人丰年。"
       ],
-      "notes": "《围炉夜话》第一Ｏ九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一Ｏ九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-7d1541015899",
@@ -1135,8 +1353,10 @@ export default {
         "正而过则迂，直而过则拙，故迂拙之人，犹不失为正直。",
         "高或入于虚，华或入于浮，而虚浮之士，究难指为高华。"
       ],
-      "notes": "《围炉夜话》第一一Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-96c0445913c4",
@@ -1145,8 +1365,10 @@ export default {
       "text": [
         "人知佛老为异端，不知凡背乎经常者，皆异端也；人知杨墨为邪说，不知凡涉于虚诞者，皆邪说也。"
       ],
-      "notes": "《围炉夜话》第一一一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b7dc93160d49",
@@ -1155,8 +1377,10 @@ export default {
       "text": [
         "图功未晚，亡羊尚可补牢；浮慕无成，羡鱼何如结网。"
       ],
-      "notes": "《围炉夜话》第一一二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-820f8e06ee5b",
@@ -1165,8 +1389,10 @@ export default {
       "text": [
         "道本足于身，切实求来，则常若不足矣；境难足于心，尽行放下，则未有不足矣。"
       ],
-      "notes": "《围炉夜话》第一一三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-9668f296299b",
@@ -1176,8 +1402,10 @@ export default {
         "读书不下苦功，妄想显荣，岂有此理？",
         "为人全无好处，欲邀福庆，从何得来？"
       ],
-      "notes": "《围炉夜话》第一一四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d7bfc35dc539",
@@ -1186,8 +1414,10 @@ export default {
       "text": [
         "才觉己有不是，便决意改图，此立志为君子也；明知人议其非，偏肆行无忌，此甘心为小人也。"
       ],
-      "notes": "《围炉夜话》第一一五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f9dbae5d2ec7",
@@ -1196,8 +1426,10 @@ export default {
       "text": [
         "淡中交耐久，静里寿延长。"
       ],
-      "notes": "《围炉夜话》第一一六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ebb08332d445",
@@ -1206,8 +1438,10 @@ export default {
       "text": [
         "凡遇事物突来，必熟思审处，恐贻后悔；不幸家庭衅起，须忍让曲全，勿失旧欢。"
       ],
-      "notes": "《围炉夜话》第一一七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d126ac24864b",
@@ -1216,8 +1450,10 @@ export default {
       "text": [
         "聪明勿使外散，古人有纩以塞耳，旒以蔽目者矣；耕读何妨兼营，古人有出而负耒，入而横经者矣。"
       ],
-      "notes": "《围炉夜话》第一一八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-11ace855626d",
@@ -1226,8 +1462,10 @@ export default {
       "text": [
         "身不饥寒，天未尝负我；学无长进，我何以对天。"
       ],
-      "notes": "《围炉夜话》第一一九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一一九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b1f2eaf3f96f",
@@ -1236,8 +1474,10 @@ export default {
       "text": [
         "不与人争得失，惟求己有知能。"
       ],
-      "notes": "《围炉夜话》第一二Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-2db2c6c8c723",
@@ -1246,8 +1486,10 @@ export default {
       "text": [
         "为人循矩度，而不见精神，则登场之傀儡也；做事守章程，而不知权变，则依样之葫芦也。"
       ],
-      "notes": "《围炉夜话》第一二一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e144e72d5ee0",
@@ -1256,8 +1498,10 @@ export default {
       "text": [
         "文章是山水化境，富贵乃烟云幻形。"
       ],
-      "notes": "《围炉夜话》第一二二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e24f8a91a83a",
@@ -1266,8 +1510,10 @@ export default {
       "text": [
         "郭林宗为人伦之鉴，多在细微处留心；王彦方化乡里之风，是从德义中立脚。"
       ],
-      "notes": "《围炉夜话》第一二三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-c2f2f5a7e8fe",
@@ -1276,8 +1522,10 @@ export default {
       "text": [
         "天下无憨人，岂可妄行欺诈；世上皆苦人，何能独享安闲。"
       ],
-      "notes": "《围炉夜话》第一二四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a5411b178643",
@@ -1286,8 +1534,10 @@ export default {
       "text": [
         "甘受人欺，定非懦弱；自谓予智，终是糊涂。"
       ],
-      "notes": "《围炉夜话》第一二五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-26f0162d326e",
@@ -1296,8 +1546,10 @@ export default {
       "text": [
         "漫夸富贵显荣，功德文章，要可传诸后世；任教声名煊赫，人品心术，不能瞒过史官。"
       ],
-      "notes": "《围炉夜话》第一二六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e3853dc8f534",
@@ -1306,8 +1558,10 @@ export default {
       "text": [
         "神传于目，而目则有胞，闭之可以养神也；祸出于口，而口则有唇，阖之可以防祸也。"
       ],
-      "notes": "《围炉夜话》第一二七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-61027737a707",
@@ -1316,8 +1570,10 @@ export default {
       "text": [
         "富家惯习骄奢，最难教子；寒士欲谋生活，还是读书。"
       ],
-      "notes": "《围炉夜话》第一二八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5c23b5e14a5f",
@@ -1326,8 +1582,10 @@ export default {
       "text": [
         "人犯一苟字，便不能振；人犯一俗字，便不可医。"
       ],
-      "notes": "《围炉夜话》第一二九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一二九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f09ca89f3ba8",
@@ -1336,8 +1594,10 @@ export default {
       "text": [
         "有不可及之志，必有不可及之功；有不忍言之心，必有不忍言之祸。"
       ],
-      "notes": "《围炉夜话》第一三Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-fa1d5c88c21e",
@@ -1346,8 +1606,10 @@ export default {
       "text": [
         "事当难处之时，只让退一步，便容易处矣；功到将成之候，若放松一着，便不能成矣。"
       ],
-      "notes": "《围炉夜话》第一三一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d2600211ea2f",
@@ -1356,8 +1618,10 @@ export default {
       "text": [
         "无财非贫，无学乃为贫；无位非贱，无耻乃为贱；无年非夭，无述乃为夭；无子非孤，无德乃为孤。"
       ],
-      "notes": "《围炉夜话》第一三二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-07cf78e72c35",
@@ -1366,8 +1630,10 @@ export default {
       "text": [
         "知过能改，便是圣人之徒；恶恶太严，终为君子之病。"
       ],
-      "notes": "《围炉夜话》第一三三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ddf9b176a470",
@@ -1376,8 +1642,10 @@ export default {
       "text": [
         "士必以诗书为性命，人须从孝悌立根基。"
       ],
-      "notes": "《围炉夜话》第一三四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4cac9b71cd01",
@@ -1386,8 +1654,10 @@ export default {
       "text": [
         "德泽太薄，家有好事，未必是好事，得意者何可自矜；天道最公，人能苦心，断不负苦心，为善者须当自信。"
       ],
-      "notes": "《围炉夜话》第一三五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-882d6492c722",
@@ -1396,8 +1666,10 @@ export default {
       "text": [
         "把自己太看高了，便不能长进；把自己太看低了，便不能振兴。"
       ],
-      "notes": "《围炉夜话》第一三六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a3a989d9772d",
@@ -1406,8 +1678,10 @@ export default {
       "text": [
         "古今有为之士，皆不轻为之士，乡党好事之人，必非晓事之人。"
       ],
-      "notes": "《围炉夜话》第一三七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-94fec1fa4f82",
@@ -1416,8 +1690,10 @@ export default {
       "text": [
         "偶缘为善受累，遂无意为善，是因噎废食也；明识有过当规，却讳言有过，是讳疾忌医也。"
       ],
-      "notes": "《围炉夜话》第一三八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4c8593a932d6",
@@ -1426,8 +1702,10 @@ export default {
       "text": [
         "宾入幕中，皆沥胆披肝之士；客登座上，无焦头烂额之人。"
       ],
-      "notes": "《围炉夜话》第一三九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一三九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-9653d90d86af",
@@ -1436,8 +1714,10 @@ export default {
       "text": [
         "地无余利，人无余力，是种田两句要言；心不外驰，气不久浮，是读书两句真诀。"
       ],
-      "notes": "《围炉夜话》第一四Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-683bd0c9b036",
@@ -1446,8 +1726,10 @@ export default {
       "text": [
         "成就人才，即是栽培子弟；暴殄天物，自应折磨儿孙。"
       ],
-      "notes": "《围炉夜话》第一四一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-32af27e7c486",
@@ -1457,8 +1739,10 @@ export default {
         "和气迎人，平情应物。",
         "抗心希古，藏器待时。"
       ],
-      "notes": "《围炉夜话》第一四二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-951b4066739e",
@@ -1467,8 +1751,10 @@ export default {
       "text": [
         "矮板凳，且坐着；好光阴，莫错过。"
       ],
-      "notes": "《围炉夜话》第一四三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-2a2f21e03703",
@@ -1478,8 +1764,10 @@ export default {
         "天地生人，都有一个良心；苟丧此良心，则其去禽兽不远矣。",
         "圣贤教人，总是一条正路；若舍此正路，则常行荆棘中矣。"
       ],
-      "notes": "《围炉夜话》第一四四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-db8e42e453cf",
@@ -1491,8 +1779,10 @@ export default {
         "古之言忧者，必曰天下忧，廓庙忧。",
         "可知当大任者，其心良苦。"
       ],
-      "notes": "《围炉夜话》第一四五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b9b965b6a337",
@@ -1501,8 +1791,10 @@ export default {
       "text": [
         "天虽好生，亦难救求死之人；人能造福，即可邀悔祸之天。"
       ],
-      "notes": "《围炉夜话》第一四六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-363f3c3d9aea",
@@ -1512,8 +1804,10 @@ export default {
         "薄族者，必无好儿孙；薄师者，必无佳子弟，君所见亦多矣。",
         "恃力者，忽逢真敌手；恃势者，忽逢大对头，人所料不及也。"
       ],
-      "notes": "《围炉夜话》第一四七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-8925f2e73e28",
@@ -1522,8 +1816,10 @@ export default {
       "text": [
         "为学不外静敬二字，教人先去骄惰二字。"
       ],
-      "notes": "《围炉夜话》第一四八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5213cbdbf355",
@@ -1532,8 +1828,10 @@ export default {
       "text": [
         "人得一知己，须对知己而无惭；士既多读书，必求读书而有用。"
       ],
-      "notes": "《围炉夜话》第一四九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一四九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a79c25425573",
@@ -1542,8 +1840,10 @@ export default {
       "text": [
         "以直道教人，人即不从，而自反无愧，切勿曲以求容也；以诚心待人，人或不谅，而历久自明，不必急于求白也。"
       ],
-      "notes": "《围炉夜话》第一五Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-191f19ac8c5b",
@@ -1552,8 +1852,10 @@ export default {
       "text": [
         "粗粝能甘，必是有为之士；纷华不染，方称杰出之人。"
       ],
-      "notes": "《围炉夜话》第一五一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5528575d98e4",
@@ -1562,8 +1864,10 @@ export default {
       "text": [
         "性情执拗之人，不可与谋事也；机趣流通之士，始可与言文也。"
       ],
-      "notes": "《围炉夜话》第一五二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-0cb9828c1c6f",
@@ -1572,8 +1876,10 @@ export default {
       "text": [
         "不必于世事件件皆能，惟求与古人心心相印。"
       ],
-      "notes": "《围炉夜话》第一五三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-06394f11964a",
@@ -1582,8 +1888,10 @@ export default {
       "text": [
         "夙夜所为，得毋抱惭于衾影；光阴已逝，尚期收效于桑榆。"
       ],
-      "notes": "《围炉夜话》第一五四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a058c4923241",
@@ -1592,8 +1900,10 @@ export default {
       "text": [
         "念祖考创家基，不知栉风沐雨，受多少苦辛，才能足食足衣，以贻后世；为子孙计长久，除却读书耕田，恐别无生活，总期克勤克俭，毋负先人。"
       ],
-      "notes": "《围炉夜话》第一五五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f91c6937d2c6",
@@ -1602,8 +1912,10 @@ export default {
       "text": [
         "但作里中不可少之人，便为于世有济；必使身后有可传之事，方为此生不虚。"
       ],
-      "notes": "《围炉夜话》第一五六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-6c5166641e65",
@@ -1612,8 +1924,10 @@ export default {
       "text": [
         "齐家先修身，言行不可不慎；读书在明理，识见不可不高。"
       ],
-      "notes": "《围炉夜话》第一五七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-44301c294258",
@@ -1623,8 +1937,10 @@ export default {
         "桃实之肉暴于外，不自吝惜，人得取而食之；食之而种其核，犹饶生气焉，此可见积善者有余庆也。",
         "粟实之肉秘于内，深自防护，人乃剖而食之；食之而弃其壳，绝无生理矣，此可知多藏者必厚亡也。"
       ],
-      "notes": "《围炉夜话》第一五八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-0ed97723f4cc",
@@ -1633,8 +1949,10 @@ export default {
       "text": [
         "求备之心，可用之以修身，不可用之以接物；知足之心，可用之以处境，不可用之以读书。"
       ],
-      "notes": "《围炉夜话》第一五九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一五九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-3e49812dda6e",
@@ -1643,8 +1961,10 @@ export default {
       "text": [
         "有守虽无所展布，而其节不挠，故与有猷有为而并重；立言即未经起行，而于人有益，故与立功立德而并传。"
       ],
-      "notes": "《围炉夜话》第一六Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-6a5439aecc86",
@@ -1653,8 +1973,10 @@ export default {
       "text": [
         "遇老成人，便肯殷殷求教，则向善必笃也；听切实话，觉得津津有味，则进德可期也。"
       ],
-      "notes": "《围炉夜话》第一六一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-0b1bf4042080",
@@ -1663,8 +1985,10 @@ export default {
       "text": [
         "有真性情，须有真涵养：有大识见，乃有大文章。"
       ],
-      "notes": "《围炉夜话》第一六二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-13797de32189",
@@ -1673,8 +1997,10 @@ export default {
       "text": [
         "为善之端无尽，只讲一让字，便人人可行；立身之道何穷，只得一敬字，便事事皆整。"
       ],
-      "notes": "《围炉夜话》第一六三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-109cf7099ec7",
@@ -1684,8 +2010,10 @@ export default {
         "自己所行之是非，尚不能知，安望知人？",
         "古人以往之得失，且不必论，但须记己。"
       ],
-      "notes": "《围炉夜话》第一六四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-7dfddc39fa3f",
@@ -1694,8 +2022,10 @@ export default {
       "text": [
         "治术必本儒术者，念念皆仁厚也；今人不及古人者，事事皆虚浮也。"
       ],
-      "notes": "《围炉夜话》第一六五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-dc17057ab074",
@@ -1704,8 +2034,10 @@ export default {
       "text": [
         "莫大之祸，起于须臾之不忍，不可不谨。"
       ],
-      "notes": "《围炉夜话》第一六六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-88504273b47b",
@@ -1715,8 +2047,10 @@ export default {
         "家之长幼，皆倚赖于我，我亦尝体其情否也？",
         "士之衣食，皆取资于人，人亦曾受其益否也？"
       ],
-      "notes": "《围炉夜话》第一六七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b75ca0d09dd7",
@@ -1725,8 +2059,10 @@ export default {
       "text": [
         "富不肯读书，贵不肯积德，错过可惜也；少不肯事长，愚不肯亲贤，不祥莫大焉！"
       ],
-      "notes": "《围炉夜话》第一六八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-9cc538d202c8",
@@ -1735,8 +2071,10 @@ export default {
       "text": [
         "自虞廷立五伦为教，然后天下有大经；自紫阳集四子成书，然后天下有正学。"
       ],
-      "notes": "《围炉夜话》第一六九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一六九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-678191efad9c",
@@ -1745,8 +2083,10 @@ export default {
       "text": [
         "意趣清高，利禄不能动也；志量远大，富贵不能淫也。"
       ],
-      "notes": "《围炉夜话》第一七Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-303afbdee610",
@@ -1755,8 +2095,10 @@ export default {
       "text": [
         "最不幸者，为势家女作翁姑；最难处者，为富家儿作师友。"
       ],
-      "notes": "《围炉夜话》第一七一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-6948ddce5bba",
@@ -1765,8 +2107,10 @@ export default {
       "text": [
         "钱能福人，亦能祸人，有钱者不可不知；药能生人，亦能杀人，用药者不可不慎。"
       ],
-      "notes": "《围炉夜话》第一七二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-bec5a674f27b",
@@ -1775,8 +2119,10 @@ export default {
       "text": [
         "凡事勿徒委于人，必身体力行，方能有济；凡事不可执于己，必集思广益，乃罔后艰。"
       ],
-      "notes": "《围炉夜话》第一七三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-6795efdded3a",
@@ -1785,8 +2131,10 @@ export default {
       "text": [
         "耕读固是良谋，必工课无荒，乃能成其业；仕宦虽称贵显，若官箴有玷，亦未见其荣。"
       ],
-      "notes": "《围炉夜话》第一七四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-dbe46b04743e",
@@ -1795,8 +2143,10 @@ export default {
       "text": [
         "儒者多文为富，其文非时文也；君子疾名不称，其名非科名也。"
       ],
-      "notes": "《围炉夜话》第一七五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-557806c14311",
@@ -1805,8 +2155,10 @@ export default {
       "text": [
         "博学笃志，切问近思，此八字是收放心的工夫；神闲气静，智深勇沉，此八字是干大事的本领。"
       ],
-      "notes": "《围炉夜话》第一七六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-237f4eafd497",
@@ -1817,8 +2169,10 @@ export default {
         "凡事肯规我之过者是也；何者为小人？",
         "凡事必徇己之私者是也。"
       ],
-      "notes": "《围炉夜话》第一七七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4274a70ec518",
@@ -1827,8 +2181,10 @@ export default {
       "text": [
         "待人宜宽，惟待子孙不可宽；行礼宜厚，惟行嫁娶不必厚。"
       ],
-      "notes": "《围炉夜话》第一七八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ab659b6bb8f9",
@@ -1837,8 +2193,10 @@ export default {
       "text": [
         "事但观其已然，便可知其未然；人必尽其当然，乃可听其自然。"
       ],
-      "notes": "《围炉夜话》第一七九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一七九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d97ae654a53d",
@@ -1847,8 +2205,10 @@ export default {
       "text": [
         "观规模之大小，可以知事业之高卑；察德泽之浅深，可以知门祚之久暂。"
       ],
-      "notes": "《围炉夜话》第一八Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-9bfea2ba2cc5",
@@ -1857,8 +2217,10 @@ export default {
       "text": [
         "义之中有利，而尚义之君子，初非计及于利也；利之中有害，而趋利之小人，并不顾其为害也。"
       ],
-      "notes": "《围炉夜话》第一八一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5473a9780555",
@@ -1867,8 +2229,10 @@ export default {
       "text": [
         "小心谨慎者，必善其后，畅则无咎也；高自位置者，难保其终，亢则有悔也。"
       ],
-      "notes": "《围炉夜话》第一八二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5a92aab9770a",
@@ -1878,8 +2242,10 @@ export default {
         "耕所以养生，读所以明道，此耕读之本原也，而后世乃假以谋富贵矣。",
         "衣取其蔽体，食取其充饥，此衣食之实用也，而时人乃藉以逞豪奢矣。"
       ],
-      "notes": "《围炉夜话》第一八三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4fba937484bf",
@@ -1889,8 +2255,10 @@ export default {
         "人皆欲贵也，请问一官到手，怎样施行？",
         "人皆欲富也，且问万贯缠腰，如何布置？"
       ],
-      "notes": "《围炉夜话》第一八四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-44878c69a2a9",
@@ -1899,8 +2267,10 @@ export default {
       "text": [
         "文、行、忠、信，孔子立教之目也，今惟教以文而已；志道、据德、依仁、游艺，孔门为学之序也，今但学其艺而已。"
       ],
-      "notes": "《围炉夜话》第一八五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b36e6eb475fd",
@@ -1909,8 +2279,10 @@ export default {
       "text": [
         "隐微之衍，即干宪典，所以君子怀刑也；技艺之末，无益身心，所以君子务本也。"
       ],
-      "notes": "《围炉夜话》第一八六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-2d370f6e058f",
@@ -1919,8 +2291,10 @@ export default {
       "text": [
         "士既知学，还恐学而无恒；人不患贫，只要贫而有志。"
       ],
-      "notes": "《围炉夜话》第一八七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-8e34dd86c3f1",
@@ -1929,8 +2303,10 @@ export default {
       "text": [
         "用功于内者，必于外无所求；饰美于外者，必其中无所有。"
       ],
-      "notes": "《围炉夜话》第一八八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-78c081a0a996",
@@ -1939,8 +2315,10 @@ export default {
       "text": [
         "盛衰之机，虽关气运，而有心者必贵诸人谋；性命之理，固极精微，而讲学者必求其实用。"
       ],
-      "notes": "《围炉夜话》第一八九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一八九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-aba1aade4c6b",
@@ -1949,8 +2327,10 @@ export default {
       "text": [
         "鲁如曾子，于道独得其传，可知资性不足限人也；贫如颜子，其乐不因以改，可知境遇不足困人也。"
       ],
-      "notes": "《围炉夜话》第一九Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-46e533db36cb",
@@ -1959,8 +2339,10 @@ export default {
       "text": [
         "敦厚之人，始可托大事，故安刘氏者，必绛侯也；谨慎之人，方能成大功，故兴汉室者，必武侯也。"
       ],
-      "notes": "《围炉夜话》第一九一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-85d309a8d38d",
@@ -1969,8 +2351,10 @@ export default {
       "text": [
         "以汉高祖之英明，知吕后必杀戚姬，而不能救止，盖其祸已成也；以陶朱公智计，知长男必杀仲子，而不能保全，殆其罪难宥乎？"
       ],
-      "notes": "《围炉夜话》第一九二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-d10e724f9661",
@@ -1979,8 +2363,10 @@ export default {
       "text": [
         "处世以忠厚人为法，传家得勤俭意便佳。"
       ],
-      "notes": "《围炉夜话》第一九三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-473a84dcb7f8",
@@ -1989,8 +2375,10 @@ export default {
       "text": [
         "紫阳补大学格致之章，恐人误入虚无，而必使之即物穷理，所以维正教也；阳明取孟子良知之说，恐人徒事记诵，而必使之反己省心，所以救末流也。"
       ],
-      "notes": "《围炉夜话》第一九四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-a651c4344a39",
@@ -2000,8 +2388,10 @@ export default {
         "人称我善良，则喜；称我凶恶，则怒；此可见凶恶非美名也，即当立志为善良。",
         "我见人醇谨，则爱，见人浮躁，则恶；此可见浮躁非佳士也，何不反身为醇谨？"
       ],
-      "notes": "《围炉夜话》第一九五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-c6f1d96a03d2",
@@ -2010,8 +2400,10 @@ export default {
       "text": [
         "处事宜宽平，而不可有松散之弊；持身贵严厉，而不可有激切之形。"
       ],
-      "notes": "《围炉夜话》第一九六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-f85430e94470",
@@ -2022,8 +2414,10 @@ export default {
         "人有性理，天以五常赋之；人有形质，地以六谷养之。",
         "是天地且厚人之生也，而可自薄乎？"
       ],
-      "notes": "《围炉夜话》第一九七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-3a8aa717739e",
@@ -2033,8 +2427,10 @@ export default {
         "人之生也直，人苟欲生，必全其直；贫者士之常，士不安贫，乃反其常。",
         "进食需箸，而箸亦只悉随其操纵所使，于此可悟用人之方；作书需笔；而笔不能必其字画之工，于此可悟求己之理。"
       ],
-      "notes": "《围炉夜话》第一九八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-617466bb87ff",
@@ -2044,8 +2440,10 @@ export default {
         "家之富厚者，积田产以遗子孙，子孙未必能保；不如广积阴功，使天眷其德，或可少延。",
         "家之贫穷者，谋奔走以给衣食，衣食未必能充；何若自谋本业，知民生在勤，定当有济。"
       ],
-      "notes": "《围炉夜话》第一九九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第一九九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5914f5e15c87",
@@ -2054,8 +2452,10 @@ export default {
       "text": [
         "言不可尽信，必揆诸理；事未可遽行，必问诸心。"
       ],
-      "notes": "《围炉夜话》第二ＯＯ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二ＯＯ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-705abdd90b4e",
@@ -2064,8 +2464,10 @@ export default {
       "text": [
         "兄弟相师友，天伦之乐莫大焉；闺门若朝廷，家法之严可知也。"
       ],
-      "notes": "《围炉夜话》第二Ｏ一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-82d6002ea412",
@@ -2074,8 +2476,10 @@ export default {
       "text": [
         "友以成德也，人而无友，则孤陋寡闻，德不能成矣；学以愈愚也，人而不学，则昏昧无知，愚不能愈矣。"
       ],
-      "notes": "《围炉夜话》第二Ｏ二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-993516bc8c6a",
@@ -2084,8 +2488,10 @@ export default {
       "text": [
         "明犯国法，罪累岂能幸逃；白得人财，赔偿还要加倍。"
       ],
-      "notes": "《围炉夜话》第二Ｏ三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-eadf8219b50d",
@@ -2094,8 +2500,10 @@ export default {
       "text": [
         "浪子回头，仍不惭为君子；贵人失足，便贻笑于庸人。"
       ],
-      "notes": "《围炉夜话》第二Ｏ四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b10f2c13af28",
@@ -2104,8 +2512,10 @@ export default {
       "text": [
         "饮食男女，人之大欲存焉，然人欲既胜，天理或亡；故有道之士，必使饮食有节，男女有别。"
       ],
-      "notes": "《围炉夜话》第二Ｏ五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-845bf37e874c",
@@ -2115,8 +2525,10 @@ export default {
         "东坡《志林》有云：“人生耐贫贱易，耐富贵难；安勤苦易，安闲散难；忍疼易，忍痒难；能耐富贵，安闲散，忍痒者，必有道之士也。",
         "”余谓如此精爽之论，足以发人深省，正可于朋友聚会时，述之以助清谈。"
       ],
-      "notes": "《围炉夜话》第二Ｏ六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-e91d37bd5698",
@@ -2126,8 +2538,10 @@ export default {
         "余最爱草庐日录有句云：“澹如秋水贫中味，和若春风静后功。",
         "”读之觉矜平躁释，意味深长。"
       ],
-      "notes": "《围炉夜话》第二Ｏ七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-50dcf90d8a91",
@@ -2138,8 +2552,10 @@ export default {
         "然岂独用兵为然哉？",
         "凡人事之成败，皆当作如是观。"
       ],
-      "notes": "《围炉夜话》第二Ｏ八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-49349d6f9f69",
@@ -2149,8 +2565,10 @@ export default {
         "凡人世险奇之事，决不可为，或为之而幸获其利，特偶然耳，不可视为常然也。",
         "可以为常者，必其平淡无奇，如耕田读书之类是也。"
       ],
-      "notes": "《围炉夜话》第二Ｏ九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二Ｏ九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-5b9923011ba8",
@@ -2160,8 +2578,10 @@ export default {
         "忧先于事故能无忧，事至而忧无救于事，此唐史李绛语也。",
         "其警人之意深矣，可书以揭诸座右。"
       ],
-      "notes": "《围炉夜话》第二一Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-cd677beb66f7",
@@ -2171,8 +2591,10 @@ export default {
         "尧舜大圣，而生朱均；瞽鲧至愚，而生舜禹；揆以馀广馀殃之理，似觉难凭。",
         "然尧舜之圣，初未尝因朱均而灭；瞽鲧之愚，亦不能因舜禹而掩，所以人贵自立也。"
       ],
-      "notes": "《围炉夜话》第二一一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一一则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-ce01ed087dd8",
@@ -2183,8 +2605,10 @@ export default {
         "又况静能延寿，敬则日强，为学之功在是，养生之道亦在是，静敬之益人大矣哉！",
         "学者可不务乎？"
       ],
-      "notes": "《围炉夜话》第二一二则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一二则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-2df59f8bc60c",
@@ -2198,8 +2622,10 @@ export default {
         "是知吉凶在人，圣人之垂戒深矣。",
         "人诚能作内而不作外，用静而不用作，循分守常，斯亦安往而不吉哉！"
       ],
-      "notes": "《围炉夜话》第二一三则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一三则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-4400d682b0a7",
@@ -2208,8 +2634,10 @@ export default {
       "text": [
         "每见勤苦之人绝无痨疾，显达之士多出寒门，此亦盈虚消长之机，自然之理也。"
       ],
-      "notes": "《围炉夜话》第二一四则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一四则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-806965cebd38",
@@ -2218,8 +2646,10 @@ export default {
       "text": [
         "欲利己，便是害己；肯下人，终能上人。"
       ],
-      "notes": "《围炉夜话》第二一五则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一五则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-744375a9f7c5",
@@ -2228,8 +2658,10 @@ export default {
       "text": [
         "古之克孝者多矣，独称虞舜为大孝，盖能为其难也；古之有才者众矣，独称周公为美才，盖能本于德也。"
       ],
-      "notes": "《围炉夜话》第二一六则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一六则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-7ad27ed4fd9f",
@@ -2238,8 +2670,10 @@ export default {
       "text": [
         "不能缩头者，且休缩头；可以放手者，便须放手。"
       ],
-      "notes": "《围炉夜话》第二一七则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一七则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-b95cba7abf68",
@@ -2248,8 +2682,10 @@ export default {
       "text": [
         "居易俟命，见危授命，言命者总不外顺受其正；木讷近仁，巧令鲜仁，求仁者即可知从入之方。"
       ],
-      "notes": "《围炉夜话》第二一八则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一八则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-1877b80dda6c",
@@ -2258,8 +2694,10 @@ export default {
       "text": [
         "见小利，不能立大功；存私心，不能谋公事。"
       ],
-      "notes": "《围炉夜话》第二一九则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二一九则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-60bb602a950e",
@@ -2268,8 +2706,10 @@ export default {
       "text": [
         "正己为率人之本，守成念创业之艰。"
       ],
-      "notes": "《围炉夜话》第二二Ｏ则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二二Ｏ则。"
+      ],
+      "appreciation": []
     },
     {
       "id": "fe9dbf577c06-039999c7d36f",
@@ -2278,8 +2718,10 @@ export default {
       "text": [
         "在世无过百年，总要作好人，存好心，留个后代榜样；谋生各有恒业，哪得管闲事，说闲话，荒我正经工夫。"
       ],
-      "notes": "《围炉夜话》第二二一则。",
-      "appreciation": ""
+      "notes": [
+        "《围炉夜话》第二二一则。"
+      ],
+      "appreciation": []
     }
   ]
 }

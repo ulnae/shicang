@@ -30,8 +30,10 @@ export default {
         "和也者，天下之达道也。",
         "致中和，天地位焉，万物育焉。"
       ],
-      "notes": "《中庸》第一章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-e3e5f1ceee46",
@@ -42,8 +44,10 @@ export default {
         "“君子之中庸也，君子而时中。",
         "小人之反（有书作“小人之反中庸也”，也有书作“小人之中庸也”）中庸也，小人而无忌惮也。”"
       ],
-      "notes": "《中庸》第二章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-ccf09bdd18e1",
@@ -53,8 +57,10 @@ export default {
         "子曰：“中庸其至矣乎！",
         "民鲜能久矣。”"
       ],
-      "notes": "《中庸》第三章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-11dc5074ebad",
@@ -66,8 +72,10 @@ export default {
         "“人莫不饮食也。",
         "鲜能知味也。”"
       ],
-      "notes": "《中庸》第四章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-c5ee17683680",
@@ -76,8 +84,10 @@ export default {
       "text": [
         "子曰：“道其不行矣夫。”"
       ],
-      "notes": "《中庸》第五章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-f7b524beb85e",
@@ -87,8 +97,10 @@ export default {
         "子曰：“舜其大知也与！",
         "舜好问而好察迩言，隐恶而扬善，执其两端，用其中于民，其斯以为舜乎！”"
       ],
-      "notes": "《中庸》第六章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-4b7ee7934fb0",
@@ -97,8 +109,10 @@ export default {
       "text": [
         "子曰：“人皆曰‘予知’，驱而纳诸罟擭陷阱之中，而莫之知辟也；人皆曰‘予知’，择乎中庸，而不能期月守也。”"
       ],
-      "notes": "《中庸》第七章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-881998e0c1d1",
@@ -107,8 +121,10 @@ export default {
       "text": [
         "子曰：“回之为人也：择乎中庸，得一善，则拳拳服膺而弗失之矣。”"
       ],
-      "notes": "《中庸》第八章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-bdcfbec290c5",
@@ -117,8 +133,10 @@ export default {
       "text": [
         "子曰：“天下国家可均也，爵禄可辞也，白刃可蹈也，中庸不可能也。”"
       ],
-      "notes": "《中庸》第九章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-7b93f8843c33",
@@ -136,8 +154,10 @@ export default {
         "国有道，不变塞焉，强哉矫。",
         "国无道，至死不变，强哉矫。”"
       ],
-      "notes": "《中庸》第十章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-ada4a1d3b9fc",
@@ -149,8 +169,10 @@ export default {
         "君子依乎中庸，遁世不见知而不悔。",
         "唯圣者能之。”"
       ],
-      "notes": "《中庸》第十一章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-f6f9540b6d53",
@@ -166,8 +188,10 @@ export default {
         "”言其上下察也。",
         "君子之道，造端乎夫妇；及其至也，察乎天地。"
       ],
-      "notes": "《中庸》第十二章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-2da165456e33",
@@ -186,8 +210,10 @@ export default {
         "言顾行，行顾言。",
         "君子胡不慥慥尔。”"
       ],
-      "notes": "《中庸》第十三章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-736d9429968d",
@@ -203,8 +229,10 @@ export default {
         "子曰：“射有似乎君子。",
         "失诸正鹄，反求诸其身。”"
       ],
-      "notes": "《中庸》第十四章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-45a74db1852b",
@@ -217,8 +245,10 @@ export default {
         "宜尔室家，乐尔妻帑。”",
         "子曰：“父母其顺矣乎。”"
       ],
-      "notes": "《中庸》第十五章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-16e1e97496f0",
@@ -233,8 +263,10 @@ export default {
         "夫微之显。",
         "诚之不可揜，如此夫。”"
       ],
-      "notes": "《中庸》第十六章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-b49556378f75",
@@ -252,8 +284,10 @@ export default {
         "保佑命之，自天申之。’",
         "故大德者必受命。”"
       ],
-      "notes": "《中庸》第十七章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-a66a228486b2",
@@ -277,8 +311,10 @@ export default {
         "父为士，子为大夫；葬以士，祭以大夫。",
         "期之丧，达乎大夫；三年之丧，达乎天子；父母之丧，无贵贱，一也。”"
       ],
-      "notes": "《中庸》第十八章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-33ccf9fe82c1",
@@ -298,8 +334,10 @@ export default {
         "宗庙之礼，所以祀乎其先也。",
         "明乎郊社之礼，禘尝之义，治国其如示诸掌乎。”"
       ],
-      "notes": "《中庸》第十九章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-39043ed57073",
@@ -379,8 +417,10 @@ export default {
         "人十能之，己千之。",
         "果能此道矣，虽愚必明，虽柔必强。”"
       ],
-      "notes": "《中庸》第二十章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-c7b78af825c3",
@@ -390,8 +430,10 @@ export default {
         "“自诚明，谓之性；自明诚，谓之教。",
         "诚则明矣；明则诚矣。”"
       ],
-      "notes": "《中庸》第二十一章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-929f69fc501d",
@@ -400,8 +442,10 @@ export default {
       "text": [
         "唯天下至诚，为能尽其性；能尽其性，则能尽人之性；能尽人之性，则能尽物之性；能尽物之性，则可以赞天地之化育；可以赞天地之化育，则可以与天地参矣。"
       ],
-      "notes": "《中庸》第二十二章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-585a8258da1e",
@@ -418,8 +462,10 @@ export default {
         "变则化。",
         "唯天下至诚为能化。"
       ],
-      "notes": "《中庸》第二十三章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十三章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-ef0da21ea4d9",
@@ -432,8 +478,10 @@ export default {
         "祸福将至，善必先知之；不善，必先知之。",
         "故至诚如神。"
       ],
-      "notes": "《中庸》第二十四章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十四章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-d0a3e2b73633",
@@ -450,8 +498,10 @@ export default {
         "性之德也，合外内之道也。",
         "故时措之宜也。"
       ],
-      "notes": "《中庸》第二十五章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十五章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-ab160d19efcc",
@@ -483,8 +533,10 @@ export default {
         "”盖曰，文王之所以为文也。",
         "纯亦不已。"
       ],
-      "notes": "《中庸》第二十六章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十六章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-47fe3ada0130",
@@ -503,8 +555,10 @@ export default {
         "《诗》曰：“既明且哲，以保其身。",
         "”其此之谓与？"
       ],
-      "notes": "《中庸》第二十七章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十七章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-656bc65995bd",
@@ -523,8 +577,10 @@ export default {
         "吾学周礼，今用之。",
         "吾从周。”"
       ],
-      "notes": "《中庸》第二十八章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十八章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-d49664ad5164",
@@ -548,8 +604,10 @@ export default {
         "诗曰：“在彼无恶，在此无射；庶几夙夜，以永终誉。",
         "”君子未有不如此而蚤有誉于天下者也。"
       ],
-      "notes": "《中庸》第二十九章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第二十九章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-f43e31759d95",
@@ -565,8 +623,10 @@ export default {
         "小德川流；大德敦化。",
         "此天地之所以为大也。"
       ],
-      "notes": "《中庸》第三十章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第三十章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-c35199e4c9a2",
@@ -580,8 +640,10 @@ export default {
         "是以声名洋溢乎中国，施及蛮貊。",
         "舟车所至，人力所通，天之所覆，地之所载，日月所照，霜露所队：凡有血气者莫不尊亲，故曰，“配天”。"
       ],
-      "notes": "《中庸》第三十一章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第三十一章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-d403af69648a",
@@ -595,8 +657,10 @@ export default {
         "浩浩其天！",
         "苟不固聪明圣知，达天德者，其孰能知之？"
       ],
-      "notes": "《中庸》第三十二章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第三十二章。"
+      ],
+      "appreciation": []
     },
     {
       "id": "5d65674dd97e-8a004d1c3d15",
@@ -624,8 +688,10 @@ export default {
         "“上天之载，无声无臭。",
         "”至矣。"
       ],
-      "notes": "《中庸》第三十三章。",
-      "appreciation": ""
+      "notes": [
+        "《中庸》第三十三章。"
+      ],
+      "appreciation": []
     }
   ]
 }

@@ -115,8 +115,10 @@ export default {
         "能定能应，夫是之谓成人。",
         "天见其明，地见其光，君子贵其全也。"
       ],
-      "notes": "《性恶》劝学第一。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》劝学第一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-b5f22d265fa4",
@@ -203,8 +205,10 @@ export default {
         "无有作恶，遵王之路。",
         "”此言君子之能以公义胜私欲也。"
       ],
-      "notes": "《性恶》修身第二。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》修身第二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-4302db36ae1a",
@@ -290,8 +294,10 @@ export default {
         "故曰：盗名不如盗货。",
         "田仲、史鰌不如盗也。"
       ],
-      "notes": "《性恶》不苟第三。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》不苟第三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-4a32cdd8bea7",
@@ -410,8 +416,10 @@ export default {
         "诗曰：“受小共大共，为下国骏蒙。",
         "”此之谓也。"
       ],
-      "notes": "《性恶》荣辱第四。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》荣辱第四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-682fa20ef6f7",
@@ -526,8 +534,10 @@ export default {
         "圣王起，所以先诛也，然后盗贼次之。",
         "盗贼得变，此不得变也。"
       ],
-      "notes": "《性恶》非相第五。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》非相第五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-b276a6dcf63a",
@@ -585,8 +595,10 @@ export default {
         "偷儒惮事，无廉耻而耆饮食，必曰君子固不用力，是子游氏之贱儒也。",
         "彼君子则不然，佚而不惰，劳而不僈，宗原应变，曲得其宜，如是，然后圣人也。"
       ],
-      "notes": "《性恶》非十二子。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》非十二子。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-dd116900fdce",
@@ -656,8 +668,10 @@ export default {
         "说必不行矣，俞务而俞远。",
         "故君子时诎则诎，时伸则伸也。"
       ],
-      "notes": "《性恶》仲尼第七。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》仲尼第七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-7e0d4e3e623f",
@@ -840,8 +854,10 @@ export default {
         "故诸侯问政不及安存，则不告也；匹夫问学不及为士，则不教也；百家之说不及后王，则不听也。",
         "夫是之谓君子言有坛宇，行有防表也。"
       ],
-      "notes": "《性恶》儒效第八。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》儒效第八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-b0e8c6c51a48",
@@ -1020,8 +1036,10 @@ export default {
         "善择者制人，不善择者人制之；善择之者王，不善择之者亡。",
         "夫王者之与亡者，制人之与人制之也，是其为相县也亦远矣。"
       ],
-      "notes": "《性恶》王制第九。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》王制第九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-197214c4a9e4",
@@ -1201,8 +1219,10 @@ export default {
         "故曰：事强暴之国难，使强暴之国事我易。",
         "此之谓也。"
       ],
-      "notes": "《性恶》富国第十。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》富国第十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-303449a1b06b",
@@ -1415,8 +1435,10 @@ export default {
         "是之谓政令行，风俗美，以守则固，以征则强，居则有名，动则有功。",
         "此儒之所谓曲辨也。"
       ],
-      "notes": "《性恶》王霸第十一。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》王霸第十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-e99f10365800",
@@ -1595,8 +1617,10 @@ export default {
         "人主不能论此三材者，不知道此道，安值将卑势出劳，并耳目之乐，而亲自贯日而治详，一日而曲辨之，虑与臣下争小察而綦偏能，自古及今，未有如此而不乱者也。",
         "是所谓视乎不可见，听乎不可闻，为乎不可成，此之谓也。"
       ],
-      "notes": "《性恶》君道第十二。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》君道第十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-91a0b8c62c8d",
@@ -1666,8 +1690,10 @@ export default {
         "”诗曰：“受小球大球，为下国缀旒。",
         "”此之谓也。"
       ],
-      "notes": "《性恶》臣道第十三。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》臣道第十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-f542f0b61521",
@@ -1716,8 +1742,10 @@ export default {
         "若不幸而过，宁僭 勿滥。",
         "与其害善，不若利淫。"
       ],
-      "notes": "《性恶》致士第十四。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》致士第十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-5f7f67549e2a",
@@ -1882,8 +1910,10 @@ export default {
         "故凝士以礼，凝民以政；礼修而士服，政平而民安；士服民安，夫是之谓大凝。",
         "以守则固，以征则强，令行禁止，王者之事毕矣。"
       ],
-      "notes": "《性恶》议兵第十五。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》议兵第十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-acda8d57b516",
@@ -2012,8 +2042,10 @@ export default {
         "此君人者之大本也。",
         "堂上不粪，则郊草不瞻旷芸；白刃扞乎胸，则目不见流矢；拔戟加乎首，则十指不辞断；非不以此为务也，疾养缓急之有相先者也。"
       ],
-      "notes": "《性恶》强国第十六。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》强国第十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-0016b6b525ff",
@@ -2125,8 +2157,10 @@ export default {
         "书曰：“无有作好，遵王之道；无有作恶，遵王之路。",
         "”此之谓也。"
       ],
-      "notes": "《性恶》天论第十七。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》天论第十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-858565f7fe97",
@@ -2354,8 +2388,10 @@ export default {
         "乱莫大焉。",
         "今子宋子严然而好说，聚人徒，立师学，成文典，然而说不免于以至治为至乱也，岂不过甚矣哉！"
       ],
-      "notes": "《性恶》正论第十八。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》正论第十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-d08839ad8fc5",
@@ -2555,8 +2591,10 @@ export default {
         "敬夫！",
         "事死如事生，事亡如事存，状乎无形，影然而成文。"
       ],
-      "notes": "《性恶》礼论第十九。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》礼论第十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-fa0ec33e5e5a",
@@ -2642,8 +2680,10 @@ export default {
         "乱世之征：其服组，其容妇。",
         "其俗淫，其志利，其行杂，其声乐险，其文章匿而采，其养生无度，其送死瘠墨，贱礼义而贵勇力，贫则为盗，富则为贼；治世反是也。"
       ],
-      "notes": "《性恶》乐论第二十。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》乐论第二十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-d0a59279ddc5",
@@ -2840,8 +2880,10 @@ export default {
         "诗云：“明明在下，赫赫在上。",
         "”此言上明而下化也。"
       ],
-      "notes": "《性恶》解蔽二十一。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》解蔽二十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-a238677c18d9",
@@ -3012,8 +3054,10 @@ export default {
         "夫是之谓重己役物。",
         "无稽之言，不见之行，不闻之谋，君子慎之。"
       ],
-      "notes": "《性恶》正名第二十二。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》正名第二十二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-d9118b6bc2d5",
@@ -3162,8 +3206,10 @@ export default {
         "”靡而已矣！",
         "靡而已矣！"
       ],
-      "notes": "《性恶》性恶第二十三。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》性恶第二十三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-6cc8c374da08",
@@ -3211,8 +3257,10 @@ export default {
         "诗曰：“淑人君子， 其仪不忒；其仪不忒，正是四国。",
         "”此之谓也。"
       ],
-      "notes": "《性恶》君子第二十四。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》君子第二十四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-817d01191f10",
@@ -3326,8 +3374,10 @@ export default {
         "臣谨修，君制变，公察善思论不乱。",
         "以治天下，后世法之成律贯。"
       ],
-      "notes": "《性恶》成相第二十五。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》成相第二十五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-8dfcaf7fd297",
@@ -3425,8 +3475,10 @@ export default {
         "上天！",
         "曷维其同！"
       ],
-      "notes": "《性恶》赋第二十六。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》赋第二十六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-082eafed3607",
@@ -3725,8 +3777,10 @@ export default {
         "君子能为可贵，不能使人必贵己；能为可用，不能使人必用己。",
         "诰誓不及五帝，盟诅不及三王，交质子不及五伯。"
       ],
-      "notes": "《性恶》大略第二十七。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》大略第二十七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-a6e00e123198",
@@ -3820,8 +3874,10 @@ export default {
         "匠过绝邪？",
         "”孔子曰：“太庙之堂亦尝有说，官致良工，因丽节文，非无良材也，盖曰贵文也。”"
       ],
-      "notes": "《性恶》宥坐第二十八。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》宥坐第二十八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-51cc23285599",
@@ -3911,8 +3967,10 @@ export default {
         "小人者其未得也，则忧不得；既已得之，又恐失之。",
         "是以有终身之忧，无一日之乐也。”"
       ],
-      "notes": "《性恶》子道第二十九。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》子道第二十九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-15da78abf321",
@@ -3957,8 +4015,10 @@ export default {
         "孔子曰：“君子有三思而不可不思也：少而不学，长无能也；老而不教，死无 思也；有而不施，穷无与也。",
         "是故君子少思长，则学；老思死，则教；有思穷，则施也。”"
       ],
-      "notes": "《性恶》法行第三十。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》法行第三十。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-7e939d6e86f3",
@@ -4036,8 +4096,10 @@ export default {
         "”颜渊对曰：“臣闻之，鸟穷则啄，兽穷则攫，人穷则诈。",
         "自古及今，未有穷其下而能无危者也。”"
       ],
-      "notes": "《性恶》哀公第三十一。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》哀公第三十一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "e8bf28de6a4b-37fb512c57a4",
@@ -4115,8 +4177,10 @@ export default {
         "不得为政，功安能成？",
         "志修德厚，孰谓不贤乎！"
       ],
-      "notes": "《性恶》尧问第三十二。",
-      "appreciation": ""
+      "notes": [
+        "《性恶》尧问第三十二。"
+      ],
+      "appreciation": []
     }
   ]
 }

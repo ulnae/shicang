@@ -26,8 +26,10 @@ export default {
         "其土地不可具详，其山川地泽，略而言之，正国十二。",
         "博物之士，览而鉴焉。"
       ],
-      "notes": "《博物志》序。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》序。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-985994eeb713",
@@ -164,8 +166,10 @@ export default {
         "有赤泉，饮之不老。",
         "多大蛇，为人害，不得居也。"
       ],
-      "notes": "《博物志》卷一。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷一。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-cbc0e52ec922",
@@ -295,8 +299,10 @@ export default {
         "夜视皆如灯光明，高尺余，畅所亲见之也。",
         "言时气不和，皆往保此山。"
       ],
-      "notes": "《博物志》卷二。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷二。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-67358b00df12",
@@ -385,8 +391,10 @@ export default {
         "食之有味，而忽毒杀，人云此物往往自有毒者，或云蛇所着之。",
         "枫树生者啖之，令人笑不得止，治之，饮土浆即愈。"
       ],
-      "notes": "《博物志》卷三。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷三。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-f8e341a3e52a",
@@ -510,8 +518,10 @@ export default {
         "《传》云：“东方朔语汉武帝，试之有验。”",
         "取鳖挫令如棋子大，捣赤苋汁和合，厚以茅苞，五六月中作，投池中，经旬脔脔尽成鳖也。"
       ],
-      "notes": "《博物志》卷四。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷四。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-0df9570a23cd",
@@ -618,8 +628,10 @@ export default {
         "扬雄又云：无仙道。",
         "桓谭亦同。"
       ],
-      "notes": "《博物志》卷五。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷五。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-85a8953cdb98",
@@ -732,8 +744,10 @@ export default {
         "张骞使西域还，乃得胡桃种。",
         "徐州人谓尘土为蓬块，吴人谓跋跌。"
       ],
-      "notes": "《博物志》卷六。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷六。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-57875bcb4ccc",
@@ -830,8 +844,10 @@ export default {
         "代城始筑，立板干，一旦亡，西南四五十板于泽中自立，结草为外门，因就营筑焉。",
         "故其城直周三十七里，为九门，故城处为东城。"
       ],
-      "notes": "《博物志》卷七。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷七。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-4331f04d0c1e",
@@ -945,8 +961,10 @@ export default {
         "以其有验，杀亦不死。",
         "”乃赦之。"
       ],
-      "notes": "《博物志》卷八。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷八。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-724821999eef",
@@ -1005,8 +1023,10 @@ export default {
         "俗人讳此所啮，衰病之征。",
         "鼠食巴豆三年，重三十斤。"
       ],
-      "notes": "《博物志》卷九。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷九。"
+      ],
+      "appreciation": []
     },
     {
       "id": "a5b24761c8ca-5b1019379f77",
@@ -1083,8 +1103,10 @@ export default {
         "蟒开口广丈余，前后失人，皆此蟒气所(口翕)上。",
         "于是此地遂安稳无患。"
       ],
-      "notes": "《博物志》卷十。",
-      "appreciation": ""
+      "notes": [
+        "《博物志》卷十。"
+      ],
+      "appreciation": []
     }
   ]
 }
